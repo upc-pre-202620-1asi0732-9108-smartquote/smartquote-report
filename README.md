@@ -1,31 +1,13 @@
-<div align="center">
-
-<img src="assets/cover/logo-upc-png-transparente-1.png" alt="Logo de la Universidad Peruana de Ciencias Aplicadas" width="90">
-
-Universidad Peruana de Ciencias Aplicadas
-Carrera de Ingeniería de Software
-
-##### ASI0732
-
-##### Diseño de Experimentos de Ingeniería de Software
-
-NRC
-
-##### 9108
-
-#### Informe del Trabajo Final
-
-Docente
-
-##### Julio Manuel Noriega Melendez
-
-Proyecto
-
-##### SmartQuote
-
-##### Integrantes
-
-<table align="center">
+<div align="center" style="text-align: center; line-height: 1.35;">
+<p style="text-align: center; margin: 0 0 14px;"><img src="assets/cover/logo-upc-png-transparente-1.png" alt="Logo de la Universidad Peruana de Ciencias Aplicadas" width="90"></p>
+<p style="text-align: center; margin: 0 0 14px;">Universidad Peruana de Ciencias Aplicadas<br>Carrera de Ingeniería de Software</p>
+<p style="text-align: center; margin: 0 0 14px;"><strong>ASI0732</strong><br><strong>Diseño de Experimentos de Ingeniería de Software</strong></p>
+<p style="text-align: center; margin: 0 0 14px;">NRC<br><strong>9108</strong></p>
+<p style="text-align: center; margin: 0 0 14px; font-size: 1.15em;"><strong>Informe del Trabajo Final</strong></p>
+<p style="text-align: center; margin: 0 0 14px;">Docente<br><strong>Julio Manuel Noriega Melendez</strong></p>
+<p style="text-align: center; margin: 0 0 14px;">Proyecto<br><strong>SmartQuote</strong></p>
+<p style="text-align: center; margin: 0 0 8px;"><strong>Integrantes</strong></p>
+<table align="center" style="margin: 0 auto; text-align: left;">
   <thead>
     <tr>
       <th>Código</th>
@@ -52,11 +34,10 @@ Proyecto
   </tbody>
 </table>
 
-##### Periodo 202620
-
-##### Septiembre 2026
-
+<p style="text-align: center; margin: 14px 0 0;"><strong>Periodo 202620</strong><br><strong>Septiembre 2026</strong></p>
 </div>
+
+<div style="page-break-after: always; break-after: page;"></div>
 
 ## Registro de Versiones del Informe
 
@@ -564,8 +545,29 @@ Proyecto
   - [8.3. Experimentation](#83-experimentation)
     - [8.3.1. To-Be User Stories](#831-to-be-user-stories)
     - [8.3.2. To-Be Product Backlog](#832-to-be-product-backlog)
+    - [8.3.3. Pipeline-supported, Experiment-Driven To-Be Software Platform Lifecycle](#833-pipeline-supported-experiment-driven-to-be-software-platform-lifecycle)
+      - [8.3.3.1. To-Be Sprint Backlogs](#8331-to-be-sprint-backlogs)
+      - [8.3.3.2. Implemented To-Be Landing Page Evidence](#8332-implemented-to-be-landing-page-evidence)
+      - [8.3.3.3. Implemented To-Be Frontend-Web Application Evidence](#8333-implemented-to-be-frontend-web-application-evidence)
+      - [8.3.3.4. Implemented To-Be Native-Mobile Application Evidence](#8334-implemented-to-be-native-mobile-application-evidence)
+      - [8.3.3.5. Implemented To-Be RESTful API and/or Serverless Backend Evidence](#8335-implemented-to-be-restful-api-and/or-serverless-backend-evidence)
+      - [8.3.3.6. Team Collaboration Insights](#8336-team-collaboration-insights)
+    - [8.3.4. To-Be Validation Interviews](#834-to-be-validation-interviews)
+      - [8.3.4.1. Diseño de Entrevistas](#8341-diseño-de-entrevistas)
+      - [8.3.4.2. Registro de Entrevistas](#8342-registro-de-entrevistas)
+  - [8.4. Experiment Aftermath & Analysis](#84-experiment-aftermath--analysis)
+    - [8.4.1. Analysis and Interpretation of Results](#841-analysis-and-interpretation-of-results)
+    - [8.4.2. Re-scored and Re-prioritized Question Backlog](#842-re-scored-and-re-prioritized-question-backlog)
+  - [8.5. Continuous Learning](#85-continuous-learning)
+    - [8.5.1. Shareback Session Artifacts: Learning Workflow](#851-shareback-session-artifacts-learning-workflow)
+  - [8.6. To-Be Software Platform Pre-launch](#86-to-be-software-platform-pre-launch)
+    - [8.6.1. About-the-Product Intro Video](#861-about-the-product-intro-video)
+    - [8.6.2. Resumen usando Gees Framework](#862-resumen-usando-gees-framework)
+- [Matriz de Evaluación Ética y de Impacto](#matriz-de-evaluación-ética-y-de-impacto)
 - [Conclusiones](#conclusiones)
   - [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
+  - [Video App Validation](#video-app-validation)
+  - [Video About-The-Team](#video-about-the-team)
 - [Bibliografía](#bibliografía)
 - [Anexos](#anexos)
   - [Anexo A. Sistemas publicados](#anexo-a-sistemas-publicados)
@@ -586,6 +588,8 @@ Proyecto
 | 4.c.1 Reconoce responsabilidad ética y profesional en situaciones de ingeniería de software | **Luis Alexis Bardales Tejada**<br>_AV1_: desarrolló el proceso Lean UX, el análisis de competidores, el diseño y registro de entrevistas, su análisis y el Ubiquitous Language; incorporó consentimiento, confidencialidad, fuentes citadas y un vocabulario verificable para representar responsablemente el problema y a sus usuarios.<br>_TB1_: fortaleció la responsabilidad profesional mediante pruebas unitarias, de integración, BDD y de sistema, además de exponer métricas del proceso de compras con criterios definidos y verificables.<br><br>**Jhon Danny Guerrero Vasquez**<br>_AV1_: realizó entrevistas para ambos segmentos y elaboró User Personas, User Task Matrix, User Journey Maps, Empathy Maps y As-Is Scenario Maps; vinculó los hallazgos con las necesidades reales y consideró accesibilidad y contexto operativo en las guías, wireframes, wireflows, mock-ups y prototipos móviles.<br>_TB1_: desarrolló flujos móviles con validación, registro de cambios y consulta de métricas, reforzando la trazabilidad de las acciones y el control de la información presentada al usuario.<br><br>**Mathias Marcelo De La Cruz De Los Santos**<br>_AV1_: realizó entrevistas, escenarios To-Be, Impact Mapping, Style Guidelines, Information Architecture y los artefactos UX/UI de la Landing Page y Web App; aplicó i18n, accesibilidad, tono verificable y una comunicación clara para evitar mensajes engañosos a los usuarios.<br>_TB1_: trabajó el registro web y el acuerdo de servicio, y añadió un pipeline de CI para Flutter; esto contribuye a que las condiciones de uso sean explícitas y los cambios de la aplicación se verifiquen de manera consistente.<br><br>**Fabio Cesar Vallejo Trujillo**<br>_AV1_: definió las User Stories, criterios de aceptación, Product Backlog, arquitectura DDD, diseño de clases y base de datos, configuración de desarrollo y el Sprint Backlog; estableció supervisión humana sobre la recomendación de IA, trazabilidad, controles de acceso, protección de secretos e idempotencia para que las decisiones profesionales no fueran reemplazadas ni quedaran sin evidencia.<br>_TB1_: implementó y documentó cambios de backend, extracción de cotizaciones y conversión monetaria, además de configurar pipelines; estas prácticas apoyan el manejo trazable de datos y la publicación controlada del software. | En el entregable **AV1**, el equipo reconoció que una solución de adquisiciones con IA debe respetar la autonomía y la confidencialidad de las personas, comunicar la incertidumbre, ser accesible y conservar evidencia de cada decisión. La investigación con usuarios, el diseño inclusivo y la arquitectura con revisión y aprobación humana establecen una base ética y profesional para el desarrollo de SmartQuote.<br><br>En **TB1**, el equipo reforzó esa base mediante pruebas automatizadas, registro de cambios, validaciones y procesos de publicación controlados. Las funcionalidades de recomendación y métricas apoyan el trabajo profesional sin sustituir la revisión ni la aprobación de las personas responsables. |
 | 4.c.2 Emite juicios informados considerando el impacto de las soluciones de ingeniería de software en contextos globales, económicos, ambientales y sociales | **Luis Alexis Bardales Tejada**<br>_AV1_: utilizó entrevistas, Lean UX y el análisis competitivo/FODA para contrastar la propuesta con necesidades y alternativas existentes, priorizando la reducción del trabajo manual, la trazabilidad y la especialización avícola antes de definir el alcance.<br>_TB1_: orientó las pruebas y las métricas a evaluar el desempeño del flujo de compras, de modo que el equipo pueda juzgar sus resultados con evidencia en lugar de asumir que la automatización produce ahorros por sí sola.<br><br>**Jhon Danny Guerrero Vasquez**<br>_AV1_: transformó la evidencia de las entrevistas en personas, tareas, journeys y mapas de empatía, y la empleó para decidir que el especialista de producción y sanidad requiere una experiencia móvil centrada en registrar solicitudes y anticipar riesgos de abastecimiento.<br>_TB1_: llevó al móvil capacidades de registro, procesamiento de varias cotizaciones, consulta del tipo de cambio y desempeño de proveedores, considerando las necesidades operativas del especialista y el efecto de las decisiones de compra.<br><br>**Mathias Marcelo De La Cruz De Los Santos**<br>_AV1_: construyó el To-Be Scenario Mapping y el Impact Map con una meta SMART, y tomó decisiones de diseño, arquitectura de información, responsive, i18n y accesibilidad considerando la adopción de la solución por los segmentos de adquisiciones, producción y sanidad.<br>_TB1_: aportó al flujo de registro web, al acuerdo SaaS y a la automatización de integración de la aplicación móvil, atendiendo la adopción, la claridad de las condiciones comerciales y la consistencia entre plataformas.<br><br>**Fabio Cesar Vallejo Trujillo**<br>_AV1_: priorizó y estimó las historias, y alineó requisitos, arquitectura, modelo de datos, configuración y Sprint Backlog; evaluó los efectos económicos de reducir tiempos y errores de compra, los riesgos técnicos de la extracción con IA, la seguridad de la información y la continuidad operativa mediante modo de contingencia.<br>_TB1_: redujo pasos manuales en la carga de cotizaciones y habilitó su evaluación con conversión de moneda; también preparó CI/CD para facilitar una entrega repetible. Son capacidades orientadas a mejorar la eficiencia, cuyos beneficios aún requieren medición con usuarios y datos de operación. | En el entregable **AV1**, las decisiones del equipo se sustentaron en entrevistas, competencia, impacto y restricciones técnicas, en lugar de asumir que la automatización era suficiente por sí misma. El alcance resultante considera el contexto global mediante i18n y una arquitectura extensible, el económico mediante menor retrabajo y decisiones trazables, el social mediante roles y accesibilidad, y el ambiental mediante la digitalización y reducción de reprocesos documentales; los riesgos de IA permanecen sujetos a validación humana.<br><br>En **TB1**, el equipo avanzó capacidades web y móviles, medición del proceso y conversión de moneda para apoyar decisiones con datos comerciales comparables. Las pruebas y los pipelines permiten verificar cambios y reducir riesgos de publicación. La reducción de tiempos, costos y reprocesos sigue siendo un resultado esperado que debe medirse en uso real. |
 
+
+<div style="page-break-after: always; break-after: page;"></div>
 
 # Capítulo I: Introducción
 
@@ -775,6 +779,8 @@ Este segmento representa a los usuarios internos que definen o validan las condi
 | Objetivos | Mantener la disponibilidad de insumos adecuados, asegurar que las compras cumplan las especificaciones técnicas y conocer el estado de las solicitudes que respaldan la producción y la sanidad de las aves. |
 | Necesidades y dificultades | Necesitan expresar requisitos técnicos de manera precisa —por ejemplo, composición nutricional, presentación, concentración o características sanitarias— y contar con visibilidad del avance de la compra. Las demoras administrativas pueden dificultar la planificación operativa y la atención oportuna de necesidades críticas. |
 | Relación con SmartQuote | Utilizan la aplicación móvil para registrar solicitudes desde el entorno operativo, especificar condiciones técnicas, adjuntar información cuando corresponda y monitorear el estado de atención de cada solicitud. También validan que la alternativa seleccionada cumpla las condiciones definidas para el insumo. |
+
+<div style="page-break-after: always; break-after: page;"></div>
 
 # Capítulo II: Requirements Elicitation & Analysis
 
@@ -1178,6 +1184,8 @@ El Ubiquitous Language de SmartQuote reúne exclusivamente términos del dominio
 
 Para evitar ambigüedades, una **Purchase Request** representa la necesidad interna; una **Request for Quotation** es la invitación dirigida al proveedor; una **Quotation** es la respuesta del proveedor; y una **Purchase Order** formaliza la compra aprobada.
 
+<div style="page-break-after: always; break-after: page;"></div>
+
 # Capítulo III: Requirements Specification
 
 ## 3.1. To-Be Scenario Mapping
@@ -1449,6 +1457,8 @@ El Impact Map conecta el objetivo de negocio definido en el Lean UX Canvas con l
 <img src="assets\3.4-impact-map.png" alt=" " width="1000px" />
 
 [Impact Mapping](https://lucid.app/lucidchart/13a6f9fc-7c96-45e5-b767-2f3b6f50c81d/edit?viewport_loc=-3448%2C-421%2C8163%2C6048%2C0_0&invitationId=inv_3fc3599f-7fd4-49c3-9fa8-518b6b6af74b)
+
+<div style="page-break-after: always; break-after: page;"></div>
 
 # Capítulo IV: Product Design
 
@@ -4944,6 +4954,8 @@ Este contexto registra la decisión de compra convertida en una orden. `purchase
 
 ![Diagrama de base de datos del Purchase Ordering Context](assets/architecture/SmartQuoteDatabaseDiagramPurchaseContext.png)
 
+<div style="page-break-after: always; break-after: page;"></div>
+
 # Capítulo V: Product Implementation
 
 ## 5.1. Software Configuration Management
@@ -5941,6 +5953,8 @@ El video *About-the-Product* presenta de forma promocional la propuesta de valor
 
 Duración: **00:02:45**
 
+<div style="page-break-after: always; break-after: page;"></div>
+
 # Capítulo VI: Product Verification & Validation
 
 ## 6.1. Testing Suites & Validation
@@ -6627,6 +6641,8 @@ Pendiente de recepción del informe externo.
 
 Pendiente de revisar el informe externo y verificar las correcciones que correspondan.
 
+<div style="page-break-after: always; break-after: page;"></div>
+
 ## Capítulo VII: DevOps Practices
 
 Este capítulo describe la automatización de compilación, pruebas y publicación configurada en los repositorios de frontend web y servicios backend de SmartQuote. Los pipelines utilizan GitHub Actions y se dividen en integración continua (CI) y flujos de publicación por entorno (CD). Las evidencias disponibles de las ejecuciones y los artefactos se enlazan en las subsecciones correspondientes.
@@ -7192,6 +7208,8 @@ Las notificaciones entregan cada alerta a las personas responsables mediante un 
 
 El recorrido completo es: la telemetría llega a Application Insights, una regla de alerta detecta la condición, la alerta invoca `ag-smartquote-equipo` y Azure Monitor envía el correo y la notificación *push* a los destinatarios. La prueba prevista de este recorrido utiliza la opción *Test action group* del portal, que envía una notificación de muestra a cada destinatario, y luego la comprobación controlada que valida el flujo con una alerta real.
 
+<div style="page-break-after: always; break-after: page;"></div>
+
 # Capítulo VIII: Experiment-Driven Development
 
 ## 8.1. Experiment Planning
@@ -7655,7 +7673,7 @@ Cada evento contiene `event_id` (UUID), `event_name`, `schema_version`, `occurre
 | `supplier_eligibility_changed` (US18) | Habilitación, suspensión o reactivación persistida por la API. | `supplier_key`, `previous_status`, `new_status`, `decision_version`. | Diagnóstico de control de elegibilidad. M08 se calcula con las ofertas y criterios obligatorios de EC04. |
 | `simulation_completed`, `sensitivity_analysis_completed` (US07/US19) | Simulación o análisis válido registrado por el servidor. | `simulation_key`, `criteria_version`, `input_fingerprint`, `configuration_count`, `recommendation_changed`. | Apoyo a M07–M09. Comparar la salida con el ranking esperado, las exclusiones obligatorias y las repeticiones de entradas idénticas de EC04. |
 | `request_budget_saved`, `request_budget_checked` (US20) | Versión del presupuesto persistida o contraste concluido en el servidor. | `budget_version`, `simulation_key`, `currency`, `within_budget`, `conversion_available`. | Diagnóstico del control presupuestal. El catálogo actual carece de una métrica específica. |
-| `distributed_simulation_completed`, `distributed_approval_completed` (US21) | Simulación distribuida registrada o conjunto de órdenes confirmado en una transacción. API. | `simulation_key`, `approval_key`, `item_count`, `covered_item_count`, `supplier_count`, `order_count`, `all_items_covered_once`. | Validación de cobertura e idempotencia del conjunto de órdenes. EC04 y EC06 aportan una relación parcial según 8.3.1. |
+| `distributed_simulation_completed`, `distributed_approval_completed` (US21) | Simulación distribuida registrada o conjunto de órdenes confirmado en una transacción. API. | `simulation_key`, `approval_key`, `item_count`, `covered_item_count`, `supplier_count`, `order_count`, `all_items_covered_once`. | Validación de cobertura e idempotencia del conjunto de órdenes. EC04 y EC06 se centran en coherencia de escenarios y reintentos de aprobación; la cobertura por ítem y la emisión distribuida se comprueban por separado. |
 | `purchase_approval_completed` (US08) | Aprobación simple persistida. API. | `approval_key`, `simulation_key`, `order_count`, `idempotent_replay`. | M13 se verifica por el conteo de órdenes persistidas en la API o base de datos de EC06. |
 | `request_analyst_assigned`, `request_analyst_reassigned`, `assigned_requests_viewed` (US22) | Asignación/reasignación confirmada por API o bandeja autorizada mostrada por el cliente. | `assignment_version`, `active_assignee_count`, `assignee_key` seudónimo, `result_count`. | Diagnóstico de responsable único y consulta de bandeja. Q06 aporta relación parcial. |
 | `operation_rejected`, `operation_failed` | Rechazo de negocio o fallo técnico definitivo. API o cliente según origen. | `operation_code`, `story_id`, `reason_code`, `retryable`. | Apoyo diagnóstico. M06 conserva los errores y ayudas observados en la ficha de la tarea. |
@@ -7668,46 +7686,137 @@ Para validar la futura captura, ejecutar el mismo flujo en web y Flutter y compr
 
 ### 8.3.1. To-Be User Stories
 
-| User Story ID | Título | Descripción | Criterios de aceptación | Relacionado con (Epic ID) |
-| --- | --- | --- | --- | --- |
-| US15 | Resolver aclaraciones técnicas entre adquisiciones y producción | Como analista de adquisiciones, deseo solicitar aclaraciones al especialista de producción y sanidad sobre especificaciones ambiguas para continuar la evaluación con una interpretación técnica confirmada y trazable. | **Escenario 1: Registro de una consulta técnica**<br>**Dado que** una solicitud activa contiene un requisito cuya interpretación necesita aclaración<br>**Cuando** el analista registra la consulta e identifica el ítem, el requisito y el especialista destinatario<br>**Entonces** el sistema conserva la consulta vinculada con la solicitud, registra al autor y la fecha, y comunica al especialista que existe una aclaración pendiente.<br><br>**Escenario 2: Respuesta del especialista**<br>**Dado que** existe una consulta pendiente dirigida a un especialista autorizado<br>**Cuando** el especialista responde e indica la interpretación técnica correspondiente<br>**Entonces** el sistema conserva la respuesta, su responsable y fecha, actualiza el estado de la consulta y permite al analista consultar la aclaración junto con su contexto de origen.<br><br>**Escenario 3: Modificación de un requisito a partir de la aclaración**<br>**Dado que** la respuesta implica cambiar un requisito y existe una evaluación basada en su versión anterior<br>**Cuando** el especialista autorizado confirma la nueva especificación<br>**Entonces** el sistema conserva la versión anterior, registra el cambio y exige una nueva evaluación antes de aprobar una compra afectada; la respuesta a una consulta no autoriza por sí sola el incumplimiento de un requisito obligatorio. | EP03 |
-| US16 | Programar solicitudes recurrentes de insumos | Como especialista de producción y sanidad, deseo programar solicitudes periódicas de insumos para reducir el registro repetitivo de necesidades de abastecimiento y revisar cada solicitud antes de enviarla a adquisiciones. | **Escenario 1: Registro de una programación válida**<br>**Dado que** el especialista identifica una necesidad recurrente y dispone de los datos obligatorios de sus ítems y requisitos técnicos<br>**Cuando** establece una fecha de inicio, una periodicidad positiva y el plazo entre la generación de cada solicitud y su fecha requerida<br>**Entonces** el sistema registra la programación con su responsable y zona horaria de operación, y determina la siguiente ocurrencia sin crear una orden de compra.<br><br>**Escenario 2: Generación de una solicitud para revisión**<br>**Dado que** una programación se encuentra activa y alcanza la fecha de una ocurrencia<br>**Cuando** el sistema procesa esa ocurrencia<br>**Entonces** crea una solicitud pendiente de revisión del especialista con los ítems, cantidades, requisitos y fecha requerida correspondientes, sin enviarla automáticamente a adquisiciones; el envío requiere la confirmación del especialista y las validaciones de registro de solicitudes.<br><br>**Escenario 3: Reintento de una ocurrencia procesada**<br>**Dado que** una ocurrencia ya genera una solicitud vinculada con la programación<br>**Cuando** el sistema vuelve a procesar la misma ocurrencia<br>**Entonces** identifica la solicitud existente, no crea un duplicado y conserva las modificaciones que el especialista realiza durante su revisión.<br><br>**Escenario 4: Suspensión de la programación**<br>**Dado que** existe una programación activa con próximas ocurrencias<br>**Cuando** el especialista responsable la suspende<br>**Entonces** el sistema no genera solicitudes para las ocurrencias comprendidas durante la suspensión y conserva las solicitudes anteriores y el historial de la programación. | EP03 |
-| US17 | Recibir alertas anticipadas del vencimiento de cotizaciones | Como analista de adquisiciones, deseo recibir alertas sobre cotizaciones próximas a vencer para priorizar decisiones antes de que sus condiciones comerciales pierdan vigencia. | **Escenario 1: Detección de una cotización próxima a vencer**<br>**Dado que** una cotización verificada y vigente pertenece a una solicitud activa, todavía no adjudicada y con un analista asignado<br>**Cuando** su vencimiento se encuentra dentro del plazo de anticipación configurado según la zona horaria de operación<br>**Entonces** el sistema registra una alerta para el analista responsable con la solicitud, la cotización, el proveedor y el vencimiento que requiere atención.<br><br>**Escenario 2: Comprobaciones repetidas de vencimiento**<br>**Dado que** el sistema ya registra una alerta para la misma cotización, fecha de vencimiento y plazo de anticipación<br>**Cuando** vuelve a comprobar su vigencia o el analista consulta nuevamente las alertas<br>**Entonces** conserva la alerta existente y su estado de lectura, sin generar avisos duplicados para esa misma condición.<br><br>**Escenario 3: Finalización del seguimiento preventivo**<br>**Dado que** una solicitud deja de estar activa o se adjudica, o la cotización alcanza su vencimiento<br>**Cuando** el sistema comprueba las condiciones de seguimiento<br>**Entonces** no genera nuevos avisos preventivos para esa condición, conserva los avisos históricos e identifica la oferta vencida como no vigente, sin prorrogar sus condiciones ni autorizar su aprobación. | EP07 |
-| US18 | Habilitar o suspender proveedores para nuevas compras | Como jefe de adquisiciones, deseo administrar la habilitación de proveedores para nuevas compras para impedir adjudicaciones a proveedores suspendidos por la organización y conservar el sustento de cada decisión. | **Escenario 1: Habilitación de un proveedor**<br>**Dado que** un proveedor identificado se encuentra pendiente de habilitación<br>**Cuando** un jefe de adquisiciones autorizado confirma su habilitación y registra una justificación<br>**Entonces** el sistema establece al proveedor como habilitado y conserva el estado anterior, el responsable, la fecha y el motivo de la decisión, sin presentarla como una certificación externa ni una aprobación emitida por la IA.<br><br>**Escenario 2: Suspensión de un proveedor**<br>**Dado que** un proveedor habilitado participa en recomendaciones todavía pendientes de aprobación<br>**Cuando** el jefe de adquisiciones confirma su suspensión e indica el motivo<br>**Entonces** el sistema registra la decisión y señala que las recomendaciones pendientes que incluyen al proveedor requieren una nueva evaluación; los resultados históricos y las órdenes previamente aprobadas permanecen intactos.<br><br>**Escenario 3: Intento de una nueva adjudicación no permitida**<br>**Dado que** el proveedor de una alternativa se encuentra suspendido o pendiente de habilitación<br>**Cuando** un usuario intenta aprobar una nueva orden a su favor<br>**Entonces** el sistema rechaza la adjudicación, informa la condición del proveedor y no genera la orden, aunque la alternativa conserve una recomendación anterior.<br><br>**Escenario 4: Reactivación de un proveedor suspendido**<br>**Dado que** un proveedor se encuentra suspendido y conserva decisiones anteriores en su historial<br>**Cuando** el jefe de adquisiciones autoriza su reactivación con una justificación<br>**Entonces** el sistema conserva el historial y registra la nueva habilitación, sin aprobar automáticamente compras pendientes ni restablecer como vigentes evaluaciones que necesitan repetirse. | EP07 |
-| US19 | Analizar la sensibilidad de la recomendación de compra | Como jefe de adquisiciones, deseo analizar cómo cambia la alternativa recomendada al variar las ponderaciones comerciales para identificar si la decisión se mantiene estable dentro de las configuraciones evaluadas. | **Escenario 1: Análisis de configuraciones comparables**<br>**Dado que** existe una solicitud con al menos dos cotizaciones verificadas y elegibles, criterios vigentes y variaciones de ponderación dentro de los rangos permitidos cuya suma alcanza el total requerido<br>**Cuando** el jefe de adquisiciones solicita el análisis de sensibilidad<br>**Entonces** el sistema evalúa cada configuración manteniendo los mismos datos de las ofertas, requisitos obligatorios y tipo de cambio aplicable, y conserva las configuraciones utilizadas, sus puntajes y alternativas recomendadas sin modificar los criterios vigentes.<br><br>**Escenario 2: Identificación de cambios de recomendación**<br>**Dado que** el análisis contiene resultados para varias configuraciones válidas<br>**Cuando** el usuario consulta la comparación<br>**Entonces** el sistema identifica en cuáles configuraciones cambia el proveedor recomendado y en cuáles permanece, muestra los pesos correspondientes y delimita la conclusión a las configuraciones efectivamente evaluadas.<br><br>**Escenario 3: Configuración o información insuficiente**<br>**Dado que** las variaciones contienen ponderaciones inválidas o existen menos de dos cotizaciones elegibles<br>**Cuando** se solicita el análisis<br>**Entonces** el sistema rechaza la ejecución, informa la condición incumplida y no presenta una conclusión de estabilidad sin resultados suficientes.<br><br>**Escenario 4: Uso del análisis para una decisión de compra**<br>**Dado que** el usuario identifica una configuración de interés durante el análisis<br>**Cuando** solicita continuar hacia la aprobación de una compra<br>**Entonces** el sistema exige que la configuración seleccionada cuente con criterios y una simulación vigentes sujetos a las validaciones de aprobación; el análisis de sensibilidad por sí solo no emite una orden ni sustituye la autorización del responsable. | EP05 |
-| US20 | Controlar el presupuesto de una adquisición | Como jefe de adquisiciones, deseo establecer un presupuesto máximo para una solicitud y contrastarlo con las alternativas evaluadas para evitar comprometer importes superiores al límite autorizado. | **Escenario 1: Registro de un presupuesto válido**<br>**Dado que** existe una solicitud activa y un jefe de adquisiciones autorizado define un límite positivo en PEN<br>**Cuando** confirma el presupuesto y su justificación<br>**Entonces** el sistema registra una versión del presupuesto vinculada con la solicitud, su responsable y fecha; un límite ausente o inválido no se interpreta como un presupuesto de cero.<br><br>**Escenario 2: Aprobación dentro del límite autorizado**<br>**Dado que** una solicitud cuenta con un presupuesto vigente y una alternativa cumple las demás reglas de aprobación<br>**Cuando** se solicita aprobar una adquisición cuyo importe total es menor o igual al límite<br>**Entonces** el sistema permite continuar la aprobación e informa el importe y el margen disponible en PEN, utilizando la tasa conservada en la simulación si existen importes en USD; en una adjudicación distribuida considera la suma de todas sus órdenes, no cada orden de forma aislada.<br><br>**Escenario 3: Presupuesto excedido o conversión no disponible**<br>**Dado que** el importe total de la adquisición supera el presupuesto vigente o no existe una tasa válida para contrastar un importe en USD<br>**Cuando** se intenta aprobar la adquisición<br>**Entonces** el sistema impide la generación de sus órdenes e informa el exceso calculable o la falta de conversión, sin omitir partidas ni sustituir la tasa por un valor no autorizado.<br><br>**Escenario 4: Cambio del presupuesto antes de aprobar**<br>**Dado que** una alternativa se evalúa frente a una versión del presupuesto y el jefe de adquisiciones registra un nuevo límite con su justificación<br>**Cuando** se intenta aprobar utilizando la comprobación presupuestal anterior<br>**Entonces** el sistema conserva ambas versiones y exige contrastar nuevamente el importe con el presupuesto vigente antes de generar órdenes, sin alterar las ya aprobadas. | EP05 |
-| US21 | Simular una compra distribuida entre proveedores | Como analista de adquisiciones, deseo simular la adjudicación de los ítems de una solicitud entre proveedores elegibles para obtener una combinación con mejor ajuste técnico y comercial sin depender de una única oferta para toda la compra. | **Escenario 1: Simulación de una adjudicación por ítem**<br>**Dado que** una solicitud contiene varios ítems, dispone de al menos dos cotizaciones verificadas y vigentes y cuenta con criterios de evaluación válidos<br>**Cuando** el analista solicita una simulación de compra distribuida<br>**Entonces** el sistema evalúa las ofertas correspondientes a cada ítem, propone un único proveedor elegible para cubrir toda su cantidad y presenta el proveedor, la cotización, el puntaje y el importe de cada asignación junto con el total de la combinación y la trazabilidad de sus datos.<br><br>**Escenario 2: Cobertura técnica o de cantidad insuficiente**<br>**Dado que** una oferta incumple un requisito obligatorio de un ítem o no cubre toda su cantidad solicitada<br>**Cuando** el sistema construye la combinación<br>**Entonces** excluye esa oferta para el ítem afectado y explica la causa; si algún ítem queda sin una oferta elegible que cubra su cantidad, identifica la cobertura pendiente y no presenta la combinación como lista para aprobación ni divide la cantidad del ítem entre proveedores.<br><br>**Escenario 3: Aprobación y generación de órdenes por proveedor**<br>**Dado que** la combinación cubre todos los ítems una sola vez, conserva sus datos y criterios vigentes y cumple los controles de habilitación y presupuesto que le corresponden<br>**Cuando** el jefe de adquisiciones autoriza la adjudicación distribuida<br>**Entonces** el sistema genera una orden por proveedor con sus partidas completas y referencias a la misma solicitud, simulación y aprobación, sin duplicar cantidades; si una validación impide completar la adjudicación, no deja un subconjunto de órdenes emitidas para esa aprobación.<br><br>**Escenario 4: Reintento de una adjudicación aprobada**<br>**Dado que** una aprobación distribuida ya cuenta con sus órdenes generadas<br>**Cuando** el sistema recibe nuevamente la misma solicitud de generación<br>**Entonces** devuelve el conjunto de órdenes existente y conserva sus referencias, sin crear nuevas órdenes ni repetir cantidades. | EP05 |
-| US22 | Asignar y reasignar solicitudes a un analista responsable | Como jefe de adquisiciones, deseo asignar cada solicitud a un analista responsable para distribuir la carga de trabajo y evitar solicitudes desatendidas o con responsabilidades ambiguas. | **Escenario 1: Asignación de una solicitud activa**<br>**Dado que** existe una solicitud activa sin responsable y el destinatario posee una cuenta activa con rol de analista de adquisiciones<br>**Cuando** el jefe de adquisiciones autorizado confirma la asignación<br>**Entonces** el sistema registra un único analista responsable, conserva al usuario que asigna y la fecha, y permite identificar esa responsabilidad sin modificar al solicitante ni el estado de la solicitud.<br><br>**Escenario 2: Reasignación justificada**<br>**Dado que** una solicitud activa cuenta con un analista responsable<br>**Cuando** el jefe de adquisiciones confirma su reasignación a otro analista activo e indica el motivo<br>**Entonces** el sistema sustituye al responsable vigente y conserva al anterior, al nuevo responsable, el autor, la fecha y la justificación, sin eliminar las actuaciones previas ni mantener dos asignaciones vigentes para la misma solicitud.<br><br>**Escenario 3: Destinatario o solicitud no habilitados para asignación**<br>**Dado que** el destinatario no posee una cuenta activa con el rol requerido o la solicitud ya no se encuentra activa<br>**Cuando** se intenta asignar o reasignar la solicitud<br>**Entonces** el sistema rechaza la operación, comunica la condición incumplida y conserva sin cambios la asignación existente.<br><br>**Escenario 4: Consulta del trabajo asignado**<br>**Dado que** un analista autenticado tiene solicitudes bajo su responsabilidad<br>**Cuando** consulta las solicitudes que tiene asignadas<br>**Entonces** el sistema devuelve las que corresponden a su asignación vigente con su prioridad, fecha requerida y estado, excluye las reasignadas a otro analista de ese conjunto y mantiene los controles de acceso asociados a su rol. | EP03 |
+Las historias To-Be definen mejoras para el siguiente ciclo de experimentación de SmartQuote. La trazabilidad indica la pregunta y el experimento que orientan cada mejora, así como el alcance de su validación. Las tarjetas exploratorias EC07 y EC08 se vinculan con preguntas de investigación y no tienen hipótesis asociadas.
+
+| User Story ID | User | Priority | Epic ID | Título | Descripción | Criterios de aceptación |
+| --- | --- | --- | --- | --- | --- | --- |
+| US-TB01 | Especialista de producción y sanidad | Alta | EP03 | Formalizar una corrección técnica con una propuesta estructurada | Como especialista de producción y sanidad, deseo proponer un cambio con el valor anterior, el nuevo y su unidad para evitar que adquisiciones interprete texto libre como una modificación autorizada. | **Escenario 1: Propuesta trazable**<br>**Dado que** existe una aclaración abierta para un requisito vigente<br>**Cuando** el especialista propone un nuevo operador, valor o unidad e indica el motivo<br>**Entonces** el sistema conserva ambas especificaciones y vincula la propuesta a la aclaración sin cambiar el requisito vigente.<br><br>**Escenario 2: Decisión sobre la propuesta**<br>**Dado que** existe una propuesta pendiente basada en la versión vigente<br>**Cuando** el responsable autorizado acepta o rechaza la propuesta con motivo<br>**Entonces** el sistema registra la decisión y su autor; si se acepta crea una versión del requisito y deja sin vigencia las evaluaciones afectadas; si se rechaza conserva el requisito.<br><br>**Escenario 3: Propuesta desactualizada**<br>**Dado que** la versión del requisito cambia después de presentar la propuesta<br>**Cuando** el responsable intenta aceptarla<br>**Entonces** el sistema impide aplicarla e informa qué versión requiere revisión. |
+| US-TB02 | Especialista de producción y sanidad | Media | EP03 | Ajustar una ocurrencia de abastecimiento sin alterar su programación | Como especialista de producción y sanidad, deseo corregir cantidades, fecha y requisitos de una ocurrencia todavía en borrador para adaptar esa solicitud al lote actual sin alterar las próximas ocurrencias. | **Escenario 1: Ajuste puntual**<br>**Dado que** existe un borrador generado por una programación activa<br>**Cuando** el especialista autorizado modifica la cantidad o las condiciones requeridas<br>**Entonces** el sistema conserva el vínculo con la ocurrencia y guarda los cambios solo en ese borrador.<br><br>**Escenario 2: Envío con datos completos**<br>**Dado que** el borrador ajustado aún tiene un requisito obligatorio incompleto<br>**Cuando** el especialista intenta enviarlo<br>**Entonces** el sistema indica el ítem y requisito pendientes y conserva el borrador para corregirlo.<br><br>**Escenario 3: Siguiente ocurrencia**<br>**Dado que** se envía un borrador ajustado y llega la siguiente fecha programada<br>**Cuando** el sistema genera la nueva ocurrencia<br>**Entonces** el nuevo borrador utiliza la configuración vigente de la programación y queda identificado como una ocurrencia distinta. |
+| US-TB03 | Jefe de adquisiciones | Alta | EP05 | Explicar qué cambia entre dos simulaciones guardadas | Como jefe de adquisiciones, deseo contrastar dos resultados guardados sobre las mismas ofertas y requisitos para entender qué ponderación y aportes al puntaje explican los cambios de posición. | **Escenario 1: Cambios atribuibles a la ponderación**<br>**Dado que** existen dos simulaciones de la misma solicitud con las mismas ofertas y requisitos y pesos distintos<br>**Cuando** el jefe las compara<br>**Entonces** el sistema informa por proveedor la diferencia de posición, puntaje y aporte ponderado por criterio e identifica si cambia la oferta líder.<br><br>**Escenario 2: Entradas distintas**<br>**Dado que** las dos simulaciones corresponden a versiones distintas de ofertas o requisitos<br>**Cuando** el jefe solicita compararlas<br>**Entonces** el sistema identifica las entradas distintas y advierte que el cambio de ranking no se puede atribuir exclusivamente a los pesos. |
+| US-TB04 | Analista de adquisiciones | Media | EP05 | Probar una alternativa distribuida fijando un proveedor por ítem | Como analista de adquisiciones, deseo simular una combinación con una oferta elegible fijada en un ítem para comparar un compromiso operativo con la recomendación automática antes de decidir. | **Escenario 1: Simulación con restricción**<br>**Dado que** una cotización elegible cubre el ítem fijado y hay ofertas elegibles para el resto<br>**Cuando** el analista ejecuta la variante con esa cotización fijada<br>**Entonces** el sistema respeta la selección, calcula los demás ítems y muestra el total de la combinación junto con la diferencia respecto de la combinación sin fijaciones.<br><br>**Escenario 2: Oferta fijada no elegible**<br>**Dado que** la cotización fijada no cumple un requisito obligatorio o no cubre la cantidad<br>**Cuando** el analista ejecuta la variante<br>**Entonces** el sistema indica el ítem y el motivo y no devuelve la combinación como viable. |
+| US-TB05 | Analista de adquisiciones | Media | EP03 | Conservar el siguiente paso al reasignar una solicitud | Como analista de adquisiciones, deseo recibir el punto de continuación cuando se me reasigna una solicitud para retomar el trabajo pendiente sin repetir verificaciones ni perder acuerdos. | **Escenario 1: Traspaso registrado**<br>**Dado que** la solicitud está activa y corresponde reasignarla a otro analista autorizado<br>**Cuando** el jefe confirma la reasignación indicando un siguiente paso y una nota de contexto<br>**Entonces** el sistema vincula el traspaso a la solicitud y registra quién entrega, quién recibe, qué debe continuar y cuándo se realizó.<br><br>**Escenario 2: Continuidad del trabajo**<br>**Dado que** existe una reasignación vigente y la solicitud ya tiene decisiones o verificaciones registradas<br>**Cuando** el nuevo responsable consulta la solicitud<br>**Entonces** el sistema entrega el siguiente paso, la nota de contexto y los registros previos permitidos por su rol sin alterar su estado. |
+| US-TB06 | Analista de adquisiciones | Alta | EP04 | Resolver valores contradictorios en cotizaciones | Como analista de adquisiciones, deseo revisar valores contradictorios del mismo campo con sus fuentes para evitar que un importe ambiguo llegue a una simulación. | **Escenario 1: Conflicto de valores**<br>**Dado que** dos pasajes de una cotización presentan valores distintos y aplicables al mismo campo obligatorio<br>**Cuando** el sistema procesa la cotización<br>**Entonces** el sistema registra los candidatos con sus referencias, deja el campo pendiente de decisión y excluye la cotización de la simulación mientras siga sin verificar.<br><br>**Escenario 2: Resolución auditable**<br>**Dado que** existe un conflicto pendiente con evidencia disponible<br>**Cuando** el analista confirma un candidato y registra el motivo<br>**Entonces** el sistema conserva el valor confirmado, los candidatos descartados, las referencias y el autor de la revisión. |
+| US-TB07 | Analista de adquisiciones | Alta | EP04 | Marcar un fragmento exacto como sustento de una corrección | Como analista de adquisiciones, deseo vincular la corrección con el fragmento preciso del PDF del que obtuve el dato para permitir que otro evaluador reproduzca la verificación. | **Escenario 1: Sustento preciso**<br>**Dado que** existe un campo extraído que requiere corrección y el fragmento fuente pertenece a la versión vigente del PDF<br>**Cuando** el analista registra el valor corregido y vincula la página y el fragmento<br>**Entonces** el sistema conserva la referencia verificable junto con el valor original, el valor corregido y el autor.<br><br>**Escenario 2: Sustento incompatible**<br>**Dado que** la referencia indica una página inexistente o una versión distinta del PDF<br>**Cuando** el analista intenta confirmar la corrección con esa referencia<br>**Entonces** el sistema rechaza el sustento e identifica la inconsistencia sin guardar la corrección. |
+| US-TB08 | Analista de adquisiciones | Media | EP05 | Exportar el comparativo de una simulación en Excel | Como analista de adquisiciones, deseo exportar el comparativo de una simulación guardada para compartir el sustento de compra sin rehacer el cuadro manualmente. | **Escenario 1: Exportación reproducible**<br>**Dado que** existe una simulación guardada accesible para el analista<br>**Cuando** el analista exporta el comparativo<br>**Entonces** el archivo identifica la ejecución y reproduce sus pesos, precios y plazos considerados, ranking y motivos de exclusión; incluye moneda original y tasa cuando se aplicó conversión.<br><br>**Escenario 2: Ofertas editadas después**<br>**Dado que** una cotización cambia después de la simulación guardada<br>**Cuando** el analista exporta el comparativo de la ejecución anterior<br>**Entonces** el archivo contiene los datos de la ejecución seleccionada sin incorporar cambios posteriores. |
+| US-TB09 | Especialista de producción y sanidad | Alta | EP03 | Guardar y retomar una solicitud puntual incompleta | Como especialista de producción y sanidad, deseo guardar una solicitud puntual como borrador y completarla después desde el móvil para evitar volver a registrar la información al reunir los datos del insumo en distintos momentos. | **Escenario 1: Registro parcial**<br>**Dado que** el especialista inició una solicitud puntual que todavía no reúne todos los datos obligatorios<br>**Cuando** el especialista guarda el trabajo y lo retoma con su cuenta<br>**Entonces** el sistema recupera el mismo borrador y los datos registrados y lo mantiene fuera de la cola de adquisiciones.<br><br>**Escenario 2: Envío del borrador**<br>**Dado que** el especialista retoma el borrador y completa sus datos obligatorios<br>**Cuando** el especialista lo envía<br>**Entonces** el sistema valida el contenido y registra una única solicitud enviada visible para adquisiciones.<br><br>**Escenario 3: Borrador de otro usuario**<br>**Dado que** existe un borrador que pertenece a otro especialista<br>**Cuando** un usuario sin autorización intenta consultarlo o enviarlo<br>**Entonces** el sistema deniega la operación sin divulgar su contenido. |
+| US-TB10 | Jefe de adquisiciones | Alta | EP06 | Recuperar el resultado de una aprobación interrumpida | Como jefe de adquisiciones, deseo comprobar desde otra sesión si una aprobación ya generó una orden para recuperar el resultado tras una desconexión y evitar duplicados. | **Escenario 1: Orden ya emitida**<br>**Dado que** la aprobación creó una orden pero el usuario perdió la respuesta y volvió a iniciar sesión<br>**Cuando** el jefe autorizado consulta el resultado de esa decisión<br>**Entonces** el sistema devuelve la orden existente vinculada con la decisión y no emite otra.<br><br>**Escenario 2: Aprobación sin confirmar**<br>**Dado que** la decisión no tiene una aprobación confirmada ni una orden persistida<br>**Cuando** el jefe consulta su resultado<br>**Entonces** el sistema informa que la emisión no está confirmada y mantiene las validaciones habituales para cualquier intento de aprobación posterior. |
 
 **Trazabilidad experimental**
 
-
-| Historia | Pregunta, hipótesis y experimento relacionados | Alcance de la relación |
+| Historia | Pregunta, hipótesis y tarjeta | Validación prevista |
 | --- | --- | --- |
-| US15 | Q08; EC07; sin hipótesis, por tratarse de una pregunta exploratoria. | Relación parcial: Q08 y EC07 exploran el intercambio de información y las interpretaciones distintas entre áreas; no evalúan directamente la consulta, respuesta ni revisión de requisitos en SmartQuote. |
-| US16 | Sin pregunta, hipótesis ni tarjeta específica en 8.1–8.2. | Los experimentos existentes sobre registro de solicitudes no evalúan la programación, sus ocurrencias ni su suspensión. |
-| US17 | Sin pregunta, hipótesis ni tarjeta específica en 8.1–8.2. | Las preguntas y tarjetas actuales no evalúan las alertas preventivas ni sus condiciones de seguimiento. |
-| US18 | Sin pregunta, hipótesis ni tarjeta específica en 8.1–8.2. | Las tarjetas actuales no estudian las decisiones de habilitación ni el bloqueo de adjudicaciones a proveedores no habilitados. |
-| US19 | Q04; HW04 / H0-04; EC04. | Relación parcial: EC04 compara escenarios con pesos distintos y verifica coherencia y repetibilidad. No evalúa por sí sola todos los escenarios del análisis de sensibilidad ni la promoción de una configuración. |
-| US20 | Sin pregunta, hipótesis ni tarjeta específica en 8.1–8.2. | Las tarjetas actuales no evalúan el registro del presupuesto, el límite global ni el control de sus versiones. |
-| US21 | Q04, HW04 / H0-04 y EC04; Q07, HW06 / H0-06 y EC06. | Relación parcial: EC04 aborda coherencia y exclusión en la simulación; EC06 estudia la idempotencia de una aprobación. Sus diseños actuales no verifican de forma específica la distribución por ítem ni la idempotencia del conjunto de órdenes. |
-| US22 | Q06; sin hipótesis ni tarjeta específica. | Relación parcial: Q06 indaga la comprensión del estado y la responsabilidad pendiente. No evalúa directamente la asignación, la reasignación ni la bandeja de trabajo; su cobertura se contempla junto con Q05 si el tiempo de la sesión lo permite. |
-
+| US-TB01 | Q08 / EC07 | Explorar qué datos se interpretan de forma distinta. La propuesta estructurada deberá validarse en el recorrido To-Be. |
+| US-TB02 | Q05 / HW05 / EC05 | Evaluar la completitud de un borrador generado en una variante To-Be del registro móvil. |
+| US-TB03 | Q04 / HW04 / EC04 | Probar la comparación entre escenarios sobre entradas equivalentes y contrastar los cambios con el cálculo esperado. |
+| US-TB04 | Q04 / HW04 / EC04 | Extender la prueba de coherencia y exclusión a una variante distribuida con una restricción explícita. |
+| US-TB05 | Q08 / EC07; Q06 como pregunta complementaria | Explorar qué información se pierde al cambiar de responsable y observar la comprensión del siguiente paso en la validación To-Be. |
+| US-TB06 | Q01 / HW01 / EC01 | Incluir casos con valores contradictorios en el corpus y verificar que se conserve evidencia sin escoger arbitrariamente. |
+| US-TB07 | Q03 / HW03 / EC03 | Observar si el analista puede localizar y señalar el sustento exacto durante una tarea de corrección. |
+| US-TB08 | Q09 / Q14 / EC08; Q02 / HW02 / EC02 como apoyo | EC08 describe el cuadro manual. El ahorro de exportación se mide con una tarea específica que separa estructuración y preparación del cuadro. |
+| US-TB09 | Q05 / HW05 / EC05 | Medir completitud y éxito sin ayuda en una variante de registro con una pausa entre captura y envío. |
+| US-TB10 | Q07 / HW06 / EC06 | Extender el ensayo de reintentos a una consulta posterior desde otra sesión, usando la misma decisión de compra como referencia. |
 
 ### 8.3.2. To-Be Product Backlog
 
-El backlog To-Be reúne las ocho historias de la sección 8.3.1. La prioridad conserva el orden 21–28 del Product Backlog (3.3) y la estimación de las tarjetas de Sprint 3 (5.2.1). Los resultados experimentales podrán sustentar un cambio de prioridad en el tablero existente. La evidencia por obtener se indica en la última columna.
+El backlog ordena las mejoras por su contribución a completar solicitudes, evitar errores en la evaluación de cotizaciones y sustentar la decisión de compra. Los Story Points son estimaciones iniciales para la planificación del ciclo To-Be.
 
-| Prioridad To-Be | ID | Historia y tarjeta de Trello | Story Points | Trazabilidad experimental | Evidencia por obtener |
-|---|---|---|---|---|---|
-| 21 | US22 | [Asignar y reasignar solicitudes a un analista responsable](https://trello.com/c/41WZ6l5p/21-sprint-3-us22-asignar-y-reasignar-solicitudes-a-un-analista-responsable-3-sp) | 3 | Q06 (parcial). | Verificar responsable único y visibilidad de la solicitud tras reasignarla. |
-| 22 | US15 | [Resolver aclaraciones técnicas entre adquisiciones y producción](https://trello.com/c/BLO1fgK0/22-sprint-3-us15-resolver-aclaraciones-t%C3%A9cnicas-entre-adquisiciones-y-producci%C3%B3n-5-sp) | 5 | Q08 / EC07 (parcial). | Validar que la aclaración y la respuesta queden vinculadas a la solicitud. |
-| 23 | US18 | [Habilitar o suspender proveedores para nuevas compras](https://trello.com/c/wG96Xf2M/23-sprint-3-us18-habilitar-o-suspender-proveedores-para-nuevas-compras-5-sp) | 5 | Sin experimento específico. | Comprobar que un proveedor suspendido quede excluido de nuevas adjudicaciones. |
-| 24 | US20 | [Controlar el presupuesto de una adquisición](https://trello.com/c/PPzNYa5f/24-sprint-3-us20-controlar-el-presupuesto-de-una-adquisici%C3%B3n-5-sp) | 5 | Sin experimento específico. | Comprobar el control del límite vigente antes de aprobar. |
-| 25 | US21 | [Simular una compra distribuida entre proveedores](https://trello.com/c/QWnN8s0k/25-sprint-3-us21-simular-una-compra-distribuida-entre-proveedores-8-sp) | 8 | Q04 / HW04 / EC04 y Q07 / HW06 / EC06 (parcial). | Comprobar cobertura por ítem e idempotencia del conjunto de órdenes. |
-| 26 | US19 | [Analizar la sensibilidad de la recomendación de compra](https://trello.com/c/ixzniBOQ/26-sprint-3-us19-analizar-la-sensibilidad-de-la-recomendaci%C3%B3n-de-compra-5-sp) | 5 | Q04 / HW04 / EC04 (parcial). | Comparar la estabilidad de la recomendación bajo distintos pesos. |
-| 27 | US16 | [Programar solicitudes recurrentes de insumos](https://trello.com/c/F24XwuWV/27-sprint-3-us16-programar-solicitudes-recurrentes-de-insumos-8-sp) | 8 | Sin experimento específico. | Validar generación única por ocurrencia, revisión y suspensión. |
-| 28 | US17 | [Recibir alertas anticipadas del vencimiento de cotizaciones](https://trello.com/c/9hi3BEw9/28-sprint-3-us17-recibir-alertas-anticipadas-del-vencimiento-de-cotizaciones-3-sp) | 3 | Sin experimento específico. | Comprobar el aviso previo al vencimiento y su deduplicación. |
+| # Orden | User Story Id | Título | Descripción | Story Points |
+| ---: | --- | --- | --- | ---: |
+| 1 | US-TB09 | Guardar y retomar una solicitud puntual incompleta | Como especialista de producción y sanidad, deseo guardar una solicitud puntual como borrador y completarla después desde el móvil para evitar volver a registrar la información al reunir los datos del insumo en distintos momentos. | 5 |
+| 2 | US-TB01 | Formalizar una corrección técnica con una propuesta estructurada | Como especialista de producción y sanidad, deseo proponer un cambio con el valor anterior, el nuevo y su unidad para evitar que adquisiciones interprete texto libre como una modificación autorizada. | 5 |
+| 3 | US-TB06 | Resolver valores contradictorios en cotizaciones | Como analista de adquisiciones, deseo revisar valores contradictorios del mismo campo con sus fuentes para evitar que un importe ambiguo llegue a una simulación. | 5 |
+| 4 | US-TB07 | Marcar un fragmento exacto como sustento de una corrección | Como analista de adquisiciones, deseo vincular la corrección con el fragmento preciso del PDF del que obtuve el dato para permitir que otro evaluador reproduzca la verificación. | 5 |
+| 5 | US-TB03 | Explicar qué cambia entre dos simulaciones guardadas | Como jefe de adquisiciones, deseo contrastar dos resultados guardados sobre las mismas ofertas y requisitos para entender qué ponderación y aportes al puntaje explican los cambios de posición. | 5 |
+| 6 | US-TB10 | Recuperar el resultado de una aprobación interrumpida | Como jefe de adquisiciones, deseo comprobar desde otra sesión si una aprobación ya generó una orden para recuperar el resultado tras una desconexión y evitar duplicados. | 5 |
+| 7 | US-TB04 | Probar una alternativa distribuida fijando un proveedor por ítem | Como analista de adquisiciones, deseo simular una combinación con una oferta elegible fijada en un ítem para comparar un compromiso operativo con la recomendación automática antes de decidir. | 5 |
+| 8 | US-TB08 | Exportar el comparativo de una simulación en Excel | Como analista de adquisiciones, deseo exportar el comparativo de una simulación guardada para compartir el sustento de compra sin rehacer el cuadro manualmente. | 3 |
+| 9 | US-TB05 | Conservar el siguiente paso al reasignar una solicitud | Como analista de adquisiciones, deseo recibir el punto de continuación cuando se me reasigna una solicitud para retomar el trabajo pendiente sin repetir verificaciones ni perder acuerdos. | 3 |
+| 10 | US-TB02 | Ajustar una ocurrencia de abastecimiento sin alterar su programación | Como especialista de producción y sanidad, deseo corregir cantidades, fecha y requisitos de una ocurrencia todavía en borrador para adaptar esa solicitud al lote actual sin alterar las próximas ocurrencias. | 3 |
+
+### 8.3.3. Pipeline-supported, Experiment-Driven To-Be Software Platform Lifecycle
+
+#### 8.3.3.1. To-Be Sprint Backlogs
+
+#### 8.3.3.2. Implemented To-Be Landing Page Evidence
+
+#### 8.3.3.3. Implemented To-Be Frontend-Web Application Evidence
+
+#### 8.3.3.4. Implemented To-Be Native-Mobile Application Evidence
+
+#### 8.3.3.5. Implemented To-Be RESTful API and/or Serverless Backend Evidence
+
+#### 8.3.3.6. Team Collaboration Insights
+
+### 8.3.4. To-Be Validation Interviews
+
+#### 8.3.4.1. Diseño de Entrevistas
+
+El objetivo es observar si los participantes comprenden la propuesta de SmartQuote y pueden completar los flujos To-Be de su rol en la Landing Page, la aplicación web y la aplicación móvil. La Landing Page se evalúa como punto de entrada y las aplicaciones se evalúan mediante tareas del proceso de compra.
+
+**Formato y protocolo.** Se planifican cuatro sesiones individuales moderadas, dos por segmento, de **8 a 10 minutos** por participante.
+
+1. **Bienvenida y consentimiento (1 minuto).** Explicar el propósito académico, solicitar autorización para grabar la pantalla y el video de la sesión e informar que la grabación se compartirá mediante un enlace privado para la evaluación. El participante puede omitir preguntas o detener la sesión.
+2. **Tareas moderadas (5 a 6 minutos).** Leer las tres consignas del segmento sin indicar qué botones presionar. Observar el primer intento y registrar cualquier ayuda brindada después de un bloqueo.
+3. **Preguntas de cierre (2 a 3 minutos).** Recoger la apreciación del participante sobre la información que utilizó, la principal dificultad y el primer cambio que haría.
+
+**Entorno de prueba.** Se utiliza la versión To-Be con cuentas de prueba preparadas por rol, datos ficticios y casos controlados. Antes de cada sesión se comprueba que la web y el móvil accedan al mismo entorno y que estén disponibles los casos asignados al participante. Se recoge previamente su función, experiencia con el proceso y dispositivo habitual.
+
+**Segmento 1 — Área de Adquisiciones (analistas y jefes de compras)**
+
+| Tarea | Producto | Consigna para el participante | Evidencia observable esperada |
+| --- | --- | --- | --- |
+| A1 | Landing Page | Revise la presentación de SmartQuote. Explique cómo le serviría para evaluar cotizaciones y encuentre el acceso a la aplicación web. | Describe una capacidad que corresponde a su trabajo y localiza el acceso correcto. |
+| A2 | Aplicación web | **Analista:** revise la cotización de prueba que muestra dos totales distintos. Determine cuál corresponde a la oferta y sustente la corrección con el fragmento del PDF. **Jefe:** compare dos simulaciones guardadas con las mismas ofertas y pesos distintos. Explique qué criterio cambia o mantiene la oferta líder. | El analista confirma el dato con una justificación y una referencia verificable (US-TB06 y US-TB07). El jefe identifica el efecto de los pesos sobre el puntaje o la posición (US-TB03). |
+| A3 | Aplicación móvil | **Analista:** abra la solicitud que se le acaba de reasignar e indique qué debe hacer primero y qué verificación puede reutilizar. **Jefe:** vuelva a iniciar sesión después de una desconexión simulada y compruebe si ya se emitió la orden del caso. | El analista recupera el contexto y el siguiente paso (US-TB05). El jefe identifica la orden existente sin iniciar otra aprobación (US-TB10). |
+
+Para evaluar US-TB04 o US-TB08, se puede sustituir A2 del analista por una de estas consignas: «Fije el proveedor indicado para un ítem y compare la combinación obtenida con la propuesta automática» o «Exporte en Excel la simulación guardada e identifique qué ejecución contiene el archivo». Se observa, respectivamente, si identifica la diferencia del total o si obtiene el comparativo de la ejecución seleccionada.
+
+**Segmento 2 — Área de Producción y Sanidad (especialistas, veterinarios y jefes de granja)**
+
+| Tarea | Producto | Consigna para el participante | Evidencia observable esperada |
+| --- | --- | --- | --- |
+| P1 | Landing Page | Revise la presentación como responsable de una necesidad de insumos. Explique en qué parte de su trabajo usaría SmartQuote y localice el acceso a la plataforma. | Reconoce el papel de producción y sanidad en el proceso y localiza el acceso correcto. |
+| P2 | Aplicación móvil | Empiece una solicitud de alimento con los datos de la ficha. Guarde el borrador mientras falta el porcentaje de proteína. Retómelo cuando reciba ese valor, complete la solicitud y envíela. | Recupera los datos guardados y envía una única solicitud con los campos obligatorios completos (US-TB09). |
+| P3 | Aplicación web | Abra la solicitud con una aclaración pendiente. Proponga cambiar la proteína cruda mínima de 20 % a 21 %, indique el motivo y compruebe qué valor sigue vigente. | Registra el valor propuesto y su justificación. Distingue la propuesta pendiente del requisito vigente (US-TB01). |
+
+Para evaluar US-TB02, se puede sustituir P2 por esta consigna: «Cambie la cantidad del borrador generado de 1 000 a 800 kg para esta compra y compruebe qué cantidad se mantiene en la programación». Se observa si distingue el cambio de una ocurrencia del ajuste de la programación.
+
+**Criterios de evaluación y registro**
+
+| Resultado por tarea | Criterio |
+| --- | --- |
+| Lograda sin ayuda | Alcanza la evidencia esperada sin intervención del moderador. |
+| Lograda con ayuda | Alcanza la evidencia esperada después de recibir una pista o indicación. |
+| No lograda | Intenta la tarea y no alcanza la evidencia esperada. |
+| No evaluada | No se ejecuta por alcance, permisos del rol o disponibilidad del entorno. Se anota el motivo. |
+
+En el registro de **8.3.4.2** se consigna el resultado, el tiempo aproximado por tarea, los errores, las ayudas brindadas y las expresiones relevantes del participante. El éxito sin ayuda y los errores alimentan M04 y M06. En el registro móvil se verifica además la completitud de los campos obligatorios (M12).
+
+**Preguntas de cierre**
+
+1. Para Adquisiciones: «¿Qué información le resultó más útil para comprobar el dato, explicar la recomendación o retomar el trámite?». Para Producción y Sanidad: «¿Qué información le resultó más útil para completar la solicitud o distinguir el requisito vigente de la corrección propuesta?».
+2. «¿Qué parte del recorrido le resultó más difícil o diferente de su trabajo habitual?».
+3. «Si pudiera cambiar algo de esta experiencia en primer lugar, ¿qué cambiaría y por qué?».
+
+#### 8.3.4.2. Registro de Entrevistas
+
+## 8.4. Experiment Aftermath & Analysis
+
+### 8.4.1. Analysis and Interpretation of Results
+
+### 8.4.2. Re-scored and Re-prioritized Question Backlog
+
+## 8.5. Continuous Learning
+
+### 8.5.1. Shareback Session Artifacts: Learning Workflow
+
+## 8.6. To-Be Software Platform Pre-launch
+
+### 8.6.1. About-the-Product Intro Video
+
+### 8.6.2. Resumen usando Gees Framework
+
+# Matriz de Evaluación Ética y de Impacto
 
 # Conclusiones
 
@@ -7732,6 +7841,10 @@ El desarrollo documental de SmartQuote permite establecer las siguientes conclus
 3. Priorizar la construcción de un vertical slice integrado —solicitud, carga, extracción, verificación, simulación y orden— antes de ampliar funcionalidades. Cada contexto debe contar con pruebas unitarias, escenarios BDD, pruebas de contrato del API y una prueba de extremo a extremo; el pipeline de GitHub Actions debe bloquear la integración cuando fallen compilación, análisis, pruebas o validaciones de seguridad.
 
 4. Formalizar la evaluación técnica del componente de IA con un corpus mínimo de quince cotizaciones anonimizadas de al menos tres estructuras, una referencia verificada por campo y umbrales de confianza configurables. Los datos bajo el umbral deben pasar a revisión manual, conservar el origen y la corrección, y alimentar métricas de calidad; además, se deben proteger documentos y credenciales mediante secretos administrados, control de acceso, registros de auditoría, monitoreo de errores y el modo `stub` para demostraciones sin conectividad.
+
+## Video App Validation
+
+## Video About-The-Team
 
 # Bibliografía
 
