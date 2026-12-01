@@ -7722,26 +7722,70 @@ El backlog ordena las mejoras por su contribución a completar solicitudes, evit
 
 | # Orden | User Story Id | Título | Descripción | Story Points |
 | ---: | --- | --- | --- | ---: |
-| 1 | US-TB09 | Guardar y retomar una solicitud puntual incompleta | Como especialista de producción y sanidad, deseo guardar una solicitud puntual como borrador y completarla después desde el móvil para evitar volver a registrar la información al reunir los datos del insumo en distintos momentos. | 5 |
-| 2 | US-TB01 | Formalizar una corrección técnica con una propuesta estructurada | Como especialista de producción y sanidad, deseo proponer un cambio con el valor anterior, el nuevo y su unidad para evitar que adquisiciones interprete texto libre como una modificación autorizada. | 5 |
-| 3 | US-TB06 | Resolver valores contradictorios en cotizaciones | Como analista de adquisiciones, deseo revisar valores contradictorios del mismo campo con sus fuentes para evitar que un importe ambiguo llegue a una simulación. | 5 |
-| 4 | US-TB07 | Marcar un fragmento exacto como sustento de una corrección | Como analista de adquisiciones, deseo vincular la corrección con el fragmento preciso del PDF del que obtuve el dato para permitir que otro evaluador reproduzca la verificación. | 5 |
-| 5 | US-TB03 | Explicar qué cambia entre dos simulaciones guardadas | Como jefe de adquisiciones, deseo contrastar dos resultados guardados sobre las mismas ofertas y requisitos para entender qué ponderación y aportes al puntaje explican los cambios de posición. | 5 |
-| 6 | US-TB10 | Recuperar el resultado de una aprobación interrumpida | Como jefe de adquisiciones, deseo comprobar desde otra sesión si una aprobación ya generó una orden para recuperar el resultado tras una desconexión y evitar duplicados. | 5 |
-| 7 | US-TB04 | Probar una alternativa distribuida fijando un proveedor por ítem | Como analista de adquisiciones, deseo simular una combinación con una oferta elegible fijada en un ítem para comparar un compromiso operativo con la recomendación automática antes de decidir. | 5 |
-| 8 | US-TB08 | Exportar el comparativo de una simulación en Excel | Como analista de adquisiciones, deseo exportar el comparativo de una simulación guardada para compartir el sustento de compra sin rehacer el cuadro manualmente. | 3 |
-| 9 | US-TB05 | Conservar el siguiente paso al reasignar una solicitud | Como analista de adquisiciones, deseo recibir el punto de continuación cuando se me reasigna una solicitud para retomar el trabajo pendiente sin repetir verificaciones ni perder acuerdos. | 3 |
-| 10 | US-TB02 | Ajustar una ocurrencia de abastecimiento sin alterar su programación | Como especialista de producción y sanidad, deseo corregir cantidades, fecha y requisitos de una ocurrencia todavía en borrador para adaptar esa solicitud al lote actual sin alterar las próximas ocurrencias. | 3 |
+| 1 | [US-TB09](https://trello.com/c/xbjZBmFD) | Guardar y retomar una solicitud puntual incompleta | Como especialista de producción y sanidad, deseo guardar una solicitud puntual como borrador y completarla después desde el móvil para evitar volver a registrar la información al reunir los datos del insumo en distintos momentos. | 5 |
+| 2 | [US-TB01](https://trello.com/c/xEWjnlX8) | Formalizar una corrección técnica con una propuesta estructurada | Como especialista de producción y sanidad, deseo proponer un cambio con el valor anterior, el nuevo y su unidad para evitar que adquisiciones interprete texto libre como una modificación autorizada. | 5 |
+| 3 | [US-TB06](https://trello.com/c/QotlYLVY) | Resolver valores contradictorios en cotizaciones | Como analista de adquisiciones, deseo revisar valores contradictorios del mismo campo con sus fuentes para evitar que un importe ambiguo llegue a una simulación. | 5 |
+| 4 | [US-TB07](https://trello.com/c/ErLu73EU) | Marcar un fragmento exacto como sustento de una corrección | Como analista de adquisiciones, deseo vincular la corrección con el fragmento preciso del PDF del que obtuve el dato para permitir que otro evaluador reproduzca la verificación. | 5 |
+| 5 | [US-TB03](https://trello.com/c/a9IOm0y7) | Explicar qué cambia entre dos simulaciones guardadas | Como jefe de adquisiciones, deseo contrastar dos resultados guardados sobre las mismas ofertas y requisitos para entender qué ponderación y aportes al puntaje explican los cambios de posición. | 5 |
+| 6 | [US-TB10](https://trello.com/c/q4sY0HA9) | Recuperar el resultado de una aprobación interrumpida | Como jefe de adquisiciones, deseo comprobar desde otra sesión si una aprobación ya generó una orden para recuperar el resultado tras una desconexión y evitar duplicados. | 5 |
+| 7 | [US-TB04](https://trello.com/c/0YxPyEvV) | Probar una alternativa distribuida fijando un proveedor por ítem | Como analista de adquisiciones, deseo simular una combinación con una oferta elegible fijada en un ítem para comparar un compromiso operativo con la recomendación automática antes de decidir. | 5 |
+| 8 | [US-TB08](https://trello.com/c/V6v2Oexd) | Exportar el comparativo de una simulación en Excel | Como analista de adquisiciones, deseo exportar el comparativo de una simulación guardada para compartir el sustento de compra sin rehacer el cuadro manualmente. | 3 |
+| 9 | [US-TB05](https://trello.com/c/oJ30bHgB) | Conservar el siguiente paso al reasignar una solicitud | Como analista de adquisiciones, deseo recibir el punto de continuación cuando se me reasigna una solicitud para retomar el trabajo pendiente sin repetir verificaciones ni perder acuerdos. | 3 |
+| 10 | [US-TB02](https://trello.com/c/1X6aYPxP) | Ajustar una ocurrencia de abastecimiento sin alterar su programación | Como especialista de producción y sanidad, deseo corregir cantidades, fecha y requisitos de una ocurrencia todavía en borrador para adaptar esa solicitud al lote actual sin alterar las próximas ocurrencias. | 3 |
+
+Las diez tarjetas se registraron en el [Product Backlog de SmartQuote](https://trello.com/b/8zqlWB0a) en el orden de la tabla. El tablero es visible para el espacio de trabajo.
+
+![Product Backlog en Trello filtrado por TB2. El encabezado muestra las diez coincidencias y la captura incluye las primeras tarjetas priorizadas.](assets/requirements/trello-tb2-backlog.jpg)
 
 ### 8.3.3. Pipeline-supported, Experiment-Driven To-Be Software Platform Lifecycle
 
 #### 8.3.3.1. To-Be Sprint Backlogs
+
+El Sprint 4 del TB2 toma las diez historias priorizadas en [8.3.2](#832-to-be-product-backlog). El desglose enumera las tareas de la app Flutter y su validación funcional. Las horas son estimaciones iniciales. Cada tarjeta de [Trello](https://trello.com/b/8zqlWB0a) contiene el checklist correspondiente. La validación de cada historia queda pendiente hasta ejecutar sus escenarios de aceptación en la app.
+
+| Sprint # | User Story Id / Title | Work-Item / Task Id / Title | Description | Estimation Hours | Assigned To | Status |
+| ---: | --- | --- | --- | ---: | --- | --- |
+| 4 | [US-TB09](https://trello.com/c/xbjZBmFD) / Guardar y retomar una solicitud puntual incompleta | TB09-M / Integración móvil | Guardar el borrador con el backend y recuperar el formulario de una solicitud puntual. | 6 | Luis Alexis Bardales Tejada | Pendiente |
+| 4 | [US-TB09](https://trello.com/c/xbjZBmFD) / Guardar y retomar una solicitud puntual incompleta | TB09-V / Validación funcional | Comprobar privacidad del borrador, campos incompletos permitidos y envío con validación completa. | 2 | Luis Alexis Bardales Tejada | Pendiente |
+| 4 | [US-TB01](https://trello.com/c/xEWjnlX8) / Formalizar una corrección técnica con una propuesta estructurada | TB01-M / Integración móvil | Mostrar la propuesta con valor anterior, valor nuevo y unidad en el flujo de aclaraciones. | 6 | Luis Alexis Bardales Tejada | Pendiente |
+| 4 | [US-TB01](https://trello.com/c/xEWjnlX8) / Formalizar una corrección técnica con una propuesta estructurada | TB01-V / Validación funcional | Verificar propuesta auditable y rechazo de cambios inválidos o hacia una versión vencida. | 2 | Luis Alexis Bardales Tejada | Pendiente |
+| 4 | [US-TB06](https://trello.com/c/QotlYLVY) / Resolver valores contradictorios en cotizaciones | TB06-M / Integración móvil | Listar candidatos con su origen, resolver el conflicto y reflejar el bloqueo de simulación. | 8 | Luis Alexis Bardales Tejada | Pendiente |
+| 4 | [US-TB06](https://trello.com/c/QotlYLVY) / Resolver valores contradictorios en cotizaciones | TB06-V / Validación funcional | Verificar el bloqueo mientras haya conflicto y la resolución con motivo auditable. | 3 | Luis Alexis Bardales Tejada | Pendiente |
+| 4 | [US-TB07](https://trello.com/c/ErLu73EU) / Marcar un fragmento exacto como sustento de una corrección | TB07-M / Integración móvil | Vincular la corrección a página, fragmento y versión vigente del PDF. | 8 | Luis Alexis Bardales Tejada | Pendiente |
+| 4 | [US-TB07](https://trello.com/c/ErLu73EU) / Marcar un fragmento exacto como sustento de una corrección | TB07-V / Validación funcional | Verificar trazabilidad y rechazo de referencias a una página inexistente o versión distinta. | 3 | Luis Alexis Bardales Tejada | Pendiente |
+| 4 | [US-TB03](https://trello.com/c/a9IOm0y7) / Explicar qué cambia entre dos simulaciones guardadas | TB03-M / Integración móvil | Seleccionar dos ejecuciones guardadas y mostrar diferencias de ranking y aportes. | 8 | Luis Alexis Bardales Tejada | Pendiente |
+| 4 | [US-TB03](https://trello.com/c/a9IOm0y7) / Explicar qué cambia entre dos simulaciones guardadas | TB03-V / Validación funcional | Verificar comparación equivalente y rechazo de ejecuciones con entradas distintas. | 3 | Luis Alexis Bardales Tejada | Pendiente |
+| 4 | [US-TB10](https://trello.com/c/q4sY0HA9) / Recuperar el resultado de una aprobación interrumpida | TB10-M / Integración móvil | Consultar el resultado de aprobación desde una sesión nueva y mostrar la orden existente. | 6 | Luis Alexis Bardales Tejada | Pendiente |
+| 4 | [US-TB10](https://trello.com/c/q4sY0HA9) / Recuperar el resultado de una aprobación interrumpida | TB10-V / Validación funcional | Verificar recuperación sin duplicación y el estado cuando no existe emisión confirmada. | 3 | Luis Alexis Bardales Tejada | Pendiente |
+| 4 | [US-TB04](https://trello.com/c/0YxPyEvV) / Probar una alternativa distribuida fijando un proveedor por ítem | TB04-M / Integración móvil | Fijar una oferta elegible por ítem y mostrar el resultado comparado de la compra distribuida. | 8 | Luis Alexis Bardales Tejada | Pendiente |
+| 4 | [US-TB04](https://trello.com/c/0YxPyEvV) / Probar una alternativa distribuida fijando un proveedor por ítem | TB04-V / Validación funcional | Verificar que se respete la oferta fijada y se rechace una oferta no elegible. | 3 | Luis Alexis Bardales Tejada | Pendiente |
+| 4 | [US-TB08](https://trello.com/c/V6v2Oexd) / Exportar el comparativo de una simulación en Excel | TB08-M / Integración móvil | Solicitar y compartir el Excel de una simulación guardada desde el flujo de resultados. | 5 | Luis Alexis Bardales Tejada | Pendiente |
+| 4 | [US-TB08](https://trello.com/c/V6v2Oexd) / Exportar el comparativo de una simulación en Excel | TB08-V / Validación funcional | Verificar apertura del XLSX, valores de la ejecución y conservación tras cambios posteriores. | 2 | Luis Alexis Bardales Tejada | Pendiente |
+| 4 | [US-TB05](https://trello.com/c/oJ30bHgB) / Conservar el siguiente paso al reasignar una solicitud | TB05-M / Integración móvil | Mostrar el punto de continuación y restricciones de acceso cuando se reasigna la solicitud. | 5 | Luis Alexis Bardales Tejada | Pendiente |
+| 4 | [US-TB05](https://trello.com/c/oJ30bHgB) / Conservar el siguiente paso al reasignar una solicitud | TB05-V / Validación funcional | Verificar visibilidad para el nuevo responsable, revisión pendiente e historial. | 2 | Luis Alexis Bardales Tejada | Pendiente |
+| 4 | [US-TB02](https://trello.com/c/1X6aYPxP) / Ajustar una ocurrencia de abastecimiento sin alterar su programación | TB02-M / Integración móvil | Editar cantidades, fecha y requisitos en una ocurrencia de abastecimiento en borrador. | 6 | Luis Alexis Bardales Tejada | Pendiente |
+| 4 | [US-TB02](https://trello.com/c/1X6aYPxP) / Ajustar una ocurrencia de abastecimiento sin alterar su programación | TB02-V / Validación funcional | Verificar que las ocurrencias siguientes queden intactas y se rechace una edición fuera de borrador. | 2 | Luis Alexis Bardales Tejada | Pendiente |
+
+**Total estimado: 91 horas** (66 de implementación móvil y 25 de validación funcional).
 
 #### 8.3.3.2. Implemented To-Be Landing Page Evidence
 
 #### 8.3.3.3. Implemented To-Be Frontend-Web Application Evidence
 
 #### 8.3.3.4. Implemented To-Be Native-Mobile Application Evidence
+
+**Repositorio y versión de referencia.** La app Flutter está en [smartquote-native-mobile](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-native-mobile) y consume la API REST mediante `API_BASE_URL`. El [cliente HTTP y los repositorios](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-native-mobile/tree/1420f37f82068f41ce183cd626f44311a4735756/SmartquoteApp-mobile/smartquote_mobile/lib) conectan el inicio de sesión y los flujos de solicitudes, cotizaciones, evaluación y órdenes. El [README de ejecución](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-native-mobile/blob/1420f37f82068f41ce183cd626f44311a4735756/README.md) especifica la URL configurada para el servicio.
+
+| Repository | Branch | Commit | Commit Message | Evidencia |
+| --- | --- | --- | --- | --- |
+| smartquote-native-mobile | develop | [`760e861`](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-native-mobile/commit/760e8613c77c198096f3ce473926cadce9b60ff2) | feat(mobile): implement US15 technical clarifications, US16 recurring requests and US17 expiry alerts | Aclaraciones, recurrencia y alertas del ciclo previo. |
+| smartquote-native-mobile | develop | [`b9df6e4`](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-native-mobile/commit/b9df6e4da8f5064c3c3a54837a71d1e50bdb36e8) | feat(mobile): implement distributed purchasing and analyst assignment | Compra distribuida y asignación del ciclo previo. |
+| smartquote-native-mobile | develop | [`846b842`](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-native-mobile/commit/846b842d43d41084ba5682716fb351060567755c) | feat(mobile): implement US18, US19 and US20 | Habilitación, sensibilidad y presupuesto del ciclo previo. |
+| smartquote-native-mobile | develop | [`1420f37`](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-native-mobile/commit/1420f37f82068f41ce183cd626f44311a4735756) | Merge pull request #3 | Versión integrada de referencia. |
+
+La [ejecución de GitHub Actions](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-native-mobile/actions/runs/43312254808) confirma análisis estático, ejecución de pruebas y generación de un APK de depuración en `develop`. La evidencia disponible corresponde al ciclo anterior.
+
+**Avance móvil local de US-TB02.** Desde el detalle de una ocurrencia, la app Flutter recupera su contenido y versión y guarda los cambios en la ruta específica de captura. Una prueba de widget confirma que se puede guardar un requisito incompleto y que la app modifica la ocurrencia elegida sin enviar la solicitud ni invocar la programación. El análisis estático de Flutter terminó sin observaciones y pasaron 51 pruebas. Se omitió la prueba con backend en vivo, que requiere una cuenta y una API de pruebas configuradas. Faltan las demás historias móviles, las capturas de sus flujos y la validación de instalación mediante Firebase App Distribution.
 
 #### 8.3.3.5. Implemented To-Be RESTful API and/or Serverless Backend Evidence
 
