@@ -7741,7 +7741,7 @@ Las diez tarjetas se registraron en el [Product Backlog de SmartQuote](https://t
 
 #### 8.3.3.1. To-Be Sprint Backlogs
 
-El Sprint 4 del TB2 toma las diez historias priorizadas en [8.3.2](#832-to-be-product-backlog). El desglose enumera las tareas de la app Flutter y su validación funcional. Las horas son estimaciones iniciales. Cada tarjeta de [Trello](https://trello.com/b/8zqlWB0a) contiene el checklist correspondiente. La validación de cada historia queda pendiente hasta ejecutar sus escenarios de aceptación en la app.
+El Sprint 4 del TB2 toma las diez historias priorizadas en [8.3.2](#832-to-be-product-backlog). El desglose enumera las tareas de la app Flutter y su validación funcional. La tabla conserva los estados registrados al planificar el Sprint 4. Las horas son estimaciones iniciales. Cada tarjeta de [Trello](https://trello.com/b/8zqlWB0a) contiene el checklist correspondiente. La validación de cada historia queda pendiente hasta ejecutar sus escenarios de aceptación en la app.
 
 | Sprint # | User Story Id / Title | Work-Item / Task Id / Title | Description | Estimation Hours | Assigned To | Status |
 | ---: | --- | --- | --- | ---: | --- | --- |
@@ -7799,7 +7799,9 @@ SmartQuote en Flutter integra las diez historias de 8.3.1. Los repositorios de l
 <tr><td align="center"><img src="assets/mobile/tb2/tb03-comparacion-simulaciones.png" alt="US-TB03. Comparación de pesos, puntajes y aportes entre simulaciones guardadas." width="270"><br>US-TB03. Comparación de pesos, puntajes y aportes entre simulaciones guardadas.</td><td align="center"><img src="assets/mobile/tb2/tb10-recuperacion-aprobacion.png" alt="US-TB10. Recuperación de una orden ya emitida desde el resultado de una simulación." width="270"><br>US-TB10. Recuperación de una orden ya emitida desde el resultado de una simulación.</td></tr>
 </table>
 
-**Pruebas automatizadas.** El análisis estático de Flutter terminó sin observaciones y pasaron 72 pruebas. También pasó la prueba de Flutter con una sesión autenticada contra la API local. Las 28 pruebas HTTP de aceptación del backend para US-TB01–US-TB10 pasaron con PostgreSQL aislado. En el repositorio se conserva el [pull request de las diez historias](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-native-mobile/pull/5) y su [ejecución de integración continua](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-native-mobile/actions/runs/46688938889).
+**Pruebas automatizadas.** El análisis estático de Flutter terminó sin observaciones y pasaron 72 pruebas. También pasó la prueba de Flutter con una sesión autenticada contra la API local. Las 28 pruebas HTTP de aceptación del backend para US-TB01–US-TB10 pasaron con PostgreSQL aislado. En el repositorio se conserva el [pull request de las diez historias](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-native-mobile/pull/5) y la [ejecución de integración continua](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-native-mobile/actions/runs/46688938889), que completó el análisis, las pruebas y la compilación.
+
+**APK Android.** La ejecución publicó el [APK de depuración](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-native-mobile/actions/runs/46688938889/artifacts/15511198098). Paquete: `com.example.smartquote_mobile`. Versión: `1.1.0 (2)`. SHA-256: `1f4c4f912979c843f79d39ae1d7da51e1dc05e202842afe055f18a2538c60355`.
 
 **Conexión y distribución.** La consulta al entorno configurado de Azure respondió HTTP 403 el 1 de diciembre de 2026. El [contrato del backend del TB2](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-web-services/tree/b97b26fc136e0f07ab4aaad553b59a10b3eb1b42/docs) se verificó en el entorno local con las migraciones aplicadas. La validación de instalación con Firebase App Distribution sigue pendiente.
 
