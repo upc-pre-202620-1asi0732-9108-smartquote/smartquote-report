@@ -7774,18 +7774,34 @@ El Sprint 4 del TB2 toma las diez historias priorizadas en [8.3.2](#832-to-be-pr
 
 #### 8.3.3.4. Implemented To-Be Native-Mobile Application Evidence
 
-**Repositorio y versión de referencia.** La app Flutter está en [smartquote-native-mobile](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-native-mobile) y consume la API REST mediante `API_BASE_URL`. El [cliente HTTP y los repositorios](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-native-mobile/tree/1420f37f82068f41ce183cd626f44311a4735756/SmartquoteApp-mobile/smartquote_mobile/lib) conectan el inicio de sesión y los flujos de solicitudes, cotizaciones, evaluación y órdenes. El [README de ejecución](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-native-mobile/blob/1420f37f82068f41ce183cd626f44311a4735756/README.md) especifica la URL configurada para el servicio.
+SmartQuote en Flutter integra las diez historias de 8.3.1. Los repositorios de la app llaman a la API REST autenticada con la sesión del usuario. El origen se define con `API_BASE_URL` y el cliente añade `/api/v1`. Los comandos editables envían la versión que el usuario consultó. Las consultas de simulaciones y órdenes usan los identificadores de las ejecuciones persistidas.
 
-| Repository | Branch | Commit | Commit Message | Evidencia |
+| Historias | Recorrido en la aplicación móvil |
+| --- | --- |
+| US-TB01, US-TB02, US-TB05, US-TB09 | El especialista propone una corrección con el valor y la unidad, edita una ocurrencia sin cambiar su programación y guarda o retoma un borrador privado. El jefe registra el traspaso al reasignar y el analista vigente consulta el siguiente paso. |
+| US-TB06, US-TB07 | El analista identifica los candidatos contradictorios con su origen, elige el sustentado y registra correcciones con el fragmento exacto de una página del PDF. |
+| US-TB03, US-TB04, US-TB08 | La app compara simulaciones guardadas, calcula una vista previa de compra distribuida con una oferta fijada a un ítem y exporta el comparativo XLSX de una ejecución seleccionada. |
+| US-TB10 | El jefe consulta si la simulación seleccionada emitió una orden o varias, incluso en otra sesión. La consulta utiliza GET. |
+
+| Repository | Branch | Commit Id | Commit Message | Committed on (Date) |
 | --- | --- | --- | --- | --- |
-| smartquote-native-mobile | develop | [`760e861`](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-native-mobile/commit/760e8613c77c198096f3ce473926cadce9b60ff2) | feat(mobile): implement US15 technical clarifications, US16 recurring requests and US17 expiry alerts | Aclaraciones, recurrencia y alertas del ciclo previo. |
-| smartquote-native-mobile | develop | [`b9df6e4`](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-native-mobile/commit/b9df6e4da8f5064c3c3a54837a71d1e50bdb36e8) | feat(mobile): implement distributed purchasing and analyst assignment | Compra distribuida y asignación del ciclo previo. |
-| smartquote-native-mobile | develop | [`846b842`](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-native-mobile/commit/846b842d43d41084ba5682716fb351060567755c) | feat(mobile): implement US18, US19 and US20 | Habilitación, sensibilidad y presupuesto del ciclo previo. |
-| smartquote-native-mobile | develop | [`1420f37`](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-native-mobile/commit/1420f37f82068f41ce183cd626f44311a4735756) | Merge pull request #3 | Versión integrada de referencia. |
+| smartquote-native-mobile | feature/tb2-mobile | [`fdad864`](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-native-mobile/commit/fdad864328935f275bdd9210196e04ad45b2616f) | feat(mobile): edit recurring occurrence drafts independently | 2026-12-01 |
+| smartquote-native-mobile | feature/tb2-mobile | [`b1b993a`](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-native-mobile/commit/b1b993a0c7f91d9850e7562703b723fc155b7f37) | feat(mobile): save and resume private purchase request drafts | 2026-12-01 |
+| smartquote-native-mobile | feature/tb2-mobile | [`15cff58`](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-native-mobile/commit/15cff58262cbdfa8423567475bfb2a72bc00c7f4) | feat(mobile): preserve request handoff when reassigning analysts | 2026-12-01 |
+| smartquote-native-mobile | feature/tb2-mobile | [`ca39bc8`](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-native-mobile/commit/ca39bc8f44407a000f348893c0256086dd337db7) | feat(mobile): propose and decide technical corrections | 2026-12-01 |
+| smartquote-native-mobile | feature/tb2-mobile | [`696be5d`](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-native-mobile/commit/696be5d42031af7df235e1b732dc5963d9975264) | feat(mobile): resolve quote conflicts and anchor PDF evidence | 2026-12-01 |
+| smartquote-native-mobile | feature/tb2-mobile | [`e9d2520`](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-native-mobile/commit/e9d252078312fe7583bd87a9bdf9167e02695d86) | feat(mobile): compare and export simulations and recover approval outcomes | 2026-12-01 |
 
-La [ejecución de GitHub Actions](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-native-mobile/actions/runs/43312254808) confirma análisis estático, ejecución de pruebas y generación de un APK de depuración en `develop`. La evidencia disponible corresponde al ciclo anterior.
+**Capturas de Flutter con datos de prueba**
 
-**Avance móvil local de US-TB02.** Desde el detalle de una ocurrencia, la app Flutter recupera su contenido y versión y guarda los cambios en la ruta específica de captura. Una prueba de widget confirma que se puede guardar un requisito incompleto y que la app modifica la ocurrencia elegida sin enviar la solicitud ni invocar la programación. El análisis estático de Flutter terminó sin observaciones y pasaron 51 pruebas. Se omitió la prueba con backend en vivo, que requiere una cuenta y una API de pruebas configuradas. Faltan las demás historias móviles, las capturas de sus flujos y la validación de instalación mediante Firebase App Distribution.
+<table>
+<tr><td align="center"><img src="assets/mobile/tb2/tb09-borrador-privado.png" alt="US-TB09. Borrador privado de una solicitud puntual con un requisito todavía incompleto." width="270"><br>US-TB09. Borrador privado de una solicitud puntual con un requisito todavía incompleto.</td><td align="center"><img src="assets/mobile/tb2/tb06-conflictos-cotizacion.png" alt="US-TB06. Valores contradictorios con su página de origen y confirmación bloqueada." width="270"><br>US-TB06. Valores contradictorios con su página de origen y confirmación bloqueada.</td></tr>
+<tr><td align="center"><img src="assets/mobile/tb2/tb03-comparacion-simulaciones.png" alt="US-TB03. Comparación de pesos, puntajes y aportes entre simulaciones guardadas." width="270"><br>US-TB03. Comparación de pesos, puntajes y aportes entre simulaciones guardadas.</td><td align="center"><img src="assets/mobile/tb2/tb10-recuperacion-aprobacion.png" alt="US-TB10. Recuperación de una orden ya emitida desde el resultado de una simulación." width="270"><br>US-TB10. Recuperación de una orden ya emitida desde el resultado de una simulación.</td></tr>
+</table>
+
+**Pruebas automatizadas.** El análisis estático de Flutter terminó sin observaciones y pasaron 72 pruebas. También pasó la prueba de Flutter con una sesión autenticada contra la API local. Las 28 pruebas HTTP de aceptación del backend para US-TB01–US-TB10 pasaron con PostgreSQL aislado. En el repositorio se conserva el [pull request de las diez historias](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-native-mobile/pull/5) y su [ejecución de integración continua](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-native-mobile/actions/runs/46688938889).
+
+**Conexión y distribución.** La consulta al entorno configurado de Azure respondió HTTP 403 el 1 de diciembre de 2026. El [contrato del backend del TB2](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-web-services/tree/b97b26fc136e0f07ab4aaad553b59a10b3eb1b42/docs) se verificó en el entorno local con las migraciones aplicadas. La validación de instalación con Firebase App Distribution sigue pendiente.
 
 #### 8.3.3.5. Implemented To-Be RESTful API and/or Serverless Backend Evidence
 
