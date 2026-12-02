@@ -7739,6 +7739,23 @@ El backlog ordena las mejoras por su contribución a completar solicitudes, evit
 
 #### 8.3.3.2. Implemented To-Be Landing Page Evidence
 
+Para este ciclo To-Be, la Landing Page incorporó dos mejoras orientadas a reforzar la propuesta de valor y a reducir la fricción hacia el producto: un enlace directo a la aplicación web desde la barra de navegación ("Open the web app") y un video "About the Product" embebido que recorre una compra real (carga de tres cotizaciones, verificación, simulación y emisión de la orden de compra).
+
+**Despliegue.** `main` se publica automáticamente mediante GitHub Pages. URL: https://upc-pre-202620-1asi0732-9108-smartquote.github.io/smartquote-landing-page/
+
+**Evidencias principales**
+
+![Enlace a la aplicación web en la barra de navegación de la Landing Page](assets/to-be/8.3.3.2-01-landing-web-app-link.png)
+
+![Video "About the Product" embebido en la Landing Page](assets/to-be/8.3.3.2-02-landing-about-video.png)
+
+**Tabla de commits de implementación**
+
+| Repository | Branch | Commit Id | Commit Message | Committed on (Date) |
+| --- | --- | --- | --- | --- |
+| `smartquote-landing-page` | `feature/LandingPage` | `ee7117e` | `feat(LandingPage): add web app link and about the product video` | 2026-09-29 |
+| `smartquote-landing-page` | `feature/LandingPage` | `80631f2` | `fix: repair video embed URL and hidden web app link on mobile menu` | 2026-09-29 |
+
 #### 8.3.3.3. Implemented To-Be Frontend-Web Application Evidence
 
 #### 8.3.3.4. Implemented To-Be Native-Mobile Application Evidence
