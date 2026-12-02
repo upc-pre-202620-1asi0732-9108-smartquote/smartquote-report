@@ -68,6 +68,16 @@
 | Native Mobile Application | [smartquote-native-mobile](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-native-mobile) | ![GitHub Insights TB1 — smartquote-native-mobile](assets/collaboration/native-mobile-github-insightsTP.png) |
 | Web Services | [smartquote-web-services](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-web-services) | ![GitHub Insights TB1 — smartquote-web-services](assets/collaboration/web-services-github-insightsTP.png) |
 
+**TB2:**
+
+| Entregable | Repositorio GitHub | Evidencia de colaboración |
+|---|---|---|
+| Landing Page | [smartquote-landing-page](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-landing-page) | [Historial de commits](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-landing-page/commits/main/) |
+| Frontend Web Application | [smartquote-frontend-web](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-frontend-web) | ![GitHub Insights TB2 — smartquote-frontend-web](assets/collaboration/frontend-web-github-insights-tb2.png) |
+| Native Mobile Application | [smartquote-native-mobile](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-native-mobile) | ![GitHub Insights TB2 — smartquote-native-mobile](assets/collaboration/native-mobile-github-insights-tb2.png) |
+| Web Services | [smartquote-web-services](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-web-services) | ![GitHub Insights TB2 — smartquote-web-services](assets/collaboration/web-services-github-insights-tb2.png) |
+| Project Report | [smartquote-report](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-report) | ![GitHub Insights TB2 — smartquote-report](assets/collaboration/report-github-insights-tb2.png) |
+
 ## Contenido
 
 - [Student Outcome](#student-outcome)
@@ -8012,6 +8022,36 @@ Con PostgreSQL local, se ejecutó la suite completa con una base de datos de pru
 | `smartquote-web-services` | `develop` | `b97b26f` | `feat(purchasing): preview pinned awards and recover approval outcomes` | 2026-11-30 |
 
 #### 8.3.3.6. Team Collaboration Insights
+
+La revisión del TB2 abarca del 26 de noviembre al 2 de diciembre de 2026. Las capturas de GitHub Insights muestran el resumen mensual de la rama `main`, sin commits de fusión. El historial de `develop` y de las ramas de trabajo permite identificar los aportes del ciclo que aún no se reflejan en esas gráficas.
+
+##### Landing Page
+
+Durante la semana se mantuvo la versión publicada en GitHub Pages. Mathias documentó en el informe el acceso desde la Landing Page a la aplicación web y el video integrado. El repositorio de la Landing Page no registró commits en el periodo. [Historial de la Landing Page](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-landing-page/commits/main/) · [Documentación del despliegue](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-report/commit/597a768).
+
+##### Frontend Web Application
+
+Mathias integró desde `feature/monitoring` los flujos To-Be de borradores de solicitud, correcciones respaldadas por el PDF, comparación y exportación de simulaciones y recuperación de una aprobación. Fabio completó ajustes en los recorridos de compra y borradores y actualizó las pruebas y los workflows de publicación. [PR #9](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-frontend-web/pull/9) · [Historial de integración](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-frontend-web/commits/develop/).
+
+![GitHub Insights TB2 — smartquote-frontend-web](assets/collaboration/frontend-web-github-insights-tb2.png)
+
+##### Native Mobile Application
+
+Alexis implementó los borradores privados y las ocurrencias recurrentes, las propuestas de cambios técnicos, la reasignación con contexto, la resolución de conflictos de cotización y los recorridos de simulación y aprobación. También ajustó el inicio de sesión para pantallas estrechas y la conexión de las compilaciones Android con la API de producción. Los ocho commits de `feature/tb2-mobile` se integraron a `develop`. [PR #5](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-native-mobile/pull/5).
+
+![GitHub Insights TB2 — smartquote-native-mobile](assets/collaboration/native-mobile-github-insights-tb2.png)
+
+##### Web Services
+
+Fabio implementó los servicios y pruebas de los flujos To-Be en solicitudes, ingesta de cotizaciones, evaluación y órdenes de compra. Durante la integración con la web ajustó el contrato para exponer metadatos de las páginas del PDF y permitir la descarga del comparativo en Excel. También actualizó el workflow del backend. [Historial de la API](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-web-services/commits/develop/) · [Ajuste del contrato](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-web-services/commit/8435cee).
+
+![GitHub Insights TB2 — smartquote-web-services](assets/collaboration/web-services-github-insights-tb2.png)
+
+##### Project Report
+
+Fabio alineó las Experiment Cards con las historias To-Be, refinó el diseño de entrevistas e incorporó la matriz de evaluación ética y de impacto. Mathias documentó las evidencias de Landing Page, web y API en `develop`. Alexis reunió las evidencias de Android y documentó el Product Backlog y el Sprint Backlog en el PR #37. Jhon aportó al diseño experimental del capítulo VIII mediante las tarjetas, hipótesis, métricas y métodos. Esos aportes se registraron antes de la semana revisada. [Historial del informe](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-report/commits/develop/) · [PR #37](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-report/pull/37) · [Diseño experimental](https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-report/commit/29ae0f9).
+
+![GitHub Insights TB2 — smartquote-report](assets/collaboration/report-github-insights-tb2.png)
 
 ### 8.3.4. To-Be Validation Interviews
 
