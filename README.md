@@ -5556,9 +5556,9 @@ La URL base de la API se inyecta en tiempo de build mediante la variable `VITE_A
 
 #### Despliegue
 
-El frontend se publica mediante **Azure Static Web Apps**, con integración continua desde GitHub Actions (`azure-static-web-apps-agreeable-bush-0f1889d10.yml`), que compila y despliega automáticamente con cada cambio en la rama `develop`, apuntando al backend desplegado en Azure App Service. La versión publicada está disponible en:
+En el ciclo documentado, GitHub Actions (`azure-static-web-apps-agreeable-bush-0f1889d10.yml`) compilaba y desplegaba el frontend en **Azure Static Web Apps** con cada cambio en `develop`, apuntando al backend de Azure App Service.
 
-[https://agreeable-bush-0f1889d10.5.azurestaticapps.net](https://agreeable-bush-0f1889d10.5.azurestaticapps.net)
+Enlace vigente de la aplicación web <https://13.185.174.32/>.
 
 #### Evidencias principales
 
@@ -5666,10 +5666,10 @@ La tabla conserva algunos commits de la implementación inicial; el historial co
 
 #### Conexión con los servicios web
 
-La aplicación móvil consume los servicios RESTful publicados en Azure App Service mediante HTTPS. La URL se configura sin modificar el código fuente:
+Para conectar la aplicación móvil con la API pública por HTTPS, configura la URL base <https://13.185.174.32/> al compilar, sin modificar el código fuente:
 
 ```bash
-flutter run -d chrome --web-port 5173 --dart-define=API_BASE_URL=https://<azure-app-service>/
+flutter run -d chrome --web-port 5173 --dart-define=API_BASE_URL=https://13.185.174.32
 ```
 
 #### Video de demostración
@@ -5730,9 +5730,9 @@ La API exige un JWT Bearer válido para los endpoints funcionales. Los roles se 
 
 #### Despliegue en la nube (Azure)
 
-Además de la ejecución local, el backend está desplegado en producción sobre **Azure App Service**...
+Además de la ejecución local, en el ciclo documentado el backend se desplegó en **Azure App Service**.
 
-[https://smartquote-api-h8czffe5b4dtg6d7.chilecentral-01.azurewebsites.net](https://smartquote-api-h8czffe5b4dtg6d7.chilecentral-01.azurewebsites.net)
+Enlace vigente de la comprobación de salud de la API <https://13.185.174.32/health>.
 
 ![Anexo 5.2.6.7 — App Service del backend desplegado en Azure, en estado Running y Healthy](assets/backend/5.2.5-07-azure-app-service-overview.png)
 
@@ -7045,7 +7045,9 @@ jobs:
           production_branch: main
 ```
 
-La comprobación de salud de producción se realiza de forma manual abriendo [`https://smartquote-api-h8czffe5b4dtg6d7.chilecentral-01.azurewebsites.net/health`](https://smartquote-api-h8czffe5b4dtg6d7.chilecentral-01.azurewebsites.net/health); la respuesta saludable esperada es HTTP 200. La URL del frontend publicada es [`https://agreeable-bush-0f1889d10.5.azurestaticapps.net`](https://agreeable-bush-0f1889d10.5.azurestaticapps.net). Para verificar un despliegue, se recomienda conservar evidencia de la ejecución verde, la imagen `latest` en ACR, la revisión del contenedor en App Service, la etiqueta de versión si el disparador fue un tag y la aplicación accesible con HTTPS.
+Enlaces vigentes de producción. La aplicación web está en <https://13.185.174.32/> y la comprobación de salud de la API, con respuesta esperada HTTP 200, está en <https://13.185.174.32/health>.
+
+Las evidencias del despliegue en Azure incluyen la ejecución del workflow, la imagen `latest` en ACR y la revisión del contenedor en App Service.
 
 ![Anexo 7.3.2.5 — Sitio SmartQuote de producción accesible mediante HTTPS](assets/devops/7.3.2-05-frontend-production-https.png)
 
@@ -8119,7 +8121,8 @@ El desarrollo documental de SmartQuote permite establecer las siguientes conclus
 ## Anexo A. Sistemas publicados
 
 - **Landing Page:** <https://upc-pre-202620-1asi0732-9108-smartquote.github.io/smartquote-landing-page/>
-- **Aplicación web:** <https://agreeable-bush-0f1889d10.5.azurestaticapps.net>
+- **Aplicación web en AWS EC2:** <https://13.185.174.32/>
+- **Estado de la API en AWS EC2:** <https://13.185.174.32/health>
 
 ## Anexo B. Gestión del proyecto
 
