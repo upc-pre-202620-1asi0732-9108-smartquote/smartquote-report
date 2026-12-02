@@ -583,7 +583,7 @@
   - [Anexo A. Sistemas publicados](#anexo-a-sistemas-publicados)
   - [Anexo B. Gestión del proyecto](#anexo-b-gestión-del-proyecto)
   - [Anexo C. Repositorios del proyecto](#anexo-c-repositorios-del-proyecto)
-  - [Anexo D. Videos de entrevistas y del producto](#anexo-d-videos-de-entrevistas-y-del-producto)
+  - [Anexo D. Videos de entrevistas, del producto y del equipo](#anexo-d-videos-de-entrevistas-del-producto-y-del-equipo)
   - [Anexo E. Artefactos de diseño](#anexo-e-artefactos-de-diseño)
 
 # Student Outcome
@@ -8339,6 +8339,20 @@ El desarrollo documental de SmartQuote permite establecer las siguientes conclus
 
 ## Video About-The-Team
 
+El video presenta al equipo de SmartQuote en la entrega final de Diseño de Experimentos de Ingeniería de Software. La portada identifica a los cuatro integrantes y al docente. A continuación se suceden cuatro intervenciones individuales ante cámara. La duración que muestra el reproductor es de **7 min 11 s**.
+
+![Portada del video About-The-Team de SmartQuote](assets/videos/about-the-team-screenshot.png)
+
+| Inicio aproximado | Secuencia |
+| --- | --- |
+| 00:00:00 | Portada y presentación del equipo. |
+| 00:00:06 | Intervención de Fabio Cesar Vallejo Trujillo. |
+| 00:01:10 | Segunda intervención individual, sin nombre en pantalla. |
+| 00:03:34 | Intervención de Mathias Marcelo De La Cruz De Los Santos. |
+| 00:05:34 | Intervención de Luis Alexis Bardales Tejada. |
+
+[Ver en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20211d989_upc_edu_pe/IQDETRbq5py-R406-oL9LRnwAd752hUvOrS0z6SzbVpOFNA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=mgfVWN) · [Ver en YouTube](https://www.youtube.com/watch?v=eqt_vR3Wid8). Ambos enlaces figuran en el [Anexo D](#anexo-d-videos-de-entrevistas-del-producto-y-del-equipo).
+
 # Bibliografía
 
 - Coupa. (s. f.). *Coupa for suppliers*. Recuperado el 9 de septiembre de 2026, de https://docs.coupa.com/en/supplier-documentation/coupa-for-suppliers
@@ -8368,11 +8382,13 @@ El desarrollo documental de SmartQuote permite establecer las siguientes conclus
 - **Aplicación móvil:** <https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-native-mobile>
 - **Servicios web RESTful:** <https://github.com/upc-pre-202620-1asi0732-9108-smartquote/smartquote-web-services>
 
-## Anexo D. Videos de entrevistas y del producto
+## Anexo D. Videos de entrevistas, del producto y del equipo
 
 - **Videos de entrevistas:** <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20211d989_upc_edu_pe/IQAiY-EXwg1tQoKo-0XOzT0QASvKovIdOAC29CvAAs7HmdY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=dJ3lPz>
 - **About-the-Product — YouTube:** <https://youtu.be/LdcyPcPV8VY>
 - **About-the-Product — Microsoft Stream / OneDrive:** <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20211d989_upc_edu_pe/IQC_UgK0aEsxQoJU6a_AlO-cATwIHkuO41EIbBiz3SsICLc>
+- **About-The-Team — Microsoft Stream:** <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20211d989_upc_edu_pe/IQDETRbq5py-R406-oL9LRnwAd752hUvOrS0z6SzbVpOFNA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=mgfVWN>
+- **About-The-Team — YouTube:** <https://www.youtube.com/watch?v=eqt_vR3Wid8>
 - **Demostración de la aplicación móvil:** <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20211d989_upc_edu_pe/IQB9HilKlndFSLYzkIT6mKY0AW6sMWsIdmg3he0IIRiUt2s?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=6gBegE>
 - **Prototipo de la aplicación web:** <https://upcedupe-my.sharepoint.com/:v:/g/personal/u202424059_upc_edu_pe/IQAcC97wx3i_QpIJfEWrR3D7AfYPYAkXvNQRmb0vAu84Y_o?e=k0UWGe>
 
