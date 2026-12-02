@@ -7348,6 +7348,8 @@ Las preguntas convierten el material de 8.1.2 en algo investigable. Se distingue
 | Q12 | Exploratoria | ¿Qué conectividad y dispositivos tiene el personal de granja o almacén al registrar solicitudes? | Personal de granja y almacén | Restricciones de uso móvil | Observación contextual y entrevistas | A10, G08, G09 |
 | Q13 | Exploratoria | ¿Qué condiciones de precio y decisión influirían en contratar una membresía? | Decisores de empresas avícolas | Disposición y condiciones de contratación | Entrevistas con decisores | A01 |
 | Q14 | Exploratoria | ¿En qué formatos reciben realmente las cotizaciones (PDF digital, escaneado, imagen, hoja de cálculo, mensajería) y cuántas llegan incompletas? | Analistas de adquisiciones | Distribución de formatos y proporción de cotizaciones incompletas | Observación de las cotizaciones recibidas, con documentos autorizados | A07, C02, 5W1H |
+| Q15 | Basada en creencia | ¿Se comprende el contexto al proponer un requisito o reasignar una solicitud? | Especialistas y analistas | Distinguir estados y retomar verificaciones | Casos moderados To-Be | Q08, Q06 |
+| Q16 | Basada en creencia | ¿El Excel reproduce el run seleccionado cuando la oferta cambia después? | Analistas y equipo de verificación | Fidelidad del comparativo | Exportación antes y después de editar una oferta | Q09, Q14 |
 
 **Premisas ocultas detectadas con las Cinco Ws y una H.** Se aplicó la técnica al flujo de extracción: *Who* envía la cotización (¿el proveedor la redacta siempre igual?), *What* formato tiene, *Where* se recibe (correo, mensajería, portal), *When* vence su vigencia, *Why* llega incompleta y *How* se corrige hoy. De ahí surgió una premisa oculta no escrita en 8.1.2: **la extracción supone PDF digitales legibles**, no escaneos ni fotografías. Esa premisa dio origen a Q14.
 
@@ -7369,18 +7371,20 @@ Los puntajes son juicios iniciales del equipo y deben acordarse en una sesión; 
 |---:|---|---|---|---:|---:|---:|---:|---:|
 | 1 | Q08 | Proceso real y datos faltantes en producción y sanidad | Solo hay un registro de almacén; el segmento operativo sostiene la solicitud y la validación técnica. | 1 | 5 | 5 | 5 | 20 |
 | 2 | Q01 | Precisión de extracción ≥ 90 % sin valores inventados | Es el riesgo técnico central; no hay medición publicada. | 2 | 5 | 5 | 5 | 19 |
-| 3 | Q09 | Línea base de tiempo, volumen y retrabajo | Sin línea base no se puede afirmar ninguna mejora. | 1 | 4 | 5 | 4 | 18 |
-| 4 | Q14 | Formatos reales de cotización y proporción de incompletas | Si llegan escaneos o imágenes, la extracción por PDF digital pierde valor y cambia el alcance. | 1 | 5 | 4 | 3 | 17 |
-| 5 | Q02 | Reducción de tiempo de estructuración | Es el beneficio principal prometido (OA1). | 2 | 4 | 5 | 4 | 17 |
-| 6 | Q10 | Confidencialidad y ERP | Puede impedir el uso real del producto. | 2 | 5 | 4 | 3 | 16 |
-| 7 | Q11 | Evidencia para confiar en la IA | Sostiene el principio «IA recomienda, humano decide». | 2 | 4 | 4 | 4 | 16 |
-| 8 | Q13 | Disposición a contratar | Valida el modelo de negocio. | 1 | 4 | 4 | 3 | 16 |
-| 9 | Q03 | Localizar fuente y corregir campo ambiguo | Valida la verificación explicable (H2). | 3 | 4 | 4 | 4 | 15 |
-| 10 | Q05 | Registro móvil sin ayuda | Valida el canal del segmento 2 (H4). | 3 | 3 | 4 | 4 | 14 |
-| 11 | Q12 | Conectividad en granja/almacén | Condiciona el diseño móvil. | 2 | 3 | 3 | 3 | 13 |
-| 12 | Q07 | Aprobación idempotente | Verificable técnicamente; evidencia previa de pruebas. | 4 | 4 | 3 | 3 | 12 |
-| 13 | Q04 | Escenarios coherentes y repetibles | Hay pruebas de dominio previas. | 4 | 3 | 4 | 3 | 12 |
-| 14 | Q06 | Seguimiento: estado y responsable | Complementa Q05. | 3 | 3 | 3 | 3 | 12 |
+| 3 | Q15 | Continuidad y trazabilidad de solicitudes | Evitar la pérdida de contexto. | 2 | 5 | 5 | 4 | 18 |
+| 4 | Q09 | Línea base de tiempo, volumen y retrabajo | Sin línea base no se puede afirmar ninguna mejora. | 1 | 4 | 5 | 4 | 18 |
+| 5 | Q14 | Formatos reales de cotización y proporción de incompletas | Si llegan escaneos o imágenes, la extracción por PDF digital pierde valor y cambia el alcance. | 1 | 5 | 4 | 3 | 17 |
+| 6 | Q02 | Reducción de tiempo de estructuración | Es el beneficio principal prometido (OA1). | 2 | 4 | 5 | 4 | 17 |
+| 7 | Q16 | Fidelidad del comparativo exportado | Preservar el sustento de la decisión. | 2 | 4 | 5 | 4 | 17 |
+| 8 | Q10 | Confidencialidad y ERP | Puede impedir el uso real del producto. | 2 | 5 | 4 | 3 | 16 |
+| 9 | Q11 | Evidencia para confiar en la IA | Sostiene el principio «IA recomienda, humano decide». | 2 | 4 | 4 | 4 | 16 |
+| 10 | Q13 | Disposición a contratar | Valida el modelo de negocio. | 1 | 4 | 4 | 3 | 16 |
+| 11 | Q03 | Localizar fuente y corregir campo ambiguo | Valida la verificación explicable (H2). | 3 | 4 | 4 | 4 | 15 |
+| 12 | Q05 | Registro móvil sin ayuda | Valida el canal del segmento 2 (H4). | 3 | 3 | 4 | 4 | 14 |
+| 13 | Q12 | Conectividad en granja/almacén | Condiciona el diseño móvil. | 2 | 3 | 3 | 3 | 13 |
+| 14 | Q07 | Aprobación idempotente | Verificable técnicamente; evidencia previa de pruebas. | 4 | 4 | 3 | 3 | 12 |
+| 15 | Q04 | Escenarios coherentes y repetibles | Hay pruebas de dominio previas. | 4 | 3 | 4 | 3 | 12 |
+| 16 | Q06 | Seguimiento: estado y responsable | Complementa Q05. | 3 | 3 | 3 | 3 | 12 |
 
 **Backlog amplio y profundo.** La guía distingue ambos. La tabla anterior es el backlog **amplio** (*broad*): cubre muchos temas distintos del producto. El backlog **profundo** (*deep*) baja a sub-preguntas de una pregunta amplia; estas se ejecutan después de la pregunta madre y no compiten con las amplias hasta entonces.
 
@@ -7390,147 +7394,202 @@ Los puntajes son juicios iniciales del equipo y deben acordarse en una sesión; 
 | Q01.2 | Q01 | ¿Qué umbral de confianza separa los campos correctos de los dudosos? | Define cuándo pedir revisión humana. | 1 | 4 | 3 | 4 | 16 |
 | Q02.1 | Q02 | ¿Qué actividad consume más tiempo: transcribir, pedir aclaraciones o comparar? | Indica qué automatizar primero. | 2 | 3 | 4 | 4 | 15 |
 | Q08.1 | Q08 | ¿Qué datos técnicos se omiten más según el tipo de insumo (alimento, vacuna, medicamento)? | Define los campos obligatorios de la solicitud. | 1 | 4 | 4 | 4 | 17 |
+| Q01.3 | Q01 | ¿Se detectan y excluyen los conflictos sustentados? | Evitar importes ambiguos antes de verificar. | 2 | 5 | 5 | 4 | 18 |
+| Q04.1 | Q04 | ¿Se explican las diferencias de ranking y aportes? | Identificar el efecto de los pesos. | 2 | 4 | 5 | 4 | 17 |
+| Q04.2 | Q04 | ¿La variante fijada calcula la diferencia y rechaza la oferta inválida? | Contrastar combinaciones por ítem. | 2 | 4 | 4 | 4 | 16 |
+| Q05.1 | Q05 | ¿Se recupera el borrador privado y se envía una sola vez? | Reducir recaptura. | 2 | 4 | 5 | 4 | 17 |
+| Q05.2 | Q05 | ¿El ajuste de una ocurrencia deja intacta la generación siguiente? | Adaptar cantidades sin alterar el plan recurrente. | 2 | 4 | 4 | 4 | 16 |
+| Q07.1 | Q07 | ¿Otra sesión lee la decisión correcta sin volver a emitir la orden? | Evitar reintentos después de perder la respuesta. | 2 | 5 | 5 | 4 | 18 |
+| Q15.1 | Q15 | ¿Producción distingue la propuesta pendiente del requisito vigente? | Evitar cambios técnicos sin autorización. | 2 | 5 | 5 | 4 | 18 |
+| Q15.2 | Q15 | ¿El analista receptor encuentra el siguiente paso y una revisión previa? | Reducir verificaciones repetidas. | 2 | 4 | 4 | 4 | 16 |
 
-**Selección para el primer ciclo:** se llevan a Experiment Cards Q01, Q02, Q03, Q04, Q05, Q07, Q08 y Q09. **Q14 se responde dentro de EC08** (la hoja de registro anota el formato de cada cotización). Q10, Q11, Q12 y Q13 quedan para el siguiente ciclo; Q06 se cubrirá junto con Q05 si el tiempo de la sesión lo permite.
+**Selección de preguntas.** EC01–EC08 mantienen las preguntas de extracción, tiempo, verificación, simulación, registro, aprobación y línea base, con las subpreguntas To-Be correspondientes. Q15 deriva en EC09 y Q16 en EC10. Q06 aporta contexto a EC09 y Q14 se documenta en EC08. Q10–Q13 permanecen disponibles para otro ciclo.
 
 ### 8.1.5. Experiment Cards
 
-Cada tarjeta lleva en el **frente** la pregunta, el porqué, la hipótesis (si aplica) y el *Simplest Useful Thing* (lo mínimo que permite aprender). En el **reverso** van medidas, condiciones y escala. Solo se usan métricas definidas en 8.2.2 y los IDs son trazables hacia 8.2.1, 8.2.3, 8.2.4 y 8.2.5.
+Cada tarjeta reúne la pregunta, el porqué, la hipótesis cuando corresponde y el procedimiento mínimo en el frente. El reverso identifica los indicadores por nombre e ID, las condiciones y la escala. Los enunciados y reglas de decisión están formalizados en 8.2.1. El alcance de la observación y la evidencia se registran por tarjeta en 8.4.1.
 
-#### EC01 — Precisión de extracción
+<a id="ec01"></a>
+#### EC01 — Precisión de extracción y detección de conflictos
 
 | Frente | |
 |---|---|
-| **Pregunta** | Q01 |
-| **Por qué** | Es la premisa de mayor riesgo (A07/G01): si la extracción inventa u omite campos, el resto del flujo pierde valor. |
-| **Hipótesis** | HW01 / H0-01 |
-| **Simplest Useful Thing** | Ejecutar la prueba de concepto de SP01 sobre el corpus anonimizado y comparar cada campo obligatorio con la referencia verificada. |
+| **Pregunta** | Q01, Q01.3 · ¿Qué precisión alcanza la extracción y qué pasa cuando el PDF sustenta valores contradictorios? |
+| **Por qué** | Un dato ambiguo puede alterar el comparativo. |
+| **Hipótesis** | **HW01 — Precisión de extracción.** La precisión alcanza al menos 90 % y no se observan valores inventados en el corpus.<br>**H0-01 — Precisión inferior al umbral o valores inventados.** La precisión es inferior a 90 % o se observa al menos un valor inventado.<br><br>**HW01b — Detección de contradicciones sustentadas.** Todos los conflictos sustentados de la muestra quedan pendientes de decisión y fuera de la simulación.<br>**H0-01b — Conflicto omitido o permitido en simulación.** Al menos un conflicto sustentado se omite o llega sin verificar a la simulación. |
+| **Simplest Useful Thing** | Comparar un corpus anonimizado con su referencia por campo. Añadir PDFs con conflictos etiquetados y verificar que queden pendientes y fuera de la simulación hasta su resolución. |
 
 | Reverso | |
 |---|---|
-| **Medidas** | M02, M03 |
-| **Condiciones** | Sin grupo control; la referencia verificada actúa como criterio. Ver 8.2.4. |
-| **Escala** | Aproximación inicial de 139 observaciones independientes para ±5 pp y confianza del 95 %; debe ajustarse por agrupación en cotizaciones. El corpus de factibilidad no garantiza esa precisión. Ver 8.2.5. |
+| **Medidas** | M02 — Precisión de campos obligatorios<br>M03 — Valores inventados<br>M17 — Conflictos sustentados detectados y excluidos |
+| **Condiciones** | Corpus fijo y referencia humana. Probar la extracción real para medir precisión; usar un agente de prueba identificado para verificar el procesamiento de conflictos. |
+| **Escala** | Corpus piloto de 15 PDFs para factibilidad; precisión esperada calculada en 8.2.5. Registrar los casos de conflicto y su denominador por separado. |
 
+<a id="ec02"></a>
 #### EC02 — Tiempo de estructuración manual frente a asistido
 
 | Frente | |
 |---|---|
-| **Pregunta** | Q02 |
-| **Por qué** | Reducir tiempo es el beneficio central (OA1) y hoy solo hay relatos de «varias horas». |
-| **Hipótesis** | HW02 / H0-02 |
-| **Simplest Useful Thing** | Cada analista estructura cotizaciones comparables con su método habitual (Excel) y con SmartQuote, alternando el orden, y se cronometra con la grabación. |
+| **Pregunta** | Q02 · ¿El flujo asistido reduce el tiempo frente a Excel para dejar los mismos campos verificados? |
+| **Por qué** | El ahorro es un resultado esperado del producto. |
+| **Hipótesis** | **HW02 — Menor tiempo de estructuración asistida.** La diferencia pareada manual − asistido es positiva, manteniendo campos y calidad comparables.<br>**H0-02 — Sin reducción del tiempo de estructuración.** El tiempo manual es igual o menor al tiempo asistido. |
+| **Simplest Useful Thing** | Cada analista trabaja dos cotizaciones de dificultad comparable; registrar inicio y fin y alternar el orden. |
 
 | Reverso | |
 |---|---|
-| **Medidas** | M01 (principal), M02 (secundaria) |
-| **Condiciones** | Control: Excel; experimental: flujo asistido; diseño pareado con orden contrabalanceado. |
-| **Escala** | Aproximadamente 12 pares independientes para un efecto grande (dz = 0,8); mediciones repetidas del mismo analista no se consideran pares independientes sin ajustar el análisis. Ver 8.2.5. |
+| **Medidas** | M01 — Tiempo de estructuración de cotización<br>M02 — Precisión de campos obligatorios |
+| **Condiciones** | Control en Excel y condición asistida. Mantener el objetivo, comparabilidad de documentos y criterios de calidad. |
+| **Escala** | Orientación de 12 pares independientes para efecto grande. Si hay pocos analistas, reportar los pares y sus diferencias descriptivas. |
 
+<a id="ec03"></a>
 #### EC03 — Verificación explicable
 
 | Frente | |
 |---|---|
-| **Pregunta** | Q03 |
-| **Por qué** | La propuesta depende de que el analista pueda comprobar el origen del dato (A08, A14). |
-| **Hipótesis** | HW03 / H0-03 |
-| **Simplest Useful Thing** | Tarea A2 de 6.3.1 con una cotización ambigua preparada, cuenta de prueba y documentos ficticios. |
+| **Pregunta** | Q03 · ¿Puede el analista localizar el fragmento preciso y sustentar la corrección sin ayuda? |
+| **Por qué** | Otro evaluador debe poder reproducir la verificación. |
+| **Hipótesis** | **HW03 — Corrección sustentada sin ayuda.** Ambos participantes del piloto localizan el fragmento correcto y sustentan la corrección sin ayuda.<br>**H0-03 — Corrección sustentada insuficiente sin ayuda.** Al menos un participante requiere ayuda o no logra sustentar la corrección. |
+| **Simplest Useful Thing** | Tarea A2 con un PDF preparado y un fragmento en una página distinta de la extracción inicial. Ensayar por separado un fragmento incompatible. |
 
 | Reverso | |
 |---|---|
-| **Medidas** | M04, M05, M06 |
-| **Condiciones** | Grupo de estudio: analistas o jefes de adquisiciones; sin grupo control. |
-| **Escala** | n = 3 (6.3.1); resultado descriptivo, no estimación de tasa. |
+| **Medidas** | M04 — Tasa de éxito de tarea sin ayuda<br>M05 — Confianza reportada<br>M06 — Errores y ayudas por tarea |
+| **Condiciones** | Dos participantes de adquisiciones en el piloto To-Be. Caso, versión, consigna y regla de ayuda iguales. |
+| **Escala** | 2 observaciones independientes por tarea y plataforma; resultados descriptivos. |
 
-#### EC04 — Simulación por escenarios
+<a id="ec04"></a>
+#### EC04 — Simulación por escenarios y variantes distribuidas
 
 | Frente | |
 |---|---|
-| **Pregunta** | Q04 |
-| **Por qué** | Si los rankings no son coherentes o no se repiten, la recomendación no es defendible (A09). |
-| **Hipótesis** | HW04 / H0-04 |
-| **Simplest Useful Thing** | Ejecutar dos escenarios con pesos distintos sobre las mismas cotizaciones verificadas, incluida una con incumplimiento obligatorio, y repetir cada ejecución. |
+| **Pregunta** | Q04, Q04.1, Q04.2 · ¿Se explican los cambios de ranking y se puede contrastar una combinación con proveedor fijado sin saltar requisitos? |
+| **Por qué** | Las decisiones requieren una explicación reproducible y casos de rechazo. |
+| **Hipótesis** | **HW04 — Ranking coherente, exclusión y repetibilidad.** Las posiciones y aportes corresponden a los pesos, las ofertas incumplidoras se excluyen y las entradas iguales producen resultados iguales.<br>**H0-04 — Inconsistencia en el ranking, las exclusiones o la repetición.** Se observa al menos un ranking, aporte, exclusión o resultado repetido incorrecto.<br><br>**HW04b — Variante por ítem coherente.** La variante viable conserva la fijación y calcula la diferencia; los casos inválidos identifican el ítem y la causa.<br>**H0-04b — Asignación, diferencia o rechazo incorrecto.** Al menos una variante incumple la fijación, el cálculo o el rechazo esperado. |
+| **Simplest Useful Thing** | Comparar dos ejecuciones con las mismas ofertas y pesos distintos, repetirlas y contrastarlas con una tercera que cambie una entrada. Probar fijación elegible e inválida por separado. |
 
 | Reverso | |
 |---|---|
-| **Medidas** | M07, M08, M09 |
-| **Condiciones** | Entradas fijas; solo cambian los pesos entre escenarios. |
-| **Escala** | Hasta 59 repeticiones automatizadas por escenario para observar repetibilidad; no constituyen una estimación independiente de la tasa general de fallos. |
+| **Medidas** | M07 — Coherencia del ranking<br>M08 — Exclusión correcta de incumplimientos<br>M09 — Repetibilidad de la simulación<br>M20 — Variantes distribuidas con resultado correcto |
+| **Condiciones** | Mantener ofertas, requisitos, vigencia y tasa fija en la comparación de pesos. Para la variante, comparar base automática y oferta fijada dentro del mismo escenario. |
+| **Escala** | Mínimo 2 ejecuciones comparables y 1 con entradas distintas; 1 fijación viable y 2 casos inválidos (cantidad y requisito). Reportar repeticiones realmente ejecutadas. |
 
-#### EC05 — Registro móvil de solicitudes
+<a id="ec05"></a>
+#### EC05 — Registro y recuperación de solicitudes
 
 | Frente | |
 |---|---|
-| **Pregunta** | Q05 |
-| **Por qué** | El segmento 2 usa el móvil para originar la solicitud (A10) y hoy depende de informes físicos (C04). |
-| **Hipótesis** | HW05 / H0-05 |
-| **Simplest Useful Thing** | Tarea P2 de 6.3.1 con la ficha del caso, cuenta de prueba y observación del primer intento. |
+| **Pregunta** | Q05, Q05.1, Q05.2 · ¿Se retoma una solicitud incompleta sin perder datos y se puede ajustar una ocurrencia sin propagar el cambio? |
+| **Por qué** | Producción recibe información técnica en momentos distintos. |
+| **Hipótesis** | **HW05 — Recuperar y enviar una solicitud completa sin ayuda.** Ambos participantes del piloto recuperan el borrador manual, conservan sus datos y envían una solicitud completa sin ayuda.<br>**H0-05 — Recuperación o envío asistidos, incompletos o duplicados.** Al menos un participante pierde datos, requiere ayuda o no logra enviar una única solicitud completa.<br><br>**HW05b — Ajuste aislado de una ocurrencia.** El borrador conserva el ajuste, bloquea el envío incompleto y la siguiente ocurrencia usa la programación vigente.<br>**H0-05b — Ajuste propagado o envío incompleto.** Se pierde el ajuste, se permite el envío incompleto o se modifica la siguiente ocurrencia sin cambiar la programación. |
+| **Simplest Useful Thing** | Recuperar y enviar un borrador manual. En una prueba separada, ajustar una ocurrencia, bloquear el envío incompleto y revisar la siguiente generación. |
 
 | Reverso | |
 |---|---|
-| **Medidas** | M04, M12, M06 |
-| **Condiciones** | Grupo de estudio: especialistas de producción y sanidad. |
-| **Escala** | n = 3 (6.3.1); resultado descriptivo. |
+| **Medidas** | M04 — Tasa de éxito de tarea sin ayuda<br>M12 — Completitud de la solicitud<br>M06 — Errores y ayudas por tarea |
+| **Condiciones** | Especialistas de producción y sanidad. Segmentar por web/móvil y tipo de borrador. En 8.3.4.1 la tarea de recurrencia sustituye la de borrador manual cuando corresponda. |
+| **Escala** | Piloto descriptivo con 2 participantes del segmento. Indicar n efectivo por tarea y plataforma; una variante técnica o ensayada se registra por separado. |
 
-#### EC06 — Aprobación idempotente
+<a id="ec06"></a>
+#### EC06 — Aprobación idempotente y recuperación
 
 | Frente | |
 |---|---|
-| **Pregunta** | Q07 |
-| **Por qué** | Una orden duplicada tiene consecuencias comerciales (A11). |
-| **Hipótesis** | HW06 / H0-06 |
-| **Simplest Useful Thing** | Enviar la misma solicitud de aprobación repetidamente en una prueba automatizada y contar órdenes creadas. |
+| **Pregunta** | Q07, Q07.1 · ¿Qué devuelve el sistema al repetir una aprobación o consultarla tras reconectar? |
+| **Por qué** | Recuperar una emisión evita una segunda orden por error. |
+| **Hipótesis** | **HW06 — Emisión idempotente de una orden.** Repetir la misma aprobación simple no crea una orden adicional.<br>**H0-06 — Emisión duplicada al repetir la aprobación.** Al menos un reintento de la aprobación simple crea una orden adicional.<br><br>**HW06b — Recuperación exacta de la decisión.** Una nueva sesión obtiene el estado y las órdenes de la ejecución consultada, sin crear registros.<br>**H0-06b — Decisión recuperada incorrecta o con efectos de escritura.** Una consulta devuelve un estado o una orden ajenos a la ejecución, o cambia el conteo persistido. |
+| **Simplest Useful Thing** | Emitir una orden, repetir el comando y consultar desde otra sesión. Consultar además una ejecución sin orden; en compra distribuida contrastar el conjunto de órdenes. |
 
 | Reverso | |
 |---|---|
-| **Medidas** | M13 |
-| **Condiciones** | Misma aprobación vigente, mismo identificador. |
-| **Escala** | Hasta 59 reintentos automatizados de la misma aprobación para comprobar la idempotencia en las condiciones ensayadas. |
+| **Medidas** | M13 — Órdenes duplicadas<br>M19 — Recuperación exacta de la decisión |
+| **Condiciones** | Mantener ID de la decisión y autorizaciones. Usar una ejecución distinta para el caso sin confirmar; la lectura conserva el estado persistido. |
+| **Escala** | Una adquisición simple, una distribuida y una ejecución sin confirmar como casos mínimos. Registrar el número real de reintentos y consultas. |
 
-#### EC07 — Proceso real del segmento operativo (exploratoria)
+<a id="ec07"></a>
+#### EC07 — Proceso real del segmento operativo
 
 | Frente | |
 |---|---|
-| **Pregunta** | Q08 |
-| **Por qué** | La evidencia del segmento 2 es de un solo registro de almacén (G04). |
-| **Hipótesis** | No aplica (pregunta exploratoria). |
-| **Simplest Useful Thing** | Entrevistas semiestructuradas con la guía T1–T14 del 2.2.1 a veterinarios, nutricionistas o jefes de granja. |
+| **Pregunta** | Q08 · ¿Cómo coordina el segmento operativo sus solicitudes y qué información se pierde? |
+| **Por qué** | El proceso real orienta los casos de continuidad de EC09. |
+| **Hipótesis** | Exploratoria. El resultado describe el proceso y sus patrones. |
+| **Simplest Useful Thing** | Entrevista semiestructurada T1–T14 de 2.2.1 con relato de una solicitud reciente. |
 
 | Reverso | |
 |---|---|
-| **Medidas** | M10 y M11 (autorreportadas) |
-| **Condiciones** | Grupo y contexto de estudio delimitados en 8.2.4. |
-| **Escala** | 3 a 5 entrevistas, hasta que no aparezcan temas nuevos. |
+| **Medidas** | M10 — Aclaraciones por solicitud<br>M11 — Solicitudes localizables |
+| **Condiciones** | Veterinarios, nutricionistas o responsables de granja con consentimiento. Identificar cuándo la información es declarada. |
+| **Escala** | 3 a 5 entrevistas exploratorias como objetivo. Reportar cuántas se hicieron y temas nuevos observados. |
 
-#### EC08 — Línea base del cuadro comparativo (exploratoria)
+<a id="ec08"></a>
+#### EC08 — Línea base del cuadro comparativo
 
 | Frente | |
 |---|---|
-| **Pregunta** | Q09 y Q14 |
-| **Por qué** | Sin línea base no se puede validar ninguna reducción de tiempo (G02). |
-| **Hipótesis** | No aplica (pregunta exploratoria). |
-| **Simplest Useful Thing** | Hoja de registro simple donde analistas anotan, con datos autorizados, tiempo, correcciones y formato de cada cotización recibida. |
+| **Pregunta** | Q09, Q14 · ¿Cuánto tiempo, volumen y retrabajo exige el cuadro habitual y qué formatos se reciben? |
+| **Por qué** | La línea base sustenta futuras comparaciones de esfuerzo. |
+| **Hipótesis** | Exploratoria. El resultado describe el proceso y sus patrones. |
+| **Simplest Useful Thing** | Hoja con inicio y fin, correcciones y formato por operación autorizada. |
 
 | Reverso | |
 |---|---|
-| **Medidas** | M14, M15, M10, M16 |
-| **Condiciones** | Grupo de estudio: analistas de adquisiciones en su proceso actual. |
-| **Escala** | Descriptivo; objetivo propuesto de al menos 10 cuadros registrados, sujeto al acceso. |
+| **Medidas** | M14 — Tiempo de elaboración del cuadro comparativo<br>M15 — Cotizaciones procesadas por periodo<br>M10 — Aclaraciones por solicitud<br>M16 — Distribución de formatos de cotización |
+| **Condiciones** | Analistas en su proceso habitual, con registros autorizados. |
+| **Escala** | Objetivo descriptivo de 10 cuadros. Informar la cobertura lograda. |
+
+<a id="ec09"></a>
+#### EC09 — Continuidad y trazabilidad de solicitudes
+
+| Frente | |
+|---|---|
+| **Pregunta** | Q15, Q15.1, Q15.2 · ¿Distinguen el requisito vigente del propuesto y recuperan el contexto al cambiar de responsable? |
+| **Por qué** | La exploración EC07 identifica pérdida de contexto y diferencias de interpretación. |
+| **Hipótesis** | **HW09a — Distinguir requisito vigente y propuesta.** Ambos especialistas proponen la corrección con motivo y distinguen el valor vigente del pendiente sin ayuda.<br>**H0-09a — Confusión entre requisito vigente y propuesta.** Al menos un especialista requiere ayuda o interpreta el valor pendiente como vigente.<br><br>**HW09b — Retomar una solicitud con su contexto.** Ambos analistas receptores identifican el siguiente paso y recuperan una verificación anterior sin ayuda.<br>**H0-09b — Pérdida o interpretación incorrecta del traspaso.** Al menos un analista requiere ayuda o no identifica el paso o la evidencia previa. |
+| **Simplest Useful Thing** | Producción propone 20 % → 21 %; adquisiciones decide en un caso preparado. En otra tarea, un nuevo analista localiza la nota y la verificación previa. |
+
+| Reverso | |
+|---|---|
+| **Medidas** | M04 — Tasa de éxito de tarea sin ayuda<br>M06 — Errores y ayudas por tarea |
+| **Condiciones** | Caso de propuesta para Producción y caso de traspaso para Adquisiciones. Mantener consignas, registros previos y roles; separar aprobación y rechazo en las pruebas de API. |
+| **Escala** | 2 participantes por segmento según el protocolo. Resultados descriptivos por tarea; si faltan participantes, reportar el recuento observado sin decidir el umbral. |
+
+<a id="ec10"></a>
+#### EC10 — Reproducibilidad del comparativo exportado
+
+| Frente | |
+|---|---|
+| **Pregunta** | Q16 · ¿El Excel reproduce la ejecución seleccionada aunque una oferta cambie después? |
+| **Por qué** | El sustento de compra debe corresponder a la decisión original. |
+| **Hipótesis** | **HW10 — Exportación fiel a la ejecución guardada.** El XLSX mantiene todos los campos verificables de la ejecución original antes y después de modificar una oferta.<br>**H0-10 — Exportación con datos históricos alterados o incompletos.** Al menos un campo exigido difiere de la ejecución guardada o desaparece de la exportación. |
+| **Simplest Useful Thing** | Descargar el XLSX antes y después de modificar una oferta. Comparar identificador, criterios, precios, plazos, ranking y exclusiones; verificar moneda y tasa si aplica. |
+
+| Reverso | |
+|---|---|
+| **Medidas** | M18 — Fidelidad de la exportación histórica |
+| **Condiciones** | Misma ejecución seleccionada. Control antes de editar y comparación posterior; incluir casos PEN y USD con tasa guardada. |
+| **Escala** | Casos técnicos con y sin conversión, en dos momentos por ejecución. Presentar coincidencias por archivo, sin inferir ahorro de tiempo. |
 
 ## 8.2. Experiment Design
 
 ### 8.2.1. Hypotheses
 
-Cada hipótesis de trabajo (HW) tiene su hipótesis nula (H0), está vinculada a una tarjeta y a una métrica del catálogo de 8.2.2 y se puede refutar con datos. Las preguntas exploratorias (EC07 y EC08) no llevan hipótesis. **Los valores objetivo son metas de validación, no resultados alcanzados.** Se relacionan con H1–H5 de la sección 1.2.2.3.
+Las reglas de decisión se aplican a la unidad y condición especificadas en cada tarjeta. EC07 y EC08 son exploratorias. Los umbrales de las tareas moderadas orientan el piloto y sus resultados se presentan por segmento, tarea y plataforma.
 
-| ID | Tarjeta | Métrica | Hipótesis de trabajo (HW) | Hipótesis nula (H0) | Regla de decisión |
+| ID | Tarjeta | Medidas | Hipótesis de trabajo | Hipótesis nula | Regla de decisión |
 |---|---|---|---|---|---|
-| HW01 / H0-01 | EC01 | M02, M03 | La precisión de campos obligatorios alcanza al menos 90 % y no se observan valores inventados en el corpus evaluado. *(H1)* | La precisión es menor de 90 % o se observa al menos un valor inventado en el corpus. | Se identifica incumplimiento si el límite superior del IC 95 % ajustado de M02 es menor de 90 % o se observa un valor inventado. Se considera apoyada provisionalmente si el límite inferior del IC es al menos 90 % y no se observan valores inventados; en los demás casos el resultado es no concluyente. Cero valores inventados en una muestra no demuestra su ausencia en todas las cotizaciones. |
-| HW02 / H0-02 | EC02 | M01 | El tiempo de estructuración con el flujo asistido es menor que con el manual. *(H1)* | No hay reducción del tiempo de estructuración con el flujo asistido. | Para pares independientes se evalúa la diferencia manual − asistido con una prueba pareada unilateral definida según sus supuestos, α = 0,05. Si un analista procesa varios pares, se considera la agrupación por participante; con pocos analistas se presentan diferencias descriptivas sin atribuir potencia ni significación no sustentadas. |
-| HW03 / H0-03 | EC03 | M04, M05 | Al menos 2 de 3 participantes localizan la fuente y corrigen un campo ambiguo sin ayuda. *(H2)* | Como máximo 1 de 3 lo logra sin ayuda. | Conteo descriptivo por participante; con n = 3 no hay contraste estadístico. Se registran errores (M06) y confianza (M05). |
-| HW04 / H0-04 | EC04 | M07, M08, M09 | En todos los escenarios evaluados, el ranking es coherente con sus reglas, las ofertas con incumplimiento obligatorio se excluyen y la repetición con las mismas entradas da el mismo resultado. *(H3)* | Existe al menos un escenario con ranking incoherente, una oferta incumplidora no excluida o un resultado distinto en la repetición. | Un solo contraejemplo refuta HW04. |
-| HW05 / H0-05 | EC05 | M04, M12 | Al menos 2 de 3 especialistas registran una solicitud completa sin ayuda. *(H4)* | Como máximo 1 de 3 la completa sin ayuda. | Conteo descriptivo; M12 debe ser 100 % en los casos logrados. |
-| HW06 / H0-06 | EC06 | M13 | Repetir la misma aprobación no genera órdenes adicionales (M13 = 0). *(H5)* | Al menos una repetición genera una orden duplicada. | Un solo duplicado refuta HW06. |
+| HW01 / H0-01 | [EC01](#ec01) | M02, M03 | **Precisión de extracción.** La precisión alcanza al menos 90 % y no se observan valores inventados en el corpus. | **Precisión inferior al umbral o valores inventados.** La precisión es inferior a 90 % o se observa al menos un valor inventado. | Con el IC del 95 % ajustado por documento, el criterio se respalda si el límite inferior alcanza 90 % y M03 es cero en el corpus. Un valor inventado o un límite superior inferior a 90 % contradice el criterio. El resto es inconcluyente. |
+| HW01b / H0-01b | [EC01](#ec01) | M17 | **Detección de contradicciones sustentadas.** Todos los conflictos sustentados de la muestra quedan pendientes de decisión y fuera de la simulación. | **Conflicto omitido o permitido en simulación.** Al menos un conflicto sustentado se omite o llega sin verificar a la simulación. | Verificar el estado y la exclusión por caso etiquetado. Un contraejemplo contradice el criterio de la muestra. |
+| HW02 / H0-02 | [EC02](#ec02) | M01, M02 | **Menor tiempo de estructuración asistida.** La diferencia pareada manual − asistido es positiva, manteniendo campos y calidad comparables. | **Sin reducción del tiempo de estructuración.** El tiempo manual es igual o menor al tiempo asistido. | Contraste unilateral a α = 0,05 si la muestra y los supuestos lo permiten. Si son pocos usuarios o no es posible ajustar la agrupación, informar las diferencias descriptivas y M02. |
+| HW03 / H0-03 | [EC03](#ec03) | M04, M05, M06 | **Corrección sustentada sin ayuda.** Ambos participantes del piloto localizan el fragmento correcto y sustentan la corrección sin ayuda. | **Corrección sustentada insuficiente sin ayuda.** Al menos un participante requiere ayuda o no logra sustentar la corrección. | Umbral descriptivo de 2 de 2. Registrar aparte el rechazo técnico de un fragmento inválido y la confianza declarada. |
+| HW04 / H0-04 | [EC04](#ec04) | M07, M08, M09 | **Ranking coherente, exclusión y repetibilidad.** Las posiciones y aportes corresponden a los pesos, las ofertas incumplidoras se excluyen y las entradas iguales producen resultados iguales. | **Inconsistencia en el ranking, las exclusiones o la repetición.** Se observa al menos un ranking, aporte, exclusión o resultado repetido incorrecto. | Revisar valores esperados de cada caso y la advertencia cuando cambian otras entradas. Un contraejemplo contradice el criterio de la muestra. |
+| HW04b / H0-04b | [EC04](#ec04) | M20 | **Variante por ítem coherente.** La variante viable conserva la fijación y calcula la diferencia; los casos inválidos identifican el ítem y la causa. | **Asignación, diferencia o rechazo incorrecto.** Al menos una variante incumple la fijación, el cálculo o el rechazo esperado. | Comparar la salida con la combinación y la diferencia esperadas por caso. Exigir 100 % en la batería definida. |
+| HW05 / H0-05 | [EC05](#ec05) | M04, M12, M06 | **Recuperar y enviar una solicitud completa sin ayuda.** Ambos participantes del piloto recuperan el borrador manual, conservan sus datos y envían una solicitud completa sin ayuda. | **Recuperación o envío asistidos, incompletos o duplicados.** Al menos un participante pierde datos, requiere ayuda o no logra enviar una única solicitud completa. | Umbral descriptivo de 2 de 2 por plataforma con M12 de 100 % en cada envío logrado. Registrar el caso de acceso ajeno como control técnico. |
+| HW05b / H0-05b | [EC05](#ec05) | M04, M12, M06 | **Ajuste aislado de una ocurrencia.** El borrador conserva el ajuste, bloquea el envío incompleto y la siguiente ocurrencia usa la programación vigente. | **Ajuste propagado o envío incompleto.** Se pierde el ajuste, se permite el envío incompleto o se modifica la siguiente ocurrencia sin cambiar la programación. | Comparar borrador anterior, siguiente ocurrencia y plantilla por ID. La tarea de usabilidad se evalúa por separado. |
+| HW06 / H0-06 | [EC06](#ec06) | M13 | **Emisión idempotente de una orden.** Repetir la misma aprobación simple no crea una orden adicional. | **Emisión duplicada al repetir la aprobación.** Al menos un reintento de la aprobación simple crea una orden adicional. | Un duplicado contradice el criterio. Para la compra distribuida, comparar el conjunto exacto de órdenes sin aplicar el denominador de una orden simple. |
+| HW06b / H0-06b | [EC06](#ec06) | M19 | **Recuperación exacta de la decisión.** Una nueva sesión obtiene el estado y las órdenes de la ejecución consultada, sin crear registros. | **Decisión recuperada incorrecta o con efectos de escritura.** Una consulta devuelve un estado o una orden ajenos a la ejecución, o cambia el conteo persistido. | Exigir coincidencia exacta para las decisiones emitidas y sin confirmar de la batería. |
+| HW09a / H0-09a | [EC09](#ec09) | M04, M06 | **Distinguir requisito vigente y propuesta.** Ambos especialistas proponen la corrección con motivo y distinguen el valor vigente del pendiente sin ayuda. | **Confusión entre requisito vigente y propuesta.** Al menos un especialista requiere ayuda o interpreta el valor pendiente como vigente. | Umbral descriptivo de 2 de 2. Comprobar las decisiones y el bloqueo de revisión obsoleta por separado en API. |
+| HW09b / H0-09b | [EC09](#ec09) | M04, M06 | **Retomar una solicitud con su contexto.** Ambos analistas receptores identifican el siguiente paso y recuperan una verificación anterior sin ayuda. | **Pérdida o interpretación incorrecta del traspaso.** Al menos un analista requiere ayuda o no identifica el paso o la evidencia previa. | Umbral descriptivo de 2 de 2. Conservar versión, estado y registro de traspaso. |
+| HW10 / H0-10 | [EC10](#ec10) | M18 | **Exportación fiel a la ejecución guardada.** El XLSX mantiene todos los campos verificables de la ejecución original antes y después de modificar una oferta. | **Exportación con datos históricos alterados o incompletos.** Al menos un campo exigido difiere de la ejecución guardada o desaparece de la exportación. | Exigir 100 % de coincidencia por archivo en la batería. El tiempo de exportación requeriría un ensayo pareado distinto. |
 
 ### 8.2.2. Domain Business Metrics
 
@@ -7554,15 +7613,19 @@ Catálogo único de métricas. Las tarjetas y el diseño experimental usan **sol
 | M14 | Tiempo de elaboración del cuadro comparativo | Tiempo total para comparar las ofertas de un requerimiento. | Hora de fin − hora de inicio, por requerimiento. | Minutos | Hoja de registro del analista. | Es una línea base; no tiene meta. |
 | M15 | Cotizaciones procesadas por periodo | Volumen de trabajo del analista. | Conteo de cotizaciones ÷ periodo observado. | Cotizaciones/semana | Hoja de registro o dato autorizado. | Es una línea base; no tiene meta. |
 | M16 | Distribución de formatos de cotización | Peso de cada formato en las cotizaciones recibidas. | (cotizaciones de un formato ÷ cotizaciones totales) × 100, por formato. | % | Hoja de registro del analista. | Es una línea base; no tiene meta. |
+| M17 | Conflictos sustentados detectados y excluidos | Casos con dos valores sustentados señalados y bloqueados. | Casos detectados y excluidos ÷ casos etiquetados × 100. | % | PDF, candidatos, estado de revisión y simulación. | 100 % en la batería. |
+| M18 | Fidelidad de la exportación histórica | Coincidencia entre campos requeridos y la ejecución elegida. | Campos coincidentes ÷ campos verificables × 100. | % | XLSX, ID del run y referencia persistida. | 100 % por archivo probado. |
+| M19 | Recuperación exacta de la decisión | Consultas con estado y órdenes correctos, sin generar registros. | Consultas correctas sin escritura ÷ consultas ejecutadas × 100. | % | API, IDs y conteos antes y después. | 100 % en la batería. |
+| M20 | Variantes distribuidas con resultado correcto | Asignación, diferencia y rechazo conforme al caso. | Casos con resultado correcto ÷ casos ensayados × 100. | % | Resultado de la variante y referencia por ítem. | 100 % en la batería. |
 
 **Vínculo con los objetivos de negocio.** Según la guía, cada métrica debe responder a un objetivo de negocio. Se usan los resultados del Lean UX Canvas (bloque 2); son objetivos por medir, no logrados.
 
 | Objetivo de negocio (Lean UX Canvas, bloque 2) | Métricas |
 |---|---|
 | Reducir el tiempo de atención y el retrabajo. | M01, M14, M15 |
-| Disminuir errores y datos incompletos. | M02, M03, M07, M08, M12, M16 |
+| Disminuir errores y datos incompletos. | M02, M03, M07, M08, M12, M16, M17, M20 |
 | Disminuir aclaraciones y solicitudes no localizadas. | M10, M11 |
-| Conservar evidencia de criterios, fuentes y aprobaciones (evitar órdenes duplicadas). | M09, M13 |
+| Conservar evidencia de criterios, fuentes y aprobaciones (evitar órdenes duplicadas). | M09, M13, M18, M19 |
 | Favorecer la adopción mediante confianza y facilidad de uso. | M04, M05, M06 |
 
 ### 8.2.3. Measures
@@ -7571,14 +7634,16 @@ Medidas necesarias para responder cada pregunta, su cálculo, su periodicidad, l
 
 | Tarjeta | Medida | Cálculo | Periodicidad | Evidencia principal | Evidencia secundaria | Tiempo de observación |
 |---|---|---|---|---|---|---|
-| EC01 | M02, M03 | Según 8.2.2, con IC 95 % ajustado por agrupación en documentos. | Una corrida por versión del corpus. | Salida del agente frente a la referencia verificada. | Valores no resueltos y niveles de confianza reportados. | Una ejecución completa del corpus. |
+| EC01 | M02, M03, M17 | Agrupar el intervalo por documento y registrar conflictos por caso. | Por campo y conflicto. | Corpus, referencia y estado de revisión. | Evidencia por página. | Una corrida por versión. |
 | EC02 | M01 (M02 secundaria) | Diferencia pareada manual − asistido con cotizaciones comparables, identificando las mediciones del mismo analista. | Por cotización en cada sesión. | Cronometraje de la grabación. | Observaciones y comentarios del analista. | Una sesión por analista. |
 | EC03 | M04, M05, M06 | Conteos y mediana por participante. | Por tarea. | Resultado registrado en la ficha. | Grabación y expresiones relevantes. | Sesión de 8–10 min (6.3.1). |
-| EC04 | M07, M08, M09 | Comparación con el resultado esperado y entre repeticiones. | Por ejecución automatizada. | Salida del motor de simulación. | Huella de entrada (`InputFingerprint`). | Hasta 59 repeticiones por escenario; alcance limitado a las condiciones ensayadas. |
+| EC04 | M07, M08, M09, M20 | Posiciones, aportes, exclusiones y fijaciones comparados con valores esperados. | Por ejecución y fijación. | Huellas y resultados por ítem. | Captura de la web. | Batería por versión. |
 | EC05 | M04, M12, M06 | Conteo y porcentaje por participante. | Por tarea. | Registro creado en la sesión. | Grabación y observación del primer intento. | Sesión de 8–10 min. |
-| EC06 | M13 | Conteo de órdenes tras N repeticiones. | Por repetición. | Consulta a base de datos. | Respuesta de la API. | Hasta 59 reintentos de una aprobación bajo las condiciones ensayadas. |
+| EC06 | M13, M19 | Conteo de órdenes y coincidencia del estado recuperado. | Por reintento y consulta. | Respuesta y base de datos. | Comparación de sesiones. | Batería por versión. |
 | EC07 | M10, M11 (declaradas) | Conteo y porcentaje declarados, con la guía T1–T14. | Por entrevista. | Transcripción o grabación. | Notas del entrevistador. | Entrevista de 15–25 min (2.2.1). |
 | EC08 | M14, M15, M10, M16 | Según 8.2.2. | Por cuadro comparativo registrado. | Hoja de registro del analista. | Entrevista breve posterior. | El periodo que se pueda autorizar; por definir con la empresa. |
+| EC09 | M04, M06 | Éxito, errores y ayudas por rol. | Por tarea. | Ficha de propuesta o traspaso. | Grabación. | Sesión To-Be. |
+| EC10 | M18 | Coincidencia de campos históricos tras editar. | Por XLSX y run. | Archivo y referencia persistida. | Descarga grabada. | Dos momentos por ejecución. |
 
 ### 8.2.4. Conditions
 
@@ -7588,10 +7653,12 @@ Medidas necesarias para responder cada pregunta, su cálculo, su periodicidad, l
 | EC02 | Estructuración manual en Excel. | Estructuración con el flujo asistido de SmartQuote. | Analistas de adquisiciones. | Orden contrabalanceado (unos empiezan manual y otros asistido). | Mismos campos, cotizaciones de dificultad comparable, dispositivo y consignas. |
 | EC03 | No aplica (descriptivo). | Prueba de tareas con cuenta de prueba y documentos ficticios. | Analistas o jefes de adquisiciones. | Todos realizan la misma tarea. | Caso preparado, consigna sin indicar botones, mismo entorno. |
 | EC04 | Escenario A. | Escenario B con pesos distintos. | Mismo conjunto de cotizaciones verificadas. | Ambos escenarios se ejecutan sobre las mismas entradas. | Cotizaciones, criterios obligatorios y reloj de vigencia. |
-| EC05 | No aplica (descriptivo). | Registro móvil con ficha de caso. | Especialistas de producción y sanidad. | Todos realizan la misma tarea. | Ficha, cuenta de prueba y dispositivo. |
+| EC05 | Sin control en el piloto descriptivo. | Recuperar borrador manual o ajustar una ocurrencia. | Producción y sanidad. | Registrar por separado web y móvil. | Caso, cuenta, versión y plataforma. |
 | EC06 | Primera solicitud de aprobación. | Solicitudes repetidas con el mismo identificador. | Aprobación vigente única. | Repetición automatizada. | Identificador, usuario autorizado y versión de la simulación. |
 | EC07 | No aplica. **Grupo y contexto de estudio:** veterinarios, nutricionistas y jefes de granja de empresas avícolas. | Entrevista semiestructurada. | Personal técnico del segmento 2, no solo almacén. | Muestreo por conveniencia con consentimiento. | Misma guía y mismo entrevistador. |
 | EC08 | No aplica. **Grupo y contexto de estudio:** analistas de adquisiciones en su proceso actual. | Registro del proceso habitual. | Analistas de empresas avícolas. | Voluntaria, con datos autorizados. | Hoja de registro común. |
+| EC09 | Sin control en el piloto descriptivo. | Propuesta y traspaso como tareas distintas. | Producción y Adquisiciones, según la tarea. | Dos participantes por segmento en el plan. | Rol, consigna y caso. |
+| EC10 | Exportación previa a la edición. | Exportación de la misma ejecución después de editar. | Runs de prueba. | Casos con y sin conversión. | ID y referencia persistida. |
 
 ### 8.2.5. Scale Calculations and Decisions
 
@@ -7602,10 +7669,12 @@ Los cálculos justifican tamaño de muestra y duración con significación, pote
 | EC01 | Estimar una proporción esperada de 0,90 con margen de ±5 pp y confianza del 95 %: n = 1,96² · 0,9 · 0,1 / 0,05². Si se necesitan ±4 pp o ±3 pp, n sube a 217 o 385. | **139 observaciones de campo.** | Los campos de una misma cotización no son independientes. Con un supuesto de 8 campos obligatorios por cotización y correlación intraclase 0,3 (efecto de diseño 3,1), se necesitan unas **54 cotizaciones**. Ambos valores son supuestos a confirmar con TK04. |
 | EC01 (corpus de SP01) | Con 15 cotizaciones y 8 campos: 120 observaciones; con efecto de diseño 3,1, el tamaño efectivo es ≈ 39. | Margen de error ≈ **±9,4 pp**. | El corpus de SP01 sirve como **estudio de factibilidad**: no basta para sostener «≥ 90 %». Se debe informar el IC y ampliar el corpus. |
 | EC02 | Aproximación para prueba t pareada unilateral, α = 0,05, potencia 0,80 y pares independientes. | Para dz = 0,8, aproximadamente **12 pares independientes**. | El cálculo es orientativo y depende de los supuestos de la prueba. Si solo participan 2 o 3 analistas y cada uno procesa varias cotizaciones, las mediciones están agrupadas: no se consideran 12 participantes independientes ni se garantiza esa potencia. Se informan las diferencias descriptivas; cualquier análisis inferencial debe justificar el tratamiento de la agrupación y el tamaño disponible. |
-| EC03 y EC05 | Tres participantes por segmento, como define 6.3.1. Con 3 de 3 éxitos, el límite inferior del IC 95 % exacto es 29 %; con 5 de 5, 48 %. | Intervalos muy amplios. | Se usan para **detectar problemas de usabilidad**, no para estimar tasas. No se generalizan al sector. |
-| EC04 y EC06 | Se repiten comprobaciones automatizadas bajo las mismas condiciones para observar resultados y posibles duplicados. | Hasta **59 repeticiones** por escenario o aprobación como objetivo operativo. | Un fallo contradice el comportamiento esperado en el caso ensayado. Repeticiones deterministas de la misma entrada no son muestras independientes de una población; no permiten afirmar un límite de confianza ni una tasa general de fallos. |
+| EC03 y EC05 | El protocolo To-Be planifica dos participantes por segmento. | Dos observaciones previstas por tarea y condición si ambos la realizan. | El umbral 2 de 2 es descriptivo. Registrar el número efectivo por plataforma y las ayudas. |
+| EC04 y EC06 | Baterías deterministas de comparación, fijaciones y aprobación. | Casos válidos y negativos definidos en las tarjetas. | Informar las ejecuciones y reintentos realizados, con sus entradas. |
 | EC07 | Entrevistas cualitativas; no hay potencia estadística. | 3 a 5 entrevistas (mínimo de 2.2.3). | Se detiene cuando las últimas entrevistas no aportan temas nuevos. |
 | EC08 | Estudio descriptivo de línea base. | Al menos 10 cuadros registrados (propuesta). | Depende del acceso y de datos autorizados; no se calcula potencia. |
+| EC09 | Dos participantes por rol en el piloto. | Descriptivo. | Registrar el denominador efectivo por tarea. |
+| EC10 | Casos PEN y USD con tasa guardada, antes y después de editar. | Comparación determinista. | Reportar coincidencias y discrepancias por archivo. |
 
 El cálculo inicial de EC01 busca una precisión aproximada para estimar una proporción; por sí solo no garantiza potencia para demostrar que el límite inferior del intervalo supera el umbral del 90 %. El número final de cotizaciones y el método de intervalo ajustado deben definirse según la variabilidad y la agrupación observadas, antes de interpretar el resultado frente a HW01.
 
@@ -7618,6 +7687,8 @@ El cálculo inicial de EC01 busca una precisión aproximada para estimar una pro
 | EC03 y EC05 | No aplica | No aplica | Descriptivo; detecta problemas, no estima tasas |
 | EC04 y EC06 | No aplica a la repetición determinista | No aplica | Repetibilidad e idempotencia en los casos y condiciones ensayados; sin estimación de tasa general |
 | EC07 y EC08 | No aplica | No aplica | Exploratorio |
+| EC09 | No aplica | No aplica | Descriptivo por rol y tarea. |
+| EC10 | No aplica | No aplica | Fidelidad de los campos evaluados. |
 
 **Limitaciones.** Los participantes son pocos y por conveniencia; las cotizaciones de prueba pueden no representar la variedad real; no se han medido todavía la correlación intraclase ni el número real de campos obligatorios.
 
@@ -7633,6 +7704,8 @@ Se elige el método más simple que responda cada pregunta con las condiciones y
 | EC04 y EC06 | Pruebas automatizadas deterministas (xUnit y BDD). | Ya existen en el repo y son repetibles. | Prueba manual repetida: más lenta y menos fiable. | Sin datos personales; usar datos ficticios. |
 | EC07 | Entrevista semiestructurada. | Permite explorar lo que se conoce sin imponer hipótesis. | Encuesta cerrada: presupone lo que se quiere descubrir. | No repetir al mismo participante en otras tarjetas el mismo día. Consentimiento y opción de anonimato. |
 | EC08 | Observación con hoja de registro simple. | Obtiene la línea base con poco esfuerzo para el analista. | Medición con software de seguimiento: invasivo y requiere permisos de TI. | Los datos deben ser autorizados y sin información comercial sensible. |
+| EC09 | Prueba moderada por rol y verificación de API. | Permite observar propuesta y traspaso. | Encuesta sin ejecución. | Usar notas y solicitudes ficticias. |
+| EC10 | Comparación del XLSX contra la ejecución persistida. | Evalúa fidelidad histórica. | Encuesta de preferencia. | Usar ofertas ficticias o anonimizadas. |
 
 **Solapamientos.** Un mismo usuario no participa en dos experimentos sobre el mismo tema en un mismo ciclo (por ejemplo, EC02 y EC03 con los mismos analistas se separan en el tiempo y con documentos distintos). Para EC02 se usa un orden contrabalanceado. **Riesgos éticos comunes:** consentimiento explícito, derecho a retirarse, protección de la confidencialidad comercial, anonimización y almacenamiento privado de los videos.
 
@@ -7650,6 +7723,7 @@ El análisis utiliza el catálogo de 8.2.2 y las tarjetas EC01–EC08. Cada obse
 | Reducir aclaraciones y mejorar la localización | **M10** = aclaraciones ÷ solicitudes observadas. **M11** = solicitudes localizadas ÷ solicitudes buscadas × 100. | EC07 por rol del segmento de producción y sanidad y fuente declarada. EC08 por periodo y registro del analista cuando aplique. Identificar el origen y conservar denominadores por fuente. | Comparar M10 y M11 con una línea base equivalente cuando exista. Los resultados declarados se reportan con su contexto y tamaño de muestra. |
 | Mejorar el registro y la experiencia de uso | **M04** = tareas logradas sin ayuda ÷ tareas evaluadas × 100. **M05** = mediana de confianza declarada en escala 1–5. **M06** = conteo de errores y ayudas por tarea. **M12** = campos obligatorios completos ÷ campos obligatorios × 100. | EC03 y EC05 por segmento, plataforma y tarea. Evaluar el primer intento según el protocolo. Mantener abandonos y tareas con ayuda entre las tareas evaluadas. M12 se calcula sobre el registro de EC05. | M04 y M05 son descriptivos. Para M06, buscar una reducción entre ciclos comparables. M12 tiene meta de 100 %. Reportar participantes y tareas observadas. |
 | Evitar duplicación de órdenes al aprobar | **M13** = órdenes persistidas − 1 por aprobación simple repetida, según EC06. | Agrupar por aprobación, identificador de idempotencia y versión de simulación. Contar órdenes persistidas tras cada reintento autorizado. | Meta de 0 órdenes duplicadas. Para una aprobación distribuida US21, validar por separado que se conserve el conjunto de órdenes esperado y que cada ítem se cubra una vez. La fórmula de M13 de EC06 se aplica a la aprobación simple. |
+| Verificar controles To-Be | M17, M18, M19 y M20. | Por conflicto, archivo, consulta o combinación. | Conservar referencia y denominador de cada caso evaluable. |
 
 La unidad de observación se conserva al agregar resultados. El informe registra faltantes y denominadores vacíos como no disponibles. Las comparaciones entre plataformas requieren el mismo alcance de tarea y condiciones comparables. En las pruebas de usabilidad se presentan conteos y resultados descriptivos por el tamaño de muestra.
 
@@ -7678,6 +7752,8 @@ Cada evento contiene `event_id` (UUID), `event_name`, `schema_version`, `occurre
 | `request_analyst_assigned`, `request_analyst_reassigned`, `assigned_requests_viewed` (US22) | Asignación/reasignación confirmada por API o bandeja autorizada mostrada por el cliente. | `assignment_version`, `active_assignee_count`, `assignee_key` seudónimo, `result_count`. | Diagnóstico de responsable único y consulta de bandeja. Q06 aporta relación parcial. |
 | `operation_rejected`, `operation_failed` | Rechazo de negocio o fallo técnico definitivo. API o cliente según origen. | `operation_code`, `story_id`, `reason_code`, `retryable`. | Apoyo diagnóstico. M06 conserva los errores y ayudas observados en la ficha de la tarea. |
 
+El plan de seguimiento To-Be comprende borrador recuperado, propuesta registrada, traspaso consultado, resultado de aprobación recuperado y XLSX contrastado. M17–M20 se concilian con las baterías correspondientes. Mientras la instrumentación esté pendiente, la ficha registra el entorno y la versión.
+
 Las fichas de EC08 registran inicio y fin del cuadro comparativo para M14, periodo y cotizaciones para M15, y clase de formato para M16. Estas medidas describen el proceso habitual observado. Las fichas y los eventos se vinculan por identificador seudónimo de observación o entidad.
 
 Para validar la futura captura, ejecutar el mismo flujo en web y Flutter y comprobar paridad de nombres y propiedades, deduplicación por `event_id` y por versión de la operación, y conciliación con registros persistidos. Separar ambientes y versiones. Una secuencia sin inicio produce una duración no disponible. Probar que una operación rechazada no genera un éxito, que el reintento de una aprobación conserva las mismas órdenes y que una reasignación conserva un único responsable. Filtrar los datos de prueba de los resultados de estudio y conservar la trazabilidad de los denominadores sin muestrear sus eventos principales.
@@ -7686,52 +7762,52 @@ Para validar la futura captura, ejecutar el mismo flujo en web y Flutter y compr
 
 ### 8.3.1. To-Be User Stories
 
-Las historias To-Be definen mejoras para el siguiente ciclo de experimentación de SmartQuote. La trazabilidad indica la pregunta y el experimento que orientan cada mejora, así como el alcance de su validación. Las tarjetas exploratorias EC07 y EC08 se vinculan con preguntas de investigación y no tienen hipótesis asociadas.
+Las historias To-Be definen mejoras para el siguiente ciclo de experimentación de SmartQuote. La trazabilidad indica la pregunta y el experimento que orientan cada mejora, así como el alcance de su validación. Las tarjetas exploratorias EC07 y EC08 aportan contexto y línea base. La columna principal identifica el experimento que comprueba cada historia.
 
-| User Story ID | User | Priority | Epic ID | Título | Descripción | Criterios de aceptación |
-| --- | --- | --- | --- | --- | --- | --- |
-| US-TB01 | Especialista de producción y sanidad | Alta | EP03 | Formalizar una corrección técnica con una propuesta estructurada | Como especialista de producción y sanidad, deseo proponer un cambio con el valor anterior, el nuevo y su unidad para evitar que adquisiciones interprete texto libre como una modificación autorizada. | **Escenario 1: Propuesta trazable**<br>**Dado que** existe una aclaración abierta para un requisito vigente<br>**Cuando** el especialista propone un nuevo operador, valor o unidad e indica el motivo<br>**Entonces** el sistema conserva ambas especificaciones y vincula la propuesta a la aclaración sin cambiar el requisito vigente.<br><br>**Escenario 2: Decisión sobre la propuesta**<br>**Dado que** existe una propuesta pendiente basada en la versión vigente<br>**Cuando** el responsable autorizado acepta o rechaza la propuesta con motivo<br>**Entonces** el sistema registra la decisión y su autor; si se acepta crea una versión del requisito y deja sin vigencia las evaluaciones afectadas; si se rechaza conserva el requisito.<br><br>**Escenario 3: Propuesta desactualizada**<br>**Dado que** la versión del requisito cambia después de presentar la propuesta<br>**Cuando** el responsable intenta aceptarla<br>**Entonces** el sistema impide aplicarla e informa qué versión requiere revisión. |
-| US-TB02 | Especialista de producción y sanidad | Media | EP03 | Ajustar una ocurrencia de abastecimiento sin alterar su programación | Como especialista de producción y sanidad, deseo corregir cantidades, fecha y requisitos de una ocurrencia todavía en borrador para adaptar esa solicitud al lote actual sin alterar las próximas ocurrencias. | **Escenario 1: Ajuste puntual**<br>**Dado que** existe un borrador generado por una programación activa<br>**Cuando** el especialista autorizado modifica la cantidad o las condiciones requeridas<br>**Entonces** el sistema conserva el vínculo con la ocurrencia y guarda los cambios solo en ese borrador.<br><br>**Escenario 2: Envío con datos completos**<br>**Dado que** el borrador ajustado aún tiene un requisito obligatorio incompleto<br>**Cuando** el especialista intenta enviarlo<br>**Entonces** el sistema indica el ítem y requisito pendientes y conserva el borrador para corregirlo.<br><br>**Escenario 3: Siguiente ocurrencia**<br>**Dado que** se envía un borrador ajustado y llega la siguiente fecha programada<br>**Cuando** el sistema genera la nueva ocurrencia<br>**Entonces** el nuevo borrador utiliza la configuración vigente de la programación y queda identificado como una ocurrencia distinta. |
-| US-TB03 | Jefe de adquisiciones | Alta | EP05 | Explicar qué cambia entre dos simulaciones guardadas | Como jefe de adquisiciones, deseo contrastar dos resultados guardados sobre las mismas ofertas y requisitos para entender qué ponderación y aportes al puntaje explican los cambios de posición. | **Escenario 1: Cambios atribuibles a la ponderación**<br>**Dado que** existen dos simulaciones de la misma solicitud con las mismas ofertas y requisitos y pesos distintos<br>**Cuando** el jefe las compara<br>**Entonces** el sistema informa por proveedor la diferencia de posición, puntaje y aporte ponderado por criterio e identifica si cambia la oferta líder.<br><br>**Escenario 2: Entradas distintas**<br>**Dado que** las dos simulaciones corresponden a versiones distintas de ofertas o requisitos<br>**Cuando** el jefe solicita compararlas<br>**Entonces** el sistema identifica las entradas distintas y advierte que el cambio de ranking no se puede atribuir exclusivamente a los pesos. |
-| US-TB04 | Analista de adquisiciones | Media | EP05 | Probar una alternativa distribuida fijando un proveedor por ítem | Como analista de adquisiciones, deseo simular una combinación con una oferta elegible fijada en un ítem para comparar un compromiso operativo con la recomendación automática antes de decidir. | **Escenario 1: Simulación con restricción**<br>**Dado que** una cotización elegible cubre el ítem fijado y hay ofertas elegibles para el resto<br>**Cuando** el analista ejecuta la variante con esa cotización fijada<br>**Entonces** el sistema respeta la selección, calcula los demás ítems y muestra el total de la combinación junto con la diferencia respecto de la combinación sin fijaciones.<br><br>**Escenario 2: Oferta fijada no elegible**<br>**Dado que** la cotización fijada no cumple un requisito obligatorio o no cubre la cantidad<br>**Cuando** el analista ejecuta la variante<br>**Entonces** el sistema indica el ítem y el motivo y no devuelve la combinación como viable. |
-| US-TB05 | Analista de adquisiciones | Media | EP03 | Conservar el siguiente paso al reasignar una solicitud | Como analista de adquisiciones, deseo recibir el punto de continuación cuando se me reasigna una solicitud para retomar el trabajo pendiente sin repetir verificaciones ni perder acuerdos. | **Escenario 1: Traspaso registrado**<br>**Dado que** la solicitud está activa y corresponde reasignarla a otro analista autorizado<br>**Cuando** el jefe confirma la reasignación indicando un siguiente paso y una nota de contexto<br>**Entonces** el sistema vincula el traspaso a la solicitud y registra quién entrega, quién recibe, qué debe continuar y cuándo se realizó.<br><br>**Escenario 2: Continuidad del trabajo**<br>**Dado que** existe una reasignación vigente y la solicitud ya tiene decisiones o verificaciones registradas<br>**Cuando** el nuevo responsable consulta la solicitud<br>**Entonces** el sistema entrega el siguiente paso, la nota de contexto y los registros previos permitidos por su rol sin alterar su estado. |
-| US-TB06 | Analista de adquisiciones | Alta | EP04 | Resolver valores contradictorios en cotizaciones | Como analista de adquisiciones, deseo revisar valores contradictorios del mismo campo con sus fuentes para evitar que un importe ambiguo llegue a una simulación. | **Escenario 1: Conflicto de valores**<br>**Dado que** dos pasajes de una cotización presentan valores distintos y aplicables al mismo campo obligatorio<br>**Cuando** el sistema procesa la cotización<br>**Entonces** el sistema registra los candidatos con sus referencias, deja el campo pendiente de decisión y excluye la cotización de la simulación mientras siga sin verificar.<br><br>**Escenario 2: Resolución auditable**<br>**Dado que** existe un conflicto pendiente con evidencia disponible<br>**Cuando** el analista confirma un candidato y registra el motivo<br>**Entonces** el sistema conserva el valor confirmado, los candidatos descartados, las referencias y el autor de la revisión. |
-| US-TB07 | Analista de adquisiciones | Alta | EP04 | Marcar un fragmento exacto como sustento de una corrección | Como analista de adquisiciones, deseo vincular la corrección con el fragmento preciso del PDF del que obtuve el dato para permitir que otro evaluador reproduzca la verificación. | **Escenario 1: Sustento preciso**<br>**Dado que** existe un campo extraído que requiere corrección y el fragmento fuente pertenece a la versión vigente del PDF<br>**Cuando** el analista registra el valor corregido y vincula la página y el fragmento<br>**Entonces** el sistema conserva la referencia verificable junto con el valor original, el valor corregido y el autor.<br><br>**Escenario 2: Sustento incompatible**<br>**Dado que** la referencia indica una página inexistente o una versión distinta del PDF<br>**Cuando** el analista intenta confirmar la corrección con esa referencia<br>**Entonces** el sistema rechaza el sustento e identifica la inconsistencia sin guardar la corrección. |
-| US-TB08 | Analista de adquisiciones | Media | EP05 | Exportar el comparativo de una simulación en Excel | Como analista de adquisiciones, deseo exportar el comparativo de una simulación guardada para compartir el sustento de compra sin rehacer el cuadro manualmente. | **Escenario 1: Exportación reproducible**<br>**Dado que** existe una simulación guardada accesible para el analista<br>**Cuando** el analista exporta el comparativo<br>**Entonces** el archivo identifica la ejecución y reproduce sus pesos, precios y plazos considerados, ranking y motivos de exclusión; incluye moneda original y tasa cuando se aplicó conversión.<br><br>**Escenario 2: Ofertas editadas después**<br>**Dado que** una cotización cambia después de la simulación guardada<br>**Cuando** el analista exporta el comparativo de la ejecución anterior<br>**Entonces** el archivo contiene los datos de la ejecución seleccionada sin incorporar cambios posteriores. |
-| US-TB09 | Especialista de producción y sanidad | Alta | EP03 | Guardar y retomar una solicitud puntual incompleta | Como especialista de producción y sanidad, deseo guardar una solicitud puntual como borrador y completarla después desde el móvil para evitar volver a registrar la información al reunir los datos del insumo en distintos momentos. | **Escenario 1: Registro parcial**<br>**Dado que** el especialista inició una solicitud puntual que todavía no reúne todos los datos obligatorios<br>**Cuando** el especialista guarda el trabajo y lo retoma con su cuenta<br>**Entonces** el sistema recupera el mismo borrador y los datos registrados y lo mantiene fuera de la cola de adquisiciones.<br><br>**Escenario 2: Envío del borrador**<br>**Dado que** el especialista retoma el borrador y completa sus datos obligatorios<br>**Cuando** el especialista lo envía<br>**Entonces** el sistema valida el contenido y registra una única solicitud enviada visible para adquisiciones.<br><br>**Escenario 3: Borrador de otro usuario**<br>**Dado que** existe un borrador que pertenece a otro especialista<br>**Cuando** un usuario sin autorización intenta consultarlo o enviarlo<br>**Entonces** el sistema deniega la operación sin divulgar su contenido. |
-| US-TB10 | Jefe de adquisiciones | Alta | EP06 | Recuperar el resultado de una aprobación interrumpida | Como jefe de adquisiciones, deseo comprobar desde otra sesión si una aprobación ya generó una orden para recuperar el resultado tras una desconexión y evitar duplicados. | **Escenario 1: Orden ya emitida**<br>**Dado que** la aprobación creó una orden pero el usuario perdió la respuesta y volvió a iniciar sesión<br>**Cuando** el jefe autorizado consulta el resultado de esa decisión<br>**Entonces** el sistema devuelve la orden existente vinculada con la decisión y no emite otra.<br><br>**Escenario 2: Aprobación sin confirmar**<br>**Dado que** la decisión no tiene una aprobación confirmada ni una orden persistida<br>**Cuando** el jefe consulta su resultado<br>**Entonces** el sistema informa que la emisión no está confirmada y mantiene las validaciones habituales para cualquier intento de aprobación posterior. |
+| User Story ID | Experiment Card principal | User | Priority | Epic ID | Título | Descripción | Criterios de aceptación |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| US-TB01 | [EC09 — Continuidad y trazabilidad de solicitudes](#ec09) | Especialista de producción y sanidad | Alta | EP03 | Formalizar una corrección técnica con una propuesta estructurada | Como especialista de producción y sanidad, deseo proponer un cambio con el valor anterior, el nuevo y su unidad para evitar que adquisiciones interprete texto libre como una modificación autorizada. | **Escenario 1: Propuesta trazable**<br>**Dado que** existe una aclaración abierta para un requisito vigente<br>**Cuando** el especialista propone un nuevo operador, valor o unidad e indica el motivo<br>**Entonces** el sistema conserva ambas especificaciones y vincula la propuesta a la aclaración sin cambiar el requisito vigente.<br><br>**Escenario 2: Decisión sobre la propuesta**<br>**Dado que** existe una propuesta pendiente basada en la versión vigente<br>**Cuando** el responsable autorizado acepta o rechaza la propuesta con motivo<br>**Entonces** el sistema registra la decisión y su autor; si se acepta crea una versión del requisito y deja sin vigencia las evaluaciones afectadas; si se rechaza conserva el requisito.<br><br>**Escenario 3: Propuesta desactualizada**<br>**Dado que** la versión del requisito cambia después de presentar la propuesta<br>**Cuando** el responsable intenta aceptarla<br>**Entonces** el sistema impide aplicarla e informa qué versión requiere revisión. |
+| US-TB02 | [EC05 — Registro y recuperación de solicitudes](#ec05) | Especialista de producción y sanidad | Media | EP03 | Ajustar una ocurrencia de abastecimiento sin alterar su programación | Como especialista de producción y sanidad, deseo corregir cantidades, fecha y requisitos de una ocurrencia todavía en borrador para adaptar esa solicitud al lote actual sin alterar las próximas ocurrencias. | **Escenario 1: Ajuste puntual**<br>**Dado que** existe un borrador generado por una programación activa<br>**Cuando** el especialista autorizado modifica la cantidad o las condiciones requeridas<br>**Entonces** el sistema conserva el vínculo con la ocurrencia y guarda los cambios solo en ese borrador.<br><br>**Escenario 2: Envío con datos completos**<br>**Dado que** el borrador ajustado aún tiene un requisito obligatorio incompleto<br>**Cuando** el especialista intenta enviarlo<br>**Entonces** el sistema indica el ítem y requisito pendientes y conserva el borrador para corregirlo.<br><br>**Escenario 3: Siguiente ocurrencia**<br>**Dado que** se envía un borrador ajustado y llega la siguiente fecha programada<br>**Cuando** el sistema genera la nueva ocurrencia<br>**Entonces** el nuevo borrador utiliza la configuración vigente de la programación y queda identificado como una ocurrencia distinta. |
+| US-TB03 | [EC04 — Simulación por escenarios y variantes distribuidas](#ec04) | Jefe de adquisiciones | Alta | EP05 | Explicar qué cambia entre dos simulaciones guardadas | Como jefe de adquisiciones, deseo contrastar dos resultados guardados sobre las mismas ofertas y requisitos para entender qué ponderación y aportes al puntaje explican los cambios de posición. | **Escenario 1: Cambios atribuibles a la ponderación**<br>**Dado que** existen dos simulaciones de la misma solicitud con las mismas ofertas y requisitos y pesos distintos<br>**Cuando** el jefe las compara<br>**Entonces** el sistema informa por proveedor la diferencia de posición, puntaje y aporte ponderado por criterio e identifica si cambia la oferta líder.<br><br>**Escenario 2: Entradas distintas**<br>**Dado que** las dos simulaciones corresponden a versiones distintas de ofertas o requisitos<br>**Cuando** el jefe solicita compararlas<br>**Entonces** el sistema identifica las entradas distintas y advierte que el cambio de ranking no se puede atribuir exclusivamente a los pesos. |
+| US-TB04 | [EC04 — Simulación por escenarios y variantes distribuidas](#ec04) | Analista de adquisiciones | Media | EP05 | Probar una alternativa distribuida fijando un proveedor por ítem | Como analista de adquisiciones, deseo simular una combinación con una oferta elegible fijada en un ítem para comparar un compromiso operativo con la recomendación automática antes de decidir. | **Escenario 1: Simulación con restricción**<br>**Dado que** una cotización elegible cubre el ítem fijado y hay ofertas elegibles para el resto<br>**Cuando** el analista ejecuta la variante con esa cotización fijada<br>**Entonces** el sistema respeta la selección, calcula los demás ítems y muestra el total de la combinación junto con la diferencia respecto de la combinación sin fijaciones.<br><br>**Escenario 2: Oferta fijada no elegible**<br>**Dado que** la cotización fijada no cumple un requisito obligatorio o no cubre la cantidad<br>**Cuando** el analista ejecuta la variante<br>**Entonces** el sistema indica el ítem y el motivo y no devuelve la combinación como viable. |
+| US-TB05 | [EC09 — Continuidad y trazabilidad de solicitudes](#ec09) | Analista de adquisiciones | Media | EP03 | Conservar el siguiente paso al reasignar una solicitud | Como analista de adquisiciones, deseo recibir el punto de continuación cuando se me reasigna una solicitud para retomar el trabajo pendiente sin repetir verificaciones ni perder acuerdos. | **Escenario 1: Traspaso registrado**<br>**Dado que** la solicitud está activa y corresponde reasignarla a otro analista autorizado<br>**Cuando** el jefe confirma la reasignación indicando un siguiente paso y una nota de contexto<br>**Entonces** el sistema vincula el traspaso a la solicitud y registra quién entrega, quién recibe, qué debe continuar y cuándo se realizó.<br><br>**Escenario 2: Continuidad del trabajo**<br>**Dado que** existe una reasignación vigente y la solicitud ya tiene decisiones o verificaciones registradas<br>**Cuando** el nuevo responsable consulta la solicitud<br>**Entonces** el sistema entrega el siguiente paso, la nota de contexto y los registros previos permitidos por su rol sin alterar su estado. |
+| US-TB06 | [EC01 — Precisión de extracción y detección de conflictos](#ec01) | Analista de adquisiciones | Alta | EP04 | Resolver valores contradictorios en cotizaciones | Como analista de adquisiciones, deseo revisar valores contradictorios del mismo campo con sus fuentes para evitar que un importe ambiguo llegue a una simulación. | **Escenario 1: Conflicto de valores**<br>**Dado que** dos pasajes de una cotización presentan valores distintos y aplicables al mismo campo obligatorio<br>**Cuando** el sistema procesa la cotización<br>**Entonces** el sistema registra los candidatos con sus referencias, deja el campo pendiente de decisión y excluye la cotización de la simulación mientras siga sin verificar.<br><br>**Escenario 2: Resolución auditable**<br>**Dado que** existe un conflicto pendiente con evidencia disponible<br>**Cuando** el analista confirma un candidato y registra el motivo<br>**Entonces** el sistema conserva el valor confirmado, los candidatos descartados, las referencias y el autor de la revisión. |
+| US-TB07 | [EC03 — Verificación explicable](#ec03) | Analista de adquisiciones | Alta | EP04 | Marcar un fragmento exacto como sustento de una corrección | Como analista de adquisiciones, deseo vincular la corrección con el fragmento preciso del PDF del que obtuve el dato para permitir que otro evaluador reproduzca la verificación. | **Escenario 1: Sustento preciso**<br>**Dado que** existe un campo extraído que requiere corrección y el fragmento fuente pertenece a la versión vigente del PDF<br>**Cuando** el analista registra el valor corregido y vincula la página y el fragmento<br>**Entonces** el sistema conserva la referencia verificable junto con el valor original, el valor corregido y el autor.<br><br>**Escenario 2: Sustento incompatible**<br>**Dado que** la referencia indica una página inexistente o una versión distinta del PDF<br>**Cuando** el analista intenta confirmar la corrección con esa referencia<br>**Entonces** el sistema rechaza el sustento e identifica la inconsistencia sin guardar la corrección. |
+| US-TB08 | [EC10 — Reproducibilidad del comparativo exportado](#ec10) | Analista de adquisiciones | Media | EP05 | Exportar el comparativo de una simulación en Excel | Como analista de adquisiciones, deseo exportar el comparativo de una simulación guardada para compartir el sustento de compra sin rehacer el cuadro manualmente. | **Escenario 1: Exportación reproducible**<br>**Dado que** existe una simulación guardada accesible para el analista<br>**Cuando** el analista exporta el comparativo<br>**Entonces** el archivo identifica la ejecución y reproduce sus pesos, precios y plazos considerados, ranking y motivos de exclusión; incluye moneda original y tasa cuando se aplicó conversión.<br><br>**Escenario 2: Ofertas editadas después**<br>**Dado que** una cotización cambia después de la simulación guardada<br>**Cuando** el analista exporta el comparativo de la ejecución anterior<br>**Entonces** el archivo contiene los datos de la ejecución seleccionada sin incorporar cambios posteriores. |
+| US-TB09 | [EC05 — Registro y recuperación de solicitudes](#ec05) | Especialista de producción y sanidad | Alta | EP03 | Guardar y retomar una solicitud puntual incompleta | Como especialista de producción y sanidad, deseo guardar una solicitud puntual como borrador y completarla después desde el móvil para evitar volver a registrar la información al reunir los datos del insumo en distintos momentos. | **Escenario 1: Registro parcial**<br>**Dado que** el especialista inició una solicitud puntual que todavía no reúne todos los datos obligatorios<br>**Cuando** el especialista guarda el trabajo y lo retoma con su cuenta<br>**Entonces** el sistema recupera el mismo borrador y los datos registrados y lo mantiene fuera de la cola de adquisiciones.<br><br>**Escenario 2: Envío del borrador**<br>**Dado que** el especialista retoma el borrador y completa sus datos obligatorios<br>**Cuando** el especialista lo envía<br>**Entonces** el sistema valida el contenido y registra una única solicitud enviada visible para adquisiciones.<br><br>**Escenario 3: Borrador de otro usuario**<br>**Dado que** existe un borrador que pertenece a otro especialista<br>**Cuando** un usuario sin autorización intenta consultarlo o enviarlo<br>**Entonces** el sistema deniega la operación sin divulgar su contenido. |
+| US-TB10 | [EC06 — Aprobación idempotente y recuperación](#ec06) | Jefe de adquisiciones | Alta | EP06 | Recuperar el resultado de una aprobación interrumpida | Como jefe de adquisiciones, deseo comprobar desde otra sesión si una aprobación ya generó una orden para recuperar el resultado tras una desconexión y evitar duplicados. | **Escenario 1: Orden ya emitida**<br>**Dado que** la aprobación creó una orden pero el usuario perdió la respuesta y volvió a iniciar sesión<br>**Cuando** el jefe autorizado consulta el resultado de esa decisión<br>**Entonces** el sistema devuelve la orden existente vinculada con la decisión y no emite otra.<br><br>**Escenario 2: Aprobación sin confirmar**<br>**Dado que** la decisión no tiene una aprobación confirmada ni una orden persistida<br>**Cuando** el jefe consulta su resultado<br>**Entonces** el sistema informa que la emisión no está confirmada y mantiene las validaciones habituales para cualquier intento de aprobación posterior. |
 
 **Trazabilidad experimental**
 
-| Historia | Pregunta, hipótesis y tarjeta | Validación prevista |
-| --- | --- | --- |
-| US-TB01 | Q08 / EC07 | Explorar qué datos se interpretan de forma distinta. La propuesta estructurada deberá validarse en el recorrido To-Be. |
-| US-TB02 | Q05 / HW05 / EC05 | Evaluar la completitud de un borrador generado en una variante To-Be del registro móvil. |
-| US-TB03 | Q04 / HW04 / EC04 | Probar la comparación entre escenarios sobre entradas equivalentes y contrastar los cambios con el cálculo esperado. |
-| US-TB04 | Q04 / HW04 / EC04 | Extender la prueba de coherencia y exclusión a una variante distribuida con una restricción explícita. |
-| US-TB05 | Q08 / EC07; Q06 como pregunta complementaria | Explorar qué información se pierde al cambiar de responsable y observar la comprensión del siguiente paso en la validación To-Be. |
-| US-TB06 | Q01 / HW01 / EC01 | Incluir casos con valores contradictorios en el corpus y verificar que se conserve evidencia sin escoger arbitrariamente. |
-| US-TB07 | Q03 / HW03 / EC03 | Observar si el analista puede localizar y señalar el sustento exacto durante una tarea de corrección. |
-| US-TB08 | Q09 / Q14 / EC08; Q02 / HW02 / EC02 como apoyo | EC08 describe el cuadro manual. El ahorro de exportación se mide con una tarea específica que separa estructuración y preparación del cuadro. |
-| US-TB09 | Q05 / HW05 / EC05 | Medir completitud y éxito sin ayuda en una variante de registro con una pausa entre captura y envío. |
-| US-TB10 | Q07 / HW06 / EC06 | Extender el ensayo de reintentos a una consulta posterior desde otra sesión, usando la misma decisión de compra como referencia. |
+| Historia | Experiment Card principal | Pregunta e hipótesis | Comprobación |
+|---|---|---|---|
+| US-TB01 | [EC09 — Continuidad y trazabilidad de solicitudes](#ec09) | Q15.1 · HW09a | EC07 aporta el proceso de origen. |
+| US-TB02 | [EC05 — Registro y recuperación de solicitudes](#ec05) | Q05.2 · HW05b | Medir por separado la tarea y la generación siguiente. |
+| US-TB03 | [EC04 — Simulación por escenarios y variantes distribuidas](#ec04) | Q04.1 · HW04 | Pesos y aportes comparables, y advertencia por entradas distintas. |
+| US-TB04 | [EC04 — Simulación por escenarios y variantes distribuidas](#ec04) | Q04.2 · HW04b | Diferencia y asignación por ítem, más restricciones inválidas. |
+| US-TB05 | [EC09 — Continuidad y trazabilidad de solicitudes](#ec09) | Q15.2 · HW09b | EC07 aporta la pérdida de contexto observada. |
+| US-TB06 | [EC01 — Precisión de extracción y detección de conflictos](#ec01) | Q01.3 · HW01b | Casos etiquetados y bloqueo de verificación. |
+| US-TB07 | [EC03 — Verificación explicable](#ec03) | Q03 · HW03 | Fragmento exacto y control de referencia incompatible. |
+| US-TB08 | [EC10 — Reproducibilidad del comparativo exportado](#ec10) | Q16 · HW10 | EC08 aporta línea base manual; M18 evalúa fidelidad. |
+| US-TB09 | [EC05 — Registro y recuperación de solicitudes](#ec05) | Q05.1 · HW05 | Clasificar por plataforma; la observación web no sustituye al registro móvil del protocolo. |
+| US-TB10 | [EC06 — Aprobación idempotente y recuperación](#ec06) | Q07.1 · HW06b | EC06 separa lectura de resultado e idempotencia del comando. |
 
 ### 8.3.2. To-Be Product Backlog
 
 El backlog ordena las mejoras por su contribución a completar solicitudes, evitar errores en la evaluación de cotizaciones y sustentar la decisión de compra. Los Story Points son estimaciones iniciales para la planificación del ciclo To-Be.
 
-| # Orden | User Story Id | Título | Descripción | Story Points |
-| ---: | --- | --- | --- | ---: |
-| 1 | US-TB09 | Guardar y retomar una solicitud puntual incompleta | Como especialista de producción y sanidad, deseo guardar una solicitud puntual como borrador y completarla después desde el móvil para evitar volver a registrar la información al reunir los datos del insumo en distintos momentos. | 5 |
-| 2 | US-TB01 | Formalizar una corrección técnica con una propuesta estructurada | Como especialista de producción y sanidad, deseo proponer un cambio con el valor anterior, el nuevo y su unidad para evitar que adquisiciones interprete texto libre como una modificación autorizada. | 5 |
-| 3 | US-TB06 | Resolver valores contradictorios en cotizaciones | Como analista de adquisiciones, deseo revisar valores contradictorios del mismo campo con sus fuentes para evitar que un importe ambiguo llegue a una simulación. | 5 |
-| 4 | US-TB07 | Marcar un fragmento exacto como sustento de una corrección | Como analista de adquisiciones, deseo vincular la corrección con el fragmento preciso del PDF del que obtuve el dato para permitir que otro evaluador reproduzca la verificación. | 5 |
-| 5 | US-TB03 | Explicar qué cambia entre dos simulaciones guardadas | Como jefe de adquisiciones, deseo contrastar dos resultados guardados sobre las mismas ofertas y requisitos para entender qué ponderación y aportes al puntaje explican los cambios de posición. | 5 |
-| 6 | US-TB10 | Recuperar el resultado de una aprobación interrumpida | Como jefe de adquisiciones, deseo comprobar desde otra sesión si una aprobación ya generó una orden para recuperar el resultado tras una desconexión y evitar duplicados. | 5 |
-| 7 | US-TB04 | Probar una alternativa distribuida fijando un proveedor por ítem | Como analista de adquisiciones, deseo simular una combinación con una oferta elegible fijada en un ítem para comparar un compromiso operativo con la recomendación automática antes de decidir. | 5 |
-| 8 | US-TB08 | Exportar el comparativo de una simulación en Excel | Como analista de adquisiciones, deseo exportar el comparativo de una simulación guardada para compartir el sustento de compra sin rehacer el cuadro manualmente. | 3 |
-| 9 | US-TB05 | Conservar el siguiente paso al reasignar una solicitud | Como analista de adquisiciones, deseo recibir el punto de continuación cuando se me reasigna una solicitud para retomar el trabajo pendiente sin repetir verificaciones ni perder acuerdos. | 3 |
-| 10 | US-TB02 | Ajustar una ocurrencia de abastecimiento sin alterar su programación | Como especialista de producción y sanidad, deseo corregir cantidades, fecha y requisitos de una ocurrencia todavía en borrador para adaptar esa solicitud al lote actual sin alterar las próximas ocurrencias. | 3 |
+| # Orden | User Story Id | Experiment Card principal | Título | Descripción | Story Points |
+| ---: | --- | --- | --- | --- | ---: |
+| 1 | US-TB09 | [EC05 — Registro y recuperación de solicitudes](#ec05) | Guardar y retomar una solicitud puntual incompleta | Como especialista de producción y sanidad, deseo guardar una solicitud puntual como borrador y completarla después desde el móvil para evitar volver a registrar la información al reunir los datos del insumo en distintos momentos. | 5 |
+| 2 | US-TB01 | [EC09 — Continuidad y trazabilidad de solicitudes](#ec09) | Formalizar una corrección técnica con una propuesta estructurada | Como especialista de producción y sanidad, deseo proponer un cambio con el valor anterior, el nuevo y su unidad para evitar que adquisiciones interprete texto libre como una modificación autorizada. | 5 |
+| 3 | US-TB06 | [EC01 — Precisión de extracción y detección de conflictos](#ec01) | Resolver valores contradictorios en cotizaciones | Como analista de adquisiciones, deseo revisar valores contradictorios del mismo campo con sus fuentes para evitar que un importe ambiguo llegue a una simulación. | 5 |
+| 4 | US-TB07 | [EC03 — Verificación explicable](#ec03) | Marcar un fragmento exacto como sustento de una corrección | Como analista de adquisiciones, deseo vincular la corrección con el fragmento preciso del PDF del que obtuve el dato para permitir que otro evaluador reproduzca la verificación. | 5 |
+| 5 | US-TB03 | [EC04 — Simulación por escenarios y variantes distribuidas](#ec04) | Explicar qué cambia entre dos simulaciones guardadas | Como jefe de adquisiciones, deseo contrastar dos resultados guardados sobre las mismas ofertas y requisitos para entender qué ponderación y aportes al puntaje explican los cambios de posición. | 5 |
+| 6 | US-TB10 | [EC06 — Aprobación idempotente y recuperación](#ec06) | Recuperar el resultado de una aprobación interrumpida | Como jefe de adquisiciones, deseo comprobar desde otra sesión si una aprobación ya generó una orden para recuperar el resultado tras una desconexión y evitar duplicados. | 5 |
+| 7 | US-TB04 | [EC04 — Simulación por escenarios y variantes distribuidas](#ec04) | Probar una alternativa distribuida fijando un proveedor por ítem | Como analista de adquisiciones, deseo simular una combinación con una oferta elegible fijada en un ítem para comparar un compromiso operativo con la recomendación automática antes de decidir. | 5 |
+| 8 | US-TB08 | [EC10 — Reproducibilidad del comparativo exportado](#ec10) | Exportar el comparativo de una simulación en Excel | Como analista de adquisiciones, deseo exportar el comparativo de una simulación guardada para compartir el sustento de compra sin rehacer el cuadro manualmente. | 3 |
+| 9 | US-TB05 | [EC09 — Continuidad y trazabilidad de solicitudes](#ec09) | Conservar el siguiente paso al reasignar una solicitud | Como analista de adquisiciones, deseo recibir el punto de continuación cuando se me reasigna una solicitud para retomar el trabajo pendiente sin repetir verificaciones ni perder acuerdos. | 3 |
+| 10 | US-TB02 | [EC05 — Registro y recuperación de solicitudes](#ec05) | Ajustar una ocurrencia de abastecimiento sin alterar su programación | Como especialista de producción y sanidad, deseo corregir cantidades, fecha y requisitos de una ocurrencia todavía en borrador para adaptar esa solicitud al lote actual sin alterar las próximas ocurrencias. | 3 |
 
 ### 8.3.3. Pipeline-supported, Experiment-Driven To-Be Software Platform Lifecycle
 
@@ -7758,9 +7834,9 @@ Para este ciclo To-Be, la Landing Page incorporó dos mejoras orientadas a refor
 
 #### 8.3.3.3. Implemented To-Be Frontend-Web Application Evidence
 
-`smartquote-frontend-web` implementa las 10 historias To-Be (US-TB01 a US-TB10) en la rama `feature/monitoring`, integrada a `develop` mediante el pull request #9. Backend y frontend se levantaron localmente con Docker Compose (Azure App Service y Static Web Apps ya no están disponibles: se agotaron los créditos de estudiante) y se probaron con tres cuentas creadas para este ciclo (jefe de compras, analista, especialista), ejercitando los flujos reales de cada historia.
+`smartquote-frontend-web` implementa las 10 historias To-Be (US-TB01 a US-TB10) en la rama `feature/monitoring`, integrada a `develop` mediante el pull request #9. Backend y frontend se levantaron localmente con Docker Compose (Azure App Service y Static Web Apps ya no están disponibles: se agotaron los créditos de estudiante) y se probaron con tres cuentas creadas para este ciclo (jefe de compras, analista, especialista), verificando los contratos y recorriendo los flujos con datos disponibles en el entorno de prueba.
 
-**Despliegue.** Verificación local: API en `http://localhost:8080` (Docker Compose) y frontend en `http://localhost:5173` (`npm run dev`), apuntando el uno al otro. No hay una URL pública con esta build porque el servidor de staging actual (`13.185.174.32`) sigue sirviendo el build anterior a este ciclo.
+**Despliegue.** Verificación local: API en `http://localhost:8080` (Docker Compose) y frontend en `http://localhost:5173` (`npm run dev`), apuntando el uno al otro. La aplicación pública está disponible en [SmartQuote en EC2](https://13.185.174.32/). Las fichas de demostración registran la revisión y el entorno ejecutados.
 
 **Evidencias por historia**
 
@@ -7782,15 +7858,32 @@ Para este ciclo To-Be, la Landing Page incorporó dos mejoras orientadas a refor
 
 ![Borrador completado y enviado a adquisiciones con los valores ajustados](assets/to-be/8.3.3.3-05-us-tb02-submitted.jpg)
 
-**Historias evidenciadas por pruebas automatizadas.** US-TB06, US-TB07, US-TB03, US-TB04, US-TB08 y US-TB10 están implementadas y cubiertas por los 108 tests unitarios de `smartquote-frontend-web` (todos en verde; ver la tabla de tests más abajo), pero no se pudieron ejercitar de punta a punta en este entorno local: el extractor de IA en modo `Stub` (sin créditos para una clave de OpenAI real) siempre devuelve un único valor por campo, por lo que nunca genera los candidatos contradictorios que requiere US-TB06; y reproducir US-TB03/US-TB04/US-TB08/US-TB10 exige además dos o más cotizaciones verificadas, una simulación guardada y, para US-TB10, una aprobación con presupuesto autorizado — una cadena de datos que no se armó en esta pasada por el tiempo que tomaba frente al resto del alcance de este ciclo.
+**Historias evidenciadas por pruebas automatizadas.** US-TB06, US-TB07, US-TB03, US-TB04, US-TB08 y US-TB10 se cubrieron con pruebas de cliente y de API. En la sesión de capturas se limitaron los recorridos completos: el extractor de IA en modo `Stub` (sin créditos para una clave de OpenAI real) siempre devuelve un único valor por campo, por lo que nunca genera los candidatos contradictorios que requiere US-TB06; y reproducir US-TB03/US-TB04/US-TB08/US-TB10 exige además dos o más cotizaciones verificadas, una simulación guardada y, para US-TB10, una aprobación con presupuesto autorizado — una cadena de datos que no se armó en esta pasada por el tiempo que tomaba frente al resto del alcance de este ciclo.
+
+**Comprobación de las historias To-Be**
+
+| Historia | Evidencia técnica y recorrido de la demostración |
+|---|---|
+| US-TB01 | Se registra la propuesta sin alterar el requisito. La decisión se rige por rol, motivo y versión. La interfaz indica la revisión de origen y la vigente si la aceptación queda obsoleta. |
+| US-TB02 | En el borrador de una ocurrencia se guarda la edición visible al enviar. Si el envío falla por un requisito incompleto, la captura se conserva. La prueba de API comprueba que la generación siguiente conserva la plantilla. |
+| US-TB03 | En el historial, seleccionar dos comparaciones de proveedor único. La web muestra pesos, posiciones, puntajes y aportes por criterio con sus variaciones; advierte si las entradas también cambiaron. |
+| US-TB04 | En la comparación con criterios guardados, fijar una oferta para un ítem. La vista previa conserva el escenario guardado y muestra la diferencia o, si falla, el ítem y el motivo. |
+| US-TB05 | El jefe registra siguiente paso y nota al reasignar. El analista receptor consulta el traspaso y la verificación previa desde su cuenta. La prueba de API contrasta el estado antes y después. |
+| US-TB06 | La revisión conserva candidatos, referencias y decisión. La web bloquea la verificación mientras hay conflictos y conserva visibles el candidato seleccionado y los descartados. |
+| US-TB07 | Abrir una página del PDF, seleccionar el fragmento y guardar la corrección. La evidencia conserva página, versión, texto y desplazamiento cuando se selecciona el texto. La API rechaza una referencia incompatible. |
+| US-TB08 | Abrir una ejecución del historial y descargar su Excel. El archivo conserva sus reglas, precios, plazos, ranking, exclusiones y la tasa cuando corresponde. |
+| US-TB09 | Guardar una captura incompleta, retomarla y enviar con los valores visibles. La API verifica privacidad y envío único. |
+| US-TB10 | Consultar el resultado de la ejecución seleccionada desde la sección de orden, incluso cuando la orden ya está visible. La prueba de API distingue una ejecución emitida de otra sin confirmar. |
 
 **Evidencia de pruebas automatizadas**
 
 | Suite | Resultado |
 | --- | --- |
-| `npm test` (108 pruebas unitarias, dominio + aplicación + infraestructura) | 108 / 108 aprobadas |
-| `npx eslint src tests` | Sin errores |
-| `npx vite build` | Build exitoso |
+| `npm test` (dominio, aplicación e infraestructura) | 103 / 103 aprobadas en la revisión local |
+| `npm run lint` | Sin errores |
+| `npm run build` | Build exitoso |
+| `npm run test:e2e:ui` | 16 / 16 en navegador con respuestas controladas |
+| `npm run test:integration` y `npm run test:e2e:live` | 22 verificaciones HTTP y 3 recorridos de navegador con API y PostgreSQL aislados |
 
 **Tabla de commits de implementación**
 
@@ -7812,9 +7905,9 @@ Para este ciclo To-Be, la Landing Page incorporó dos mejoras orientadas a refor
 
 #### 8.3.3.5. Implemented To-Be RESTful API and/or Serverless Backend Evidence
 
-El backend de `smartquote-web-services` ya exponía los endpoints de las 10 historias To-Be (US-TB01 a US-TB10) antes de iniciar este ciclo: el trabajo quedó integrado en `develop` mediante los cinco commits de la tabla siguiente. El ciclo To-Be no modificó el backend; se usó para verificar que sus contratos ya soportan a `smartquote-frontend-web`.
+El backend de `smartquote-web-services` ya exponía los endpoints de las 10 historias To-Be (US-TB01 a US-TB10) antes de iniciar este ciclo: el trabajo quedó integrado en `develop` mediante los cinco commits de la tabla siguiente. La revisión de aceptación añadió el total de páginas al contrato de evidencia y habilitó la lectura del nombre del XLSX para los orígenes web permitidos. Las reglas de persistencia y permisos se comprueban en la suite de integración.
 
-**Despliegue.** Los créditos de estudiante de Azure se agotaron, por lo que el App Service compartido ya no está disponible. La verificación de este ciclo se realizó localmente con Docker Compose (`docker compose up --build`), que levanta la API, PostgreSQL y pgAdmin con las migraciones aplicadas automáticamente.
+**Despliegue.** Los créditos de estudiante de Azure se agotaron, por lo que el App Service compartido ya no está disponible. La API se publica en [EC2](https://13.185.174.32/health). Las comprobaciones locales se realizaron con Docker Compose (`docker compose up --build`), que levanta la API, PostgreSQL y pgAdmin con las migraciones aplicadas automáticamente.
 
 **Estructura.** La API sigue la arquitectura hexagonal por bounded context (`SupplyRequests`, `QuotationIntake`, `EvaluationSimulation`, `PurchaseOrdering`, `IdentityAccess`), con capas Domain, Application, Infrastructure e Interfaces/REST, documentada en la sección 5.2 de este reporte.
 
@@ -7823,10 +7916,10 @@ El backend de `smartquote-web-services` ya exponía los endpoints de las 10 hist
 | Comprobación | Resultado observado |
 | --- | --- |
 | `GET http://localhost:8080/swagger/index.html` | `200 OK`; Swagger UI lista las rutas de las 10 historias To-Be. |
-| `GET http://localhost:8080/api/v1/simulations/{runId}/approval-outcome` | `401 Unauthorized`; ruta reconocida, protegida por rol (US-TB10). |
-| `GET http://localhost:8080/api/v1/purchase-request-drafts` | `401 Unauthorized`; ruta reconocida, protegida por rol (US-TB09, US-TB02). |
-| `GET http://localhost:8080/api/v1/simulations/{runId}/comparative-export` | `401 Unauthorized`; ruta reconocida, protegida por rol (US-TB08). |
-| `GET http://localhost:8080/api/v1/quotations/{quotationId}/document/pages/{pageNumber}` | `401 Unauthorized`; ruta reconocida, protegida por rol (US-TB07). |
+| `GET http://localhost:8080/api/v1/simulations/{runId}/approval-outcome` | `401 Unauthorized`; solicitud sin autenticación rechazada (US-TB10). |
+| `GET http://localhost:8080/api/v1/purchase-request-drafts` | `401 Unauthorized`; solicitud sin autenticación rechazada (US-TB09, US-TB02). |
+| `GET http://localhost:8080/api/v1/simulations/{runId}/comparative-export` | `401 Unauthorized`; solicitud sin autenticación rechazada (US-TB08). |
+| `GET http://localhost:8080/api/v1/quotations/{quotationId}/document/pages/{pageNumber}` | `401 Unauthorized`; solicitud sin autenticación rechazada (US-TB07). |
 
 **Evidencias de Swagger**
 
@@ -7842,6 +7935,7 @@ Con PostgreSQL local, se ejecutó la suite completa con una base de datos de pru
 | --- | --- |
 | `SmartQuote.Integration.Tests` (incluye dominio, IAM y persistencia PostgreSQL) | 125 / 125 aprobadas |
 | `SmartQuote.Bdd.Tests` (escenarios Gherkin contra una API real) | 14 / 14 aprobadas |
+| `tests/run-tests.ps1 -Level All` | 226 / 226 aprobadas en la suite completa, incluidas las dos filas anteriores |
 
 **Tabla de commits de implementación**
 
@@ -7867,7 +7961,7 @@ El objetivo es observar si los participantes comprenden la propuesta de SmartQuo
 2. **Tareas moderadas (5 a 6 minutos).** Leer las tres consignas del segmento sin indicar qué botones presionar. Observar el primer intento y registrar cualquier ayuda brindada después de un bloqueo.
 3. **Preguntas de cierre (2 a 3 minutos).** Recoger la apreciación del participante sobre la información que utilizó, la principal dificultad y el primer cambio que haría.
 
-**Entorno de prueba.** Se utiliza la versión To-Be con cuentas de prueba preparadas por rol, datos ficticios y casos controlados. Antes de cada sesión se comprueba que la web y el móvil accedan al mismo entorno y que estén disponibles los casos asignados al participante. Se recoge previamente su función, experiencia con el proceso y dispositivo habitual.
+**Entorno de prueba.** Se utiliza la versión To-Be con cuentas de prueba preparadas por rol, datos ficticios y casos controlados. Antes de cada sesión se comprueba que la web y el móvil accedan al mismo entorno y que estén disponibles los casos asignados al participante. Se recoge previamente su función, experiencia con el proceso y dispositivo habitual. Si P2 se ejecuta en web mientras se prepara el móvil, registrar una variante P2-Web con su propio resultado. Las simulaciones guiadas se identifican como ensayos de presentación.
 
 **Segmento 1 — Área de Adquisiciones (analistas y jefes de compras)**
 
@@ -7898,7 +7992,7 @@ Para evaluar US-TB02, se puede sustituir P2 por esta consigna: «Cambie la canti
 | No lograda | Intenta la tarea y no alcanza la evidencia esperada. |
 | No evaluada | No se ejecuta por alcance, permisos del rol o disponibilidad del entorno. Se anota el motivo. |
 
-En el registro de **8.3.4.2** se consigna el resultado, el tiempo aproximado por tarea, los errores, las ayudas brindadas y las expresiones relevantes del participante. El éxito sin ayuda y los errores alimentan M04 y M06. En el registro móvil se verifica además la completitud de los campos obligatorios (M12).
+En el registro de **8.3.4.2** se consigna la tarjeta, el escenario To-Be, el resultado, el tiempo aproximado, los errores, las ayudas y las expresiones relevantes por tarea. El éxito sin ayuda y los errores alimentan M04 y M06. En el registro móvil se verifica además la completitud de los campos obligatorios (M12).
 
 **Preguntas de cierre**
 
@@ -7908,11 +8002,36 @@ En el registro de **8.3.4.2** se consigna el resultado, el tiempo aproximado por
 
 #### 8.3.4.2. Registro de Entrevistas
 
+| Sesión o código | Segmento y rol | Fecha y versión | Plataforma | Tarea, historia y tarjeta | Resultado y tiempo | Errores y ayudas | Registro de evidencia |
+|---|---|---|---|---|---|---|---|
+| Pendiente de registro | | | | | | | |
+
+Cada ficha incorpora el perfil autorizado, el resumen descriptivo, la captura y el enlace privado a la grabación con inicio y duración. Se registra un resultado por tarea. Los ensayos guiados se identifican en el registro de la demostración.
+
 ## 8.4. Experiment Aftermath & Analysis
 
 ### 8.4.1. Analysis and Interpretation of Results
 
+Las pruebas de integración y de sistema se citan como evidencia técnica. Los resultados de usabilidad se presentan por tarea, segmento y plataforma a partir de las fichas de 8.3.4.2. Cada dato se interpreta con el denominador del catálogo y el criterio de decisión de 8.2.1.
+
+| Tarjeta | Medidas | Evidencia disponible y registro pendiente |
+|---|---|---|
+| [EC01](#ec01) | M02, M03, M17 | La batería de conflictos aporta evidencia técnica. Queda por publicar el corpus etiquetado, los conteos de extracción y el intervalo ajustado. |
+| [EC02](#ec02) | M01, M02 | Pendientes los pares de tiempos, orden de ejecución y calidad de los campos. |
+| [EC03](#ec03) | M04, M05, M06 | Pendientes las fichas de A2. La API verifica la selección y el rechazo de referencias incompatibles. |
+| [EC04](#ec04) | M07, M08, M09, M20 | La API verifica cambios de pesos, entradas distintas y variantes válidas e inválidas. Consolidar las corridas y el resultado esperado de la demostración por ID. |
+| [EC05](#ec05) | M04, M12, M06 | La API verifica privacidad, recuperación y envío único. Las observaciones moderadas quedan por consolidar por plataforma y tipo de borrador. |
+| [EC06](#ec06) | M13, M19 | La suite recupera decisiones emitidas y sin confirmar. Registrar IDs de las órdenes y conteos antes y después de cada consulta o reintento. |
+| [EC07](#ec07) | M10, M11 | Los relatos del capítulo II orientan la exploración. Queda por consolidar las entrevistas del segmento y sus denominadores. |
+| [EC08](#ec08) | M14, M15, M10, M16 | Pendientes tiempos, correcciones y formatos a partir de cuadros autorizados. |
+| [EC09](#ec09) | M04, M06 | La API verifica propuesta, autorización y traspaso. Quedan por medir el éxito sin ayuda y las dificultades de cada rol. |
+| [EC10](#ec10) | M18 | La integración verifica el XLSX y conserva los datos tras editar la oferta. Adjuntar la matriz de campos y el archivo usado en la demostración. |
+
+La ficha de ejecución incluye tarjeta, caso, versión, condición, numerador, denominador, evidencia y decisión. Las tareas logradas con ayuda cuentan como intentos evaluados. Las simulaciones guiadas se registran como ensayos de la demostración.
+
 ### 8.4.2. Re-scored and Re-prioritized Question Backlog
+
+Se conserva el puntaje inicial de 8.1.4. La revisión por pregunta registra el puntaje ajustado, la tarjeta, el enlace a evidencia y la decisión. La repriorización queda pendiente de la revisión de los resultados en 8.4.1.
 
 ## 8.5. Continuous Learning
 
@@ -7966,6 +8085,21 @@ El desarrollo documental de SmartQuote permite establecer las siguientes conclus
 3. Priorizar la construcción de un vertical slice integrado —solicitud, carga, extracción, verificación, simulación y orden— antes de ampliar funcionalidades. Cada contexto debe contar con pruebas unitarias, escenarios BDD, pruebas de contrato del API y una prueba de extremo a extremo; el pipeline de GitHub Actions debe bloquear la integración cuando fallen compilación, análisis, pruebas o validaciones de seguridad.
 
 4. Formalizar la evaluación técnica del componente de IA con un corpus mínimo de quince cotizaciones anonimizadas de al menos tres estructuras, una referencia verificada por campo y umbrales de confianza configurables. Los datos bajo el umbral deben pasar a revisión manual, conservar el origen y la corrección, y alimentar métricas de calidad; además, se deben proteger documentos y credenciales mediante secretos administrados, control de acceso, registros de auditoría, monitoreo de errores y el modo `stub` para demostraciones sin conectividad.
+
+### Conclusiones del ciclo experimental
+
+| Tarjeta | Conclusión y siguiente paso |
+|---|---|
+| [EC01](#ec01) | El bloqueo de conflictos tiene comprobación técnica. La precisión y tasa de valores inventados requieren el corpus verificado. |
+| [EC02](#ec02) | El ahorro de tiempo se mantiene como hipótesis hasta registrar las mediciones pareadas. |
+| [EC03](#ec03) | La referencia al fragmento permite revisar una corrección. La autonomía del analista requiere observaciones de A2. |
+| [EC04](#ec04) | La API compara resultados históricos y prueba restricciones por ítem. Documentar el ranking esperado y observado de cada caso presentado. |
+| [EC05](#ec05) | El backend preserva los borradores y la programación. Medir la recuperación sin ayuda por plataforma. |
+| [EC06](#ec06) | Los casos de integración permiten verificar el resultado de la decisión consultada. Conservar el recuento de órdenes de esos casos. |
+| [EC07](#ec07) | Los relatos iniciales orientan los casos de aclaración y traspaso. Completar el registro del proceso operativo. |
+| [EC08](#ec08) | La línea base requiere registros de cuadros comparativos autorizados. |
+| [EC09](#ec09) | La API conserva el contexto de propuesta y traspaso. Medir si los usuarios lo reconocen durante el primer intento. |
+| [EC10](#ec10) | El XLSX conserva los datos del run ensayado tras la edición de una oferta. Incorporar el archivo y el conteo de campos de la demostración. |
 
 ## Video App Validation
 
