@@ -1,0 +1,110 @@
+{
+  "environment": "https://13.185.174.32",
+  "requestId": "86437ee2-0cc7-4d7a-aa01-d60b87d409b1",
+  "startedAt": "2026-12-02T22:41:55.514Z",
+  "chosen": [
+    "EC01-A02",
+    "EC01-B03",
+    "EC01-C04"
+  ],
+  "procedure": "Tres documentos ficticios, uno por formato. Correcciones automáticas con referencia previa. Los tiempos miden operaciones técnicas, sin lectura humana, interacción web ni condición Excel.",
+  "cases": [
+    {
+      "id": "EC01-A02",
+      "format": "A",
+      "referenceFile": "EC01-A02.pdf",
+      "state": "Verified",
+      "steps": [
+        {
+          "field": "lines[0].description",
+          "value": "Alimento balanceado crecimiento EC01"
+        },
+        {
+          "field": "lines[0].quantity",
+          "value": "900"
+        },
+        {
+          "field": "lines[0].unitOfMeasure",
+          "value": "kg"
+        },
+        {
+          "field": "lines[0].unitPrice",
+          "value": "5.05"
+        }
+      ],
+      "startedAt": "2026-12-02T22:41:56.687Z",
+      "quotationId": "ca82dd02-7e24-4ef1-a56d-861955d8f250",
+      "uploadMs": 260,
+      "extractMs": 5353,
+      "originalCorrect": 6,
+      "reviewMs": 1117,
+      "verifyMs": 239,
+      "totalMs": 6970,
+      "verifiedCorrect": 10,
+      "totalFields": 10,
+      "finishedAt": "2026-12-02T22:42:03.658Z"
+    },
+    {
+      "id": "EC01-B03",
+      "format": "B",
+      "referenceFile": "EC01-B03.pdf",
+      "state": "Verified",
+      "steps": [
+        {
+          "field": "validUntil",
+          "value": "2027-01-26"
+        },
+        {
+          "field": "lines[0].description",
+          "value": "Alimento balanceado crecimiento EC01"
+        },
+        {
+          "field": "lines[0].quantity",
+          "value": "900"
+        },
+        {
+          "field": "lines[0].unitOfMeasure",
+          "value": "kg"
+        },
+        {
+          "field": "lines[0].unitPrice",
+          "value": "4.54"
+        }
+      ],
+      "startedAt": "2026-12-02T22:42:03.658Z",
+      "quotationId": "6279d9bf-ff13-4d33-99ca-38cc46531b6e",
+      "uploadMs": 121,
+      "extractMs": 4839,
+      "originalCorrect": 6,
+      "reviewMs": 1333,
+      "verifyMs": 235,
+      "totalMs": 6528,
+      "verifiedCorrect": 10,
+      "totalFields": 10,
+      "finishedAt": "2026-12-02T22:42:10.187Z"
+    },
+    {
+      "id": "EC01-C04",
+      "format": "C",
+      "referenceFile": "EC01-C04.pdf",
+      "state": "Verified",
+      "steps": [
+        {
+          "field": "supplier.businessName",
+          "value": "Santa Loma Demo EC01"
+        }
+      ],
+      "startedAt": "2026-12-02T22:42:10.188Z",
+      "quotationId": "40925c30-486e-4ed6-b0b2-e80bef153ab4",
+      "uploadMs": 132,
+      "extractMs": 8164,
+      "originalCorrect": 9,
+      "reviewMs": 432,
+      "verifyMs": 244,
+      "totalMs": 8972,
+      "verifiedCorrect": 10,
+      "totalFields": 10,
+      "finishedAt": "2026-12-02T22:42:19.159Z"
+    }
+  ]
+}

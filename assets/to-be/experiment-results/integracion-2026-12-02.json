@@ -1,0 +1,257 @@
+{
+  "source": "Extracto del TRX de integración. Se conservan los nombres, IDs, resultados y duraciones de las pruebas citadas.",
+  "runId": "76cc900ac29544be98f81eff355060ab",
+  "trx": "Fabio_DESKTOP-Q2QA697_2026-12-02_17_04_29_net10.0.trx",
+  "command": "pwsh -NoProfile -File tests/run-tests.ps1 -Level Integration",
+  "start": "2026-12-02T17:04:24.4716640-05:00",
+  "environment": "API de pruebas y PostgreSQL aislado, con dependencias externas controladas",
+  "suite": {
+    "total": 111,
+    "executed": 111,
+    "passed": 111,
+    "failed": 0,
+    "notExecuted": 0
+  },
+  "experimentTests": {
+    "EC01 / HW01b": {
+      "cases": 2,
+      "passed": 2,
+      "results": [
+        {
+          "testName": "SmartQuote.Integration.Tests.QuotationEvidenceAcceptanceTests.SupportedConflictsBlockConfirmationAndSimulationAndUnbackedCandidatesAreDiscarded",
+          "testId": "ab5cd988-8353-3ff2-5ad2-03cce8a30b9d",
+          "outcome": "Passed",
+          "duration": "00:00:00.4634161"
+        },
+        {
+          "testName": "SmartQuote.Integration.Tests.QuotationEvidenceAcceptanceTests.ChoosingACandidatePreservesAllReferencesAndAllowsNormalConfirmation",
+          "testId": "fa0bc571-db96-6b56-9b18-835aea29feed",
+          "outcome": "Passed",
+          "duration": "00:00:00.8404246"
+        }
+      ]
+    },
+    "EC03 / control técnico": {
+      "cases": 2,
+      "passed": 2,
+      "results": [
+        {
+          "testName": "SmartQuote.Integration.Tests.QuotationEvidenceAcceptanceTests.ExactCorrectionReferenceIsVerifiedAndPersisted",
+          "testId": "9b56db76-b859-a830-70ea-e6ae2f3f2235",
+          "outcome": "Passed",
+          "duration": "00:00:00.4046426"
+        },
+        {
+          "testName": "SmartQuote.Integration.Tests.QuotationEvidenceAcceptanceTests.WrongDocumentPageFragmentAndOffsetDoNotPersistACorrection",
+          "testId": "2e8493b1-21d4-829f-5b79-0643a7d3730d",
+          "outcome": "Passed",
+          "duration": "00:00:00.4325588"
+        }
+      ]
+    },
+    "EC04 / HW04": {
+      "cases": 3,
+      "passed": 3,
+      "results": [
+        {
+          "testName": "SmartQuote.Integration.Tests.HistoricalSimulationAcceptanceTests.ComparingTwoVersionsAlignsCriteriaByMeaningAndExplainsTheLeaderChange",
+          "testId": "88faf402-d8dd-803d-e26b-ec6300c38612",
+          "outcome": "Passed",
+          "duration": "00:00:00.6448334"
+        },
+        {
+          "testName": "SmartQuote.Integration.Tests.HistoricalSimulationAcceptanceTests.VersionChangeIsIdentifiedAndDifferentRequestsCannotBeCompared",
+          "testId": "2a556f82-5c6f-8a7d-c192-5ea502e82065",
+          "outcome": "Passed",
+          "duration": "00:00:00.8600622"
+        },
+        {
+          "testName": "SmartQuote.Integration.Tests.UserStoryAcceptanceTests.SimulationExcludesCheapNonCompliantOfferAndIsRepeatable",
+          "testId": "14ccfd86-e0b4-2d9b-40d7-374d2a00878e",
+          "outcome": "Passed",
+          "duration": "00:00:00.9488696"
+        }
+      ]
+    },
+    "EC04 / HW04b": {
+      "cases": 3,
+      "passed": 3,
+      "results": [
+        {
+          "testName": "SmartQuote.Integration.Tests.PurchasingDecisionAcceptanceTests.PreviewPinsOneItemAndLeavesOfficialRunHistoryIntact",
+          "testId": "753afca0-e1c9-64ed-16ca-2575742f3e24",
+          "outcome": "Passed",
+          "duration": "00:00:01.0082363"
+        },
+        {
+          "testName": "SmartQuote.Integration.Tests.PurchasingDecisionAcceptanceTests.PreviewRejectsAnIneligiblePinAndExplainsWhy(file: \"multi-third-short.pdf\", reason: \"cantidad ofertada\")",
+          "testId": "d76d38ef-7da9-876b-b307-11d4d81cfb40",
+          "outcome": "Passed",
+          "duration": "00:00:04.4654493"
+        },
+        {
+          "testName": "SmartQuote.Integration.Tests.PurchasingDecisionAcceptanceTests.PreviewRejectsAnIneligiblePinAndExplainsWhy(file: \"multi-third-noncompliant.pdf\", reason: \"Proteína\")",
+          "testId": "c2b54b88-ad80-69ec-ca7d-bf7084f01d54",
+          "outcome": "Passed",
+          "duration": "00:00:00.7363413"
+        }
+      ]
+    },
+    "EC05 / control técnico de HW05": {
+      "cases": 3,
+      "passed": 3,
+      "results": [
+        {
+          "testName": "SmartQuote.Integration.Tests.RequestWorkflowAcceptanceTests.ManualDraftIsRecoverableInAnotherSessionAndAbsentFromPurchasing",
+          "testId": "9f367bf0-1785-45e9-5097-86b5cf043bdf",
+          "outcome": "Passed",
+          "duration": "00:00:00.3542438"
+        },
+        {
+          "testName": "SmartQuote.Integration.Tests.RequestWorkflowAcceptanceTests.CompletingAndSubmittingFromTwoSessionsCreatesOnePurchaseRequest",
+          "testId": "a996de60-b432-79dc-a5d6-e14a2caf1cb3",
+          "outcome": "Passed",
+          "duration": "00:00:00.4430320"
+        },
+        {
+          "testName": "SmartQuote.Integration.Tests.RequestWorkflowAcceptanceTests.ASecondSpecialistCannotReadEditOrSubmitTheOwnersDraft",
+          "testId": "ed78022e-7b97-55bd-6eab-29905ada53e6",
+          "outcome": "Passed",
+          "duration": "00:00:00.2900492"
+        }
+      ]
+    },
+    "EC05 / HW05b": {
+      "cases": 3,
+      "passed": 3,
+      "results": [
+        {
+          "testName": "SmartQuote.Integration.Tests.RequestWorkflowAcceptanceTests.AnOccurrenceCanBeEditedWithoutChangingItsSchedule",
+          "testId": "e47a2599-aa20-6b7e-abe1-d0012356f8eb",
+          "outcome": "Passed",
+          "duration": "00:00:00.6546043"
+        },
+        {
+          "testName": "SmartQuote.Integration.Tests.RequestWorkflowAcceptanceTests.IncompleteOccurrencePreservesCaptureAndReturnsTheMissingRequirementPath",
+          "testId": "5d2a6ae9-294c-2dbd-fdcf-472f657b1306",
+          "outcome": "Passed",
+          "duration": "00:00:00.3127159"
+        },
+        {
+          "testName": "SmartQuote.Integration.Tests.RequestWorkflowAcceptanceTests.SubmittingOneOccurrenceDoesNotChangeTheNextGeneratedDraft",
+          "testId": "90e6f283-5cbf-2a05-5903-1e203e3f113f",
+          "outcome": "Passed",
+          "duration": "00:00:00.4768685"
+        }
+      ]
+    },
+    "EC06 / HW06": {
+      "cases": 1,
+      "passed": 1,
+      "results": [
+        {
+          "testName": "SmartQuote.Integration.Tests.UserStoryAcceptanceTests.ApprovedOrderIsCompletePersistentAndIdempotent",
+          "testId": "1f29f5c9-5a2c-ed39-f0be-73ebf712bce8",
+          "outcome": "Passed",
+          "duration": "00:00:00.9927158"
+        }
+      ]
+    },
+    "EC06 / HW06b": {
+      "cases": 3,
+      "passed": 3,
+      "results": [
+        {
+          "testName": "SmartQuote.Integration.Tests.PurchasingDecisionAcceptanceTests.LostApprovalResponseIsRecoveredWithoutIssuingAnything(distributed: False)",
+          "testId": "71699c90-a09d-8875-b048-f77b7ffd6e85",
+          "outcome": "Passed",
+          "duration": "00:00:01.1614157"
+        },
+        {
+          "testName": "SmartQuote.Integration.Tests.PurchasingDecisionAcceptanceTests.LostApprovalResponseIsRecoveredWithoutIssuingAnything(distributed: True)",
+          "testId": "f9814409-2ea4-dd35-1102-2e6b882c0ca1",
+          "outcome": "Passed",
+          "duration": "00:00:00.8360961"
+        },
+        {
+          "testName": "SmartQuote.Integration.Tests.PurchasingDecisionAcceptanceTests.UnconfirmedOutcomeDoesNotInheritAnotherRunOrBypassApprovalGuards",
+          "testId": "d3cad476-70bb-c108-2055-3e47ee5f0b7e",
+          "outcome": "Passed",
+          "duration": "00:00:01.1541465"
+        }
+      ]
+    },
+    "EC09 / control técnico de HW09a": {
+      "cases": 4,
+      "passed": 4,
+      "results": [
+        {
+          "testName": "SmartQuote.Integration.Tests.RequestWorkflowAcceptanceTests.ProposalStoresBothSpecificationsWithoutChangingTheRequestOrAllowingDirectRevision",
+          "testId": "a090bec8-64a5-2a52-44b2-d8923544a16a",
+          "outcome": "Passed",
+          "duration": "00:00:00.5222192"
+        },
+        {
+          "testName": "SmartQuote.Integration.Tests.RequestWorkflowAcceptanceTests.RejectingAProposalKeepsTheSimulatedDecisionCurrent",
+          "testId": "af73ba40-a8d9-7d8f-3a06-2426a6590117",
+          "outcome": "Passed",
+          "duration": "00:00:00.8594573"
+        },
+        {
+          "testName": "SmartQuote.Integration.Tests.RequestWorkflowAcceptanceTests.AcceptingARevisionAndIssuingAnOrderFromTheOldRunCannotBothSucceed",
+          "testId": "abc7727a-39c7-1e8f-622f-15a7318fa5e5",
+          "outcome": "Passed",
+          "duration": "00:00:00.9723778"
+        },
+        {
+          "testName": "SmartQuote.Integration.Tests.RequestWorkflowAcceptanceTests.ApplyingAnotherTechnicalRevisionMakesAPendingProposalStale",
+          "testId": "6756cf52-accf-c5ce-b0f5-313f7a1e3961",
+          "outcome": "Passed",
+          "duration": "00:00:00.3906422"
+        }
+      ]
+    },
+    "EC09 / control técnico de HW09b": {
+      "cases": 2,
+      "passed": 2,
+      "results": [
+        {
+          "testName": "SmartQuote.Integration.Tests.RequestWorkflowAcceptanceTests.ReassignmentRequiresContextAndCapturesBothAnalysts",
+          "testId": "db83bcbb-8a03-26ed-fa98-70f3978c2453",
+          "outcome": "Passed",
+          "duration": "00:00:00.3839953"
+        },
+        {
+          "testName": "SmartQuote.Integration.Tests.RequestWorkflowAcceptanceTests.NewAnalystCanResumeFromTheHandoffAndReadPriorRecordsWithoutAStateChange",
+          "testId": "97153ea0-77f8-3822-5565-b31d372d07a6",
+          "outcome": "Passed",
+          "duration": "00:00:00.7142998"
+        }
+      ]
+    },
+    "EC10 / HW10": {
+      "cases": 3,
+      "passed": 3,
+      "results": [
+        {
+          "testName": "SmartQuote.Integration.Tests.HistoricalSimulationAcceptanceTests.WorkbookContainsRecordedWeightsAmountsRateExclusionsAndLiteralSupplierText",
+          "testId": "e771fe9f-f56e-b005-5fd7-811fc2a1fcb2",
+          "outcome": "Passed",
+          "duration": "00:00:00.6771796"
+        },
+        {
+          "testName": "SmartQuote.Integration.Tests.HistoricalSimulationAcceptanceTests.ExportOfAnOldRunIsUnchangedAfterEditingTheSourceQuotation",
+          "testId": "2bf0b784-b221-52ac-0991-21109ab25d3c",
+          "outcome": "Passed",
+          "duration": "00:00:00.9069795"
+        },
+        {
+          "testName": "SmartQuote.Integration.Tests.HistoricalSimulationAcceptanceTests.DistributedExportShowsAllocationsAndNoGlobalRank",
+          "testId": "98e0158b-f338-913f-0c63-f59dbe89c9a0",
+          "outcome": "Passed",
+          "duration": "00:00:00.6452264"
+        }
+      ]
+    }
+  }
+}

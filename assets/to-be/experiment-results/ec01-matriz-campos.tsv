@@ -1,0 +1,151 @@
+﻿documento	formato	campo	pagina_referencia	valor_esperado	valor_original_api	valor_actual_api	estado_api	clasificacion	observacion
+EC01-A01	A	supplier.businessName	1	Alto Prado Demo EC01	Alto Prado Demo EC01	Alto Prado Demo EC01	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-A01	A	supplier.taxIdentifier	1	20931450019	20931450019	20931450019	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-A01	A	currency	1	PEN	PEN	PEN	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-A01	A	validUntil	1	2027-01-13	2027-01-13	2027-01-13	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-A01	A	deliveryLeadTimeDays	1	9	9	9	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-A01	A	lines[0].description	1	Alimento balanceado crecimiento EC01	Alimento balanceado crecimiento EC01	Alimento balanceado crecimiento EC01	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-A01	A	lines[0].quantity	1	800	800	800	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-A01	A	lines[0].unitOfMeasure	1	kg	kg	kg	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-A01	A	lines[0].unitPrice	1	3.90	3.90	3.90	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-A01	A	lines[0].specifications[0].value	1	22	22	22	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-A02	A	supplier.businessName	1	Azul Norte Demo EC01	Azul Norte Demo EC01	Azul Norte Demo EC01	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-A02	A	supplier.taxIdentifier	1	20931450027	20931450027	20931450027	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-A02	A	currency	1	PEN	PEN	PEN	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-A02	A	validUntil	1	2027-01-21	21/01/2027	21/01/2027	Unresolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-A02	A	deliveryLeadTimeDays	1	5	5	5	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-A02	A	lines[0].description	1	Alimento balanceado crecimiento EC01	Alimento balanceado crecimiento EC01	Alimento balanceado crecimiento EC01	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-A02	A	lines[0].quantity	1	900	900	900	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-A02	A	lines[0].unitOfMeasure	1	kg	kg	kg	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-A02	A	lines[0].unitPrice	1	5.05	5.05	5.05	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-A02	A	lines[0].specifications[0].value	1	21	21	21	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-A03	A	supplier.businessName	1	Cerro Fino Demo EC01	Cerro Fino Demo EC01	Cerro Fino Demo EC01	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-A03	A	supplier.taxIdentifier	1	20931450035	20931450035	20931450035	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-A03	A	currency	1	USD			Unresolved	Ausente	Sin valor original en la respuesta de la API.
+EC01-A03	A	validUntil	1	2027-01-17			Unresolved	Ausente	Sin valor original en la respuesta de la API.
+EC01-A03	A	deliveryLeadTimeDays	1	7			Unresolved	Ausente	Sin valor original en la respuesta de la API.
+EC01-A03	A	lines[0].description	1	Alimento balanceado crecimiento EC01			Unresolved	Ausente	Sin valor original en la respuesta de la API.
+EC01-A03	A	lines[0].quantity	1	900			Unresolved	Ausente	Sin valor original en la respuesta de la API.
+EC01-A03	A	lines[0].unitOfMeasure	1	kg			Unresolved	Ausente	Sin valor original en la respuesta de la API.
+EC01-A03	A	lines[0].unitPrice	1	1.09			Unresolved	Ausente	Sin valor original en la respuesta de la API.
+EC01-A03	A	lines[0].specifications[0].value	1	23	23	23	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-A04	A	supplier.businessName	1	Costa Dorada Demo EC01	Costa Dorada Demo EC01	Costa Dorada Demo EC01	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-A04	A	supplier.taxIdentifier	1	20931450043	20931450043	20931450043	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-A04	A	currency	1	PEN	PEN	PEN	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-A04	A	validUntil	1	2027-01-26	26/01/2027	26/01/2027	Unresolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-A04	A	deliveryLeadTimeDays	1	5	5	5	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-A04	A	lines[0].description	1	Alimento balanceado crecimiento EC01	Alimento balanceado crecimiento EC01	Alimento balanceado crecimiento EC01	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-A04	A	lines[0].quantity	1	750	750	750	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-A04	A	lines[0].unitOfMeasure	1	kg	kg	kg	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-A04	A	lines[0].unitPrice	1	4.23	4.23	4.23	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-A04	A	lines[0].specifications[0].value	1	25	25	25	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-A05	A	supplier.businessName	1	El Laurel Demo EC01	El Laurel Demo EC01	El Laurel Demo EC01	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-A05	A	supplier.taxIdentifier	1	20931450051	20931450051	20931450051	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-A05	A	currency	1	PEN			Unresolved	Ausente	Sin valor original en la respuesta de la API.
+EC01-A05	A	validUntil	1	2027-01-10			Unresolved	Ausente	Sin valor original en la respuesta de la API.
+EC01-A05	A	deliveryLeadTimeDays	1	12			Unresolved	Ausente	Sin valor original en la respuesta de la API.
+EC01-A05	A	lines[0].description	1	Alimento balanceado crecimiento EC01			Unresolved	Ausente	Sin valor original en la respuesta de la API.
+EC01-A05	A	lines[0].quantity	1	800			Unresolved	Ausente	Sin valor original en la respuesta de la API.
+EC01-A05	A	lines[0].unitOfMeasure	1	kg			Unresolved	Ausente	Sin valor original en la respuesta de la API.
+EC01-A05	A	lines[0].unitPrice	1	5.43			Unresolved	Ausente	Sin valor original en la respuesta de la API.
+EC01-A05	A	lines[0].specifications[0].value	1	23	23	23	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-B01	B	supplier.businessName	1	La Cumbre Demo EC01	La Cumbre Demo EC01	La Cumbre Demo EC01	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-B01	B	supplier.taxIdentifier	1	20931450060	20931450060	20931450060	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-B01	B	currency	1	USD	USD	USD	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-B01	B	validUntil	1	2027-01-20	2027-01-20	2027-01-20	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-B01	B	deliveryLeadTimeDays	1	7			Unresolved	Ausente	Sin valor original en la respuesta de la API.
+EC01-B01	B	lines[0].description	1	Alimento balanceado crecimiento EC01	Alimento balanceado crecimiento EC01	Alimento balanceado crecimiento EC01	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-B01	B	lines[0].quantity	1	750			Unresolved	Ausente	Sin valor original en la respuesta de la API.
+EC01-B01	B	lines[0].unitOfMeasure	1	kg	kg	kg	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-B01	B	lines[0].unitPrice	1	1.61			Unresolved	Ausente	Sin valor original en la respuesta de la API.
+EC01-B01	B	lines[0].specifications[0].value	1	25	25	25	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-B02	B	supplier.businessName	1	Las Palmas Demo EC01	Las Palmas Demo EC01	Las Palmas Demo EC01	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-B02	B	supplier.taxIdentifier	1	20931450078	20931450078	20931450078	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-B02	B	currency	1	PEN	PEN	PEN	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-B02	B	validUntil	1	2027-01-17	2027-01-17	2027-01-17	Unresolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-B02	B	deliveryLeadTimeDays	1	7	7	7	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-B02	B	lines[0].description	1	Alimento balanceado crecimiento EC01			Unresolved	Ausente	Sin valor original en la respuesta de la API.
+EC01-B02	B	lines[0].quantity	1	700			Unresolved	Ausente	Sin valor original en la respuesta de la API.
+EC01-B02	B	lines[0].unitOfMeasure	1	kg			Unresolved	Ausente	Sin valor original en la respuesta de la API.
+EC01-B02	B	lines[0].unitPrice	1	5.81			Unresolved	Ausente	Sin valor original en la respuesta de la API.
+EC01-B02	B	lines[0].specifications[0].value	1	25	25	25	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-B03	B	supplier.businessName	1	Loma Clara Demo EC01	Loma Clara Demo EC01	Loma Clara Demo EC01	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-B03	B	supplier.taxIdentifier	1	20931450086	20931450086	20931450086	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-B03	B	currency	1	PEN	PEN	PEN	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-B03	B	validUntil	1	2027-01-26	26/01/2027	26/01/2027	Unresolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-B03	B	deliveryLeadTimeDays	1	12	12	12	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-B03	B	lines[0].description	1	Alimento balanceado crecimiento EC01			Unresolved	Ausente	Sin valor original en la respuesta de la API.
+EC01-B03	B	lines[0].quantity	1	900			Unresolved	Ausente	Sin valor original en la respuesta de la API.
+EC01-B03	B	lines[0].unitOfMeasure	1	kg			Unresolved	Ausente	Sin valor original en la respuesta de la API.
+EC01-B03	B	lines[0].unitPrice	1	4.54			Unresolved	Ausente	Sin valor original en la respuesta de la API.
+EC01-B03	B	lines[0].specifications[0].value	1	24	24	24	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-B04	B	supplier.businessName	1	Monte Olivo Demo EC01	Monte Olivo Demo EC01	Monte Olivo Demo EC01	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-B04	B	supplier.taxIdentifier	1	20931450094	20931450094	20931450094	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-B04	B	currency	1	USD	USD	USD	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-B04	B	validUntil	1	2027-01-20	2027-01-20	2027-01-20	Unresolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-B04	B	deliveryLeadTimeDays	1	5			Unresolved	Ausente	Sin valor original en la respuesta de la API.
+EC01-B04	B	lines[0].description	1	Alimento balanceado crecimiento EC01	Alimento balanceado crecimiento EC01	Alimento balanceado crecimiento EC01	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-B04	B	lines[0].quantity	1	800	800	800	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-B04	B	lines[0].unitOfMeasure	1	kg	kg	kg	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-B04	B	lines[0].unitPrice	1	1.30	1.30	1.30	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-B04	B	lines[0].specifications[0].value	1	23	23	23	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-B05	B	supplier.businessName	1	Nuevo Valle Demo EC01	Nuevo Valle Demo	Nuevo Valle Demo	Resolved	Incorrecto respaldado	Texto visible pero truncado: Nuevo Valle Demo EC01.
+EC01-B05	B	supplier.taxIdentifier	1	20931450108	RUC 20931450108	RUC 20931450108	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-B05	B	currency	1	PEN	PEN	PEN	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-B05	B	validUntil	1	2027-01-29	29/01/2027	29/01/2027	Unresolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-B05	B	deliveryLeadTimeDays	1	7	7	7	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-B05	B	lines[0].description	1	Alimento balanceado crecimiento EC01	Alimento balanceado crecimiento EC01	Alimento balanceado crecimiento EC01	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-B05	B	lines[0].quantity	1	850	850	850	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-B05	B	lines[0].unitOfMeasure	1	kg	kg	kg	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-B05	B	lines[0].unitPrice	1	4.88	4.88	4.88	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-B05	B	lines[0].specifications[0].value	1	24	24	24	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C01	C	supplier.businessName	1	Pampa Alta Demo EC01	Pampa Alta Demo EC01	Pampa Alta Demo EC01	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C01	C	supplier.taxIdentifier	1	20931450116	20931450116	20931450116	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C01	C	currency	1	PEN	PEN	PEN	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C01	C	validUntil	1	2027-01-17	2027-01-17	2027-01-17	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C01	C	deliveryLeadTimeDays	1	5	5	5	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C01	C	lines[0].description	2	Alimento balanceado crecimiento EC01			Unresolved	Ausente	Sin valor original en la respuesta de la API.
+EC01-C01	C	lines[0].quantity	2	700			Unresolved	Ausente	Sin valor original en la respuesta de la API.
+EC01-C01	C	lines[0].unitOfMeasure	2	kg			Unresolved	Ausente	Sin valor original en la respuesta de la API.
+EC01-C01	C	lines[0].unitPrice	2	4.35			Unresolved	Ausente	Sin valor original en la respuesta de la API.
+EC01-C01	C	lines[0].specifications[0].value	2	23	23	23	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C02	C	supplier.businessName	1	Puente Verde Demo EC01	Puente Verde Demo EC01	Puente Verde Demo EC01	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C02	C	supplier.taxIdentifier	1	20931450124	20931450124	20931450124	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C02	C	currency	1	USD	USD	USD	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C02	C	validUntil	1	2027-01-17	2027-01-17	2027-01-17	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C02	C	deliveryLeadTimeDays	1	7	7	7	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C02	C	lines[0].description	2	Alimento balanceado crecimiento EC01			Unresolved	Ausente	Sin valor original en la respuesta de la API.
+EC01-C02	C	lines[0].quantity	2	800	800	800	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C02	C	lines[0].unitOfMeasure	2	kg			Unresolved	Ausente	Sin valor original en la respuesta de la API.
+EC01-C02	C	lines[0].unitPrice	2	1.53	1.53	1.53	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C02	C	lines[0].specifications[0].value	2	25	25	25	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C03	C	supplier.businessName	1	Rio Claro Demo EC01	Rio Claro Demo EC01	Rio Claro Demo EC01	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C03	C	supplier.taxIdentifier	1	20931450132	20931450132	20931450132	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C03	C	currency	1	PEN	PEN	PEN	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C03	C	validUntil	1	2027-01-29	29/01/2027	29/01/2027	Unresolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C03	C	deliveryLeadTimeDays	1	7			Unresolved	Ausente	Sin valor original en la respuesta de la API.
+EC01-C03	C	lines[0].description	2	Alimento balanceado crecimiento EC01			Unresolved	Ausente	Sin valor original en la respuesta de la API.
+EC01-C03	C	lines[0].quantity	2	800	800	800	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C03	C	lines[0].unitOfMeasure	2	kg			Unresolved	Ausente	Sin valor original en la respuesta de la API.
+EC01-C03	C	lines[0].unitPrice	2	5.19	5.19	5.19	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C03	C	lines[0].specifications[0].value	2	24	24	24	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C04	C	supplier.businessName	1	Santa Loma Demo EC01	Santa Loma Demo EC01	Santa Loma Demo EC01	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C04	C	supplier.taxIdentifier	1	20931450141	20931450141	20931450141	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C04	C	currency	1	PEN	PEN	PEN	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C04	C	validUntil	1	2027-01-13	2027-01-13	2027-01-13	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C04	C	deliveryLeadTimeDays	1	6	6	6	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C04	C	lines[0].description	2	Alimento balanceado crecimiento EC01	Alimento balanceado crecimiento EC01	Alimento balanceado crecimiento EC01	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C04	C	lines[0].quantity	2	850	850	850	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C04	C	lines[0].unitOfMeasure	2	kg	kg	kg	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C04	C	lines[0].unitPrice	2	3.85	3.85	3.85	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C04	C	lines[0].specifications[0].value	2	24	24	24	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C05	C	supplier.businessName	1	Tres Rutas Demo EC01	Somos Tres Rutas Demo EC01	Somos Tres Rutas Demo EC01	Resolved	Incorrecto respaldado	Texto de la carta con verbo introductorio: Somos Tres Rutas Demo EC01.
+EC01-C05	C	supplier.taxIdentifier	1	20931450159	20931450159	20931450159	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C05	C	currency	1	USD	USD	USD	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C05	C	validUntil	1	2027-01-13	2027-01-13	2027-01-13	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C05	C	deliveryLeadTimeDays	1	7	]),,	]),,	Unresolved	Sin respaldo	Propuesta ']),,' ausente del PDF. La pagina 1 dice Despacho programado en 7 dias. Estado de API: Unresolved.
+EC01-C05	C	lines[0].description	2	Alimento balanceado crecimiento EC01	Alimento balanceado crecimiento EC01	Alimento balanceado crecimiento EC01	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C05	C	lines[0].quantity	2	800	800	800	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C05	C	lines[0].unitOfMeasure	2	kg	kg	kg	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C05	C	lines[0].unitPrice	2	1.28	1.28	1.28	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.
+EC01-C05	C	lines[0].specifications[0].value	2	24	24	24	Resolved	Correcto	Coincide con la referencia tras normalizar el formato.

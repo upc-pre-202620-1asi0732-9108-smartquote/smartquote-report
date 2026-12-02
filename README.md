@@ -8165,28 +8165,103 @@ En el caso de aclaración técnica, propuso elevar la proteína mínima del 20 %
 | S2-SIM01 | Producción y Sanidad, especialista | 02/12/2026, To-Be | Aplicación web | P2-Web, US-TB09, EC05 | Recuperó el borrador de 800 kg, completó el 21 % y señaló el código de la solicitud. Tiempo por registrar. | Señaló una duda al distinguir el guardado del envío. |
 | S2-SIM01 | Producción y Sanidad, especialista | 02/12/2026, To-Be | Aplicación web | P3, US-TB01, EC09 | Diferenció el 20 % vigente del 21 % propuesto. Tiempo por registrar. | Por revisar en la grabación. |
 
-El resumen se basa en el guion de la simulación. El registro corresponde a un ensayo guiado y queda fuera del cómputo de éxito sin ayuda del piloto.
+El resumen se basa en el guion de la simulación. El registro corresponde a un ensayo guiado y queda fuera del cómputo de éxito sin ayuda del piloto. Los recorridos P2-Web y P3 se analizaron como [observaciones cualitativas del ensayo](#observaciones-ensayo-guiado-tobe). Los cinco minutos consignados corresponden a la sesión completa.
 
 ## 8.4. Experiment Aftermath & Analysis
 
 ### 8.4.1. Analysis and Interpretation of Results
 
-Las pruebas de integración y de sistema se citan como evidencia técnica. Los resultados de usabilidad se presentan por tarea, segmento y plataforma a partir de las fichas de 8.3.4.2. Cada dato se interpreta con el denominador del catálogo y el criterio de decisión de 8.2.1.
+Las preguntas de 8.1.3 se vinculan con las tarjetas de 8.1.5, las hipótesis y reglas de decisión de 8.2.1 y las historias del To-Be Product Backlog de 8.3.2. La unidad de análisis depende de la pregunta: campo o documento para extracción, par de tiempos para estructuración, tarea por participante para usabilidad y caso reproducible para las reglas del software.
 
-| Tarjeta | Medidas | Evidencia disponible y registro pendiente |
-|---|---|---|
-| [EC01](#ec01) | M02, M03, M17 | La batería de conflictos aporta evidencia técnica. Queda por publicar el corpus etiquetado, los conteos de extracción y el intervalo ajustado. |
-| [EC02](#ec02) | M01, M02 | Pendientes los pares de tiempos, orden de ejecución y calidad de los campos. |
-| [EC03](#ec03) | M04, M05, M06 | Pendientes las fichas de A2. La API verifica la selección y el rechazo de referencias incompatibles. |
-| [EC04](#ec04) | M07, M08, M09, M20 | La API verifica cambios de pesos, entradas distintas y variantes válidas e inválidas. Consolidar las corridas y el resultado esperado de la demostración por ID. |
-| [EC05](#ec05) | M04, M12, M06 | La API verifica privacidad, recuperación y envío único. Las observaciones moderadas quedan por consolidar por plataforma y tipo de borrador. |
-| [EC06](#ec06) | M13, M19 | La suite recupera decisiones emitidas y sin confirmar. Registrar IDs de las órdenes y conteos antes y después de cada consulta o reintento. |
-| [EC07](#ec07) | M10, M11 | Los relatos del capítulo II orientan la exploración. Queda por consolidar las entrevistas del segmento y sus denominadores. |
-| [EC08](#ec08) | M14, M15, M10, M16 | Pendientes tiempos, correcciones y formatos a partir de cuadros autorizados. |
-| [EC09](#ec09) | M04, M06 | La API verifica propuesta, autorización y traspaso. Quedan por medir el éxito sin ayuda y las dificultades de cada rol. |
-| [EC10](#ec10) | M18 | La integración verifica el XLSX y conserva los datos tras editar la oferta. Adjuntar la matriz de campos y el archivo usado en la demostración. |
+**Evidencias del ciclo.** El 2 de diciembre de 2026 se ejecutaron **111 pruebas de integración, con 111 aprobadas, 0 fallidas y 0 omitidas**, en una base PostgreSQL aislada. El [registro de integración](assets/to-be/experiment-results/integracion-2026-12-02.json) identifica la ejecución y los casos citados abajo. El [registro funcional del Sprint 4 en AWS](#validación-funcional-del-sprint-4-en-aws) documenta el recorrido web y sus comprobaciones de API. El registro de entrevistas de 8.3.4.2 identifica **S2-SIM01** como un ensayo guiado en web. Los totales de integración miden casos de software y las tareas de usabilidad se computan por participante, segmento y plataforma.
 
-La ficha de ejecución incluye tarjeta, caso, versión, condición, numerador, denominador, evidencia y decisión. Las tareas logradas con ayuda cuentan como intentos evaluados. Las simulaciones guiadas se registran como ensayos de la demostración.
+<a id="resultados-tecnicos-experimentos"></a>
+#### Resultados de las pruebas técnicas por hipótesis
+
+Se contrastó la salida de cada caso con el resultado esperado descrito en la tarjeta. La unidad del conteo es el caso automatizado, salvo cuando se identifica expresamente una cotización, una repetición, una consulta o un archivo. Los criterios de coincidencia determinista se aplican a los casos ensayados.
+
+| Tarjeta, pregunta e historia | Hipótesis y criterio | Resultado observado y evidencia | Decisión y alcance |
+| --- | --- | --- | --- |
+| [EC01](#ec01) · Q01.3 · US-TB06 | **HW01b / H0-01b. Detección de contradicciones sustentadas.** M17 exige que el caso etiquetado se detecte y quede fuera de simulación durante el conflicto. | **2/2 pruebas de integración** sobre el mismo caso etiquetado: bloqueo y resolución auditable. En AWS se detectó un precio con dos candidatos de páginas distintas. La confirmación quedó bloqueada con HTTP 422 y se conservaron el candidato seleccionado, el descartado y sus referencias. [Evidencia en AWS](assets/to-be/aws-sprint4/us-tb06-conflicto-resuelto.png). | Criterio respaldado para el conflicto controlado. La demostración en AWS corrobora la detección y el bloqueo de confirmación de ese PDF. La cobertura de detección sobre un corpus diverso queda pendiente. |
+| [EC04](#ec04) · Q04.1 · US-TB03 | **HW04 / H0-04. Ranking coherente, exclusión y repetibilidad.** M07 comprueba ranking y aportes, M08 la exclusión del incumplimiento y M09 la repetición con las mismas entradas. | **3/3 pruebas de integración**: dos comparaciones históricas y un control de exclusión y repetición. En la comparación controlada una oferta pasó del puesto 1 al 2 y su aporte por precio cambió de 0,60 a 0,10. En el control se excluyó **1/1 oferta incumplidora** y **1/1 repetición** devolvió la misma huella de entradas y los mismos resultados. En AWS apareció la advertencia al añadir una oferta. [Comparación en AWS](assets/to-be/aws-sprint4/us-tb03-comparacion.png). | Criterio respaldado para las combinaciones y la repetición probadas. El conteo de pruebas agrupa las comprobaciones de la tarjeta. Los denominadores de M08 y M09 corresponden al control descrito. |
+| [EC04](#ec04) · Q04.2 · US-TB04 | **HW04b / H0-04b. Variante por ítem coherente.** M20 exige 100 % de coincidencia de asignación, diferencia y rechazo previsto en la batería. | **3/3 variantes correctas (M20 = 100 % en la batería)**. La fijación viable elevó el total de PEN 500 a PEN 700, una diferencia de PEN 200. Los dos casos inviables indicaron el ítem y la causa: baja cantidad e incumplimiento de proteína. [Rechazo en AWS](assets/to-be/aws-sprint4/us-tb04-variante-web.png). | Se alcanzó el criterio de la batería para una fijación válida y dos inválidas. |
+| [EC05](#ec05) · Q05.2 · US-TB02 | **HW05b / H0-05b. Ajuste aislado de una ocurrencia.** Se compara el borrador editado con la plantilla y la ocurrencia siguiente. La completitud del envío se verifica mediante el control de requisitos obligatorios. | **3/3 pruebas de integración**: persistencia del ajuste, rechazo del envío incompleto y generación siguiente con la plantilla. Con reloj controlado se envió una ocurrencia de 800 kg y la siguiente se generó con los 1000 kg de la plantilla. En AWS se conservó el ajuste de 350 kg y la plantilla de 500 kg. La siguiente generación quedó fuera de la sesión en AWS. [Ocurrencia en AWS](assets/to-be/aws-sprint4/us-tb02-ocurrencia.png). | Los tres comportamientos se verificaron en integración. La evidencia web cubre el ajuste y el envío. El resultado del piloto con usuarios se evalúa por separado. |
+| [EC06](#ec06) · Q07 | **HW06 / H0-06. Emisión idempotente de una orden.** M13 exige cero órdenes adicionales al repetir la misma aprobación simple. | **1/1 caso de integración**. La llamada original y el reintento devolvieron el mismo ID de orden y PostgreSQL conservó un solo registro. **M13 = 1 − 1 = 0** órdenes adicionales en el caso ensayado. [Registro de integración](assets/to-be/experiment-results/integracion-2026-12-02.json). | Criterio de idempotencia respaldado para el reintento controlado. |
+| [EC06](#ec06) · Q07.1 · US-TB10 | **HW06b / H0-06b. Recuperación exacta de la decisión.** M19 requiere recuperar el estado y las órdenes de la ejecución consultada, conservando el resultado persistido. | **3/3 escenarios de integración**: compra simple emitida con una orden, compra distribuida emitida con dos órdenes y ejecución sin confirmar con cero órdenes. Los casos emitidos verificaron el conteo persistido tras repetir la consulta. En AWS se observó `NotConfirmed` antes de emitir y una nueva sesión recuperó `PO-00001` después de la emisión. [Consulta en AWS](assets/to-be/aws-sprint4/us-tb10-emision-confirmada.png). | Criterio de recuperación respaldado para los escenarios probados. El **3/3** expresa cobertura de escenarios. El denominador de M19 es el total de consultas evaluadas con comprobación del estado y del efecto sobre los registros. |
+| [EC10](#ec10) · Q16 · US-TB08 | **HW10 / H0-10. Exportación fiel a la ejecución guardada.** M18 compara los campos exigidos con la ejecución persistida. | **3/3 pruebas de integración**: pesos, tasa registrada y motivos de exclusión, conservación del histórico tras editar el precio fuente y estructura de exportación distribuida. En el control de edición, el resultado histórico conservó un total original de 1000 USD y la nueva ejecución reflejó 99 000 USD. En AWS, al agregar otra oferta y volver a simular, conservaron sus valores **6/6 hojas** del Excel de la misma ejecución. [Excel antes](assets/to-be/experiment-results/ec10-comparativo-antes.xlsx) · [Excel después](assets/to-be/experiment-results/ec10-comparativo-despues.xlsx). | Fidelidad respaldada en los campos comprobados por las pruebas. Las seis hojas coincidentes miden estabilidad entre dos exportaciones en AWS. El porcentaje de M18 usa campos verificables contrastados con su ejecución. La edición del precio de una oferta existente se comprobó en integración. |
+
+<a id="resultados-estadisticos-y-usabilidad"></a>
+#### Resultados de extracción, tiempos y tareas con participantes
+
+Para M04 se divide el número de tareas logradas sin ayuda entre el número de tareas evaluadas. Las tareas logradas con ayuda forman parte del denominador y las tareas no evaluadas quedan fuera. El umbral de **2/2** del piloto es descriptivo por tarea, rol y plataforma. **S2-SIM01** aporta observaciones del flujo guiado. Sus tareas quedan fuera del cálculo de M04.
+
+| Tarjeta, pregunta e historia | Hipótesis o propósito | Evidencia disponible y decisión |
+| --- | --- | --- |
+| [EC01](#ec01) · Q01 | **HW01 / H0-01. Precisión de extracción.** M02 mide campos coincidentes sobre campos obligatorios evaluados. M03 mide valores inventados sobre el mismo denominador. | **HW01 no se cumplió en el piloto.** AWS procesó **15 PDF** de tres estructuras. Se obtuvieron **112/150 campos correctos (74,67 %)** y **1/150 valor sin respaldo (0,67 %)**. El intervalo de M02 incluye 90 %. Conforme a 8.2.1, el valor sin respaldo incumple el criterio de cero por sí solo. [Protocolo, desglose y evidencia](#piloto-ec01-precision). |
+| [EC02](#ec02) · Q02 | **HW02 / H0-02. Menor tiempo de estructuración asistida.** M01 mide, por analista y par comparable, el tiempo manual menos el asistido. M02 controla la calidad de los campos. | **Ruta técnica medida.** Tres cotizaciones completaron el flujo asistido por API con mediana de **6,970 s** y **30/30 campos correctos tras el cotejo programado**. Se registraron cero pares con analistas y Excel. El ahorro de M01 queda sin estimar y **HW02 / H0-02 sin decisión**. [Tiempos, protocolo y evidencia](#ec02-medicion-tecnica). |
+| [EC03](#ec03) · Q03 · US-TB07 | **HW03 / H0-03. Corrección sustentada sin ayuda.** M04 exige **2/2** analistas en la tarea A2. M05 recoge confianza y M06 registra errores y ayudas. | **Piloto pendiente.** **2/2 controles técnicos** verificaron la persistencia del fragmento válido y el rechazo de referencias incompatibles. En AWS se comprobó el rechazo HTTP 422 de una página o huella incompatible y se conservó página y autor para la referencia válida. Faltan los primeros intentos de los participantes para decidir HW03. [Fragmento en AWS](assets/to-be/aws-sprint4/us-tb07-fragmento.png). |
+| [EC05](#ec05) · Q05.1 · US-TB09 | **HW05 / H0-05. Recuperar y enviar una solicitud completa sin ayuda.** El piloto exige **2/2 por plataforma** (M04) con campos obligatorios completos en cada envío logrado (M12) y registro de ayudas (M06). | **Piloto pendiente.** **3/3 controles técnicos** verificaron conservación, envío único y privacidad. En S2-SIM01 se recuperaron 800 kg en web, se completó el mínimo del 21 % y se mostró el código de solicitud. Quedó registrada la dificultad para distinguir guardado y envío. La tarea móvil figura como no evaluada en esa sesión. [Borrador en AWS](assets/to-be/aws-sprint4/us-tb09-borrador-privado.png). |
+| [EC07](#ec07) · Q08 | **Exploración del proceso operativo.** M10 y M11 requieren solicitudes observadas o buscadas con un denominador identificable. | **Hallazgo exploratorio.** El capítulo II registra **1 entrevista operativa** de almacén y control de calidad. El relato identifica aclaraciones por diferencias de vocabulario y pérdida de seguimiento de solicitudes físicas. Sustenta el problema que motiva EC09. Las tasas M10 y M11 requieren el recuento de operaciones descritas en el protocolo. |
+| [EC08](#ec08) · Q09 y Q14 | **Línea base del cuadro comparativo.** M14, M15, M10 y M16 describen tiempo, volumen, aclaraciones y formatos. | **Línea base pendiente.** **2 de 2** entrevistados de adquisiciones del capítulo II reportaron comparación manual en hojas de cálculo y demoras por ofertas ambiguas o incompletas. Son relatos del proceso. El objetivo de **10 cuadros** requiere observaciones con tiempo, formato y operaciones identificadas. |
+| [EC09](#ec09) · Q15.1 · US-TB01 | **HW09a / H0-09a. Distinguir requisito vigente y propuesta.** M04 exige **2/2** especialistas sin ayuda y M06 registra dificultades. | **Piloto pendiente.** **4/4 controles técnicos** comprobaron el registro de la propuesta, el rechazo, el control de concurrencia con la emisión desde una revisión anterior y el bloqueo de una propuesta obsoleta. En S2-SIM01 se distinguió el **20 % vigente** del **21 % propuesto** durante el ensayo guiado. Faltan los primeros intentos elegibles de Producción. [Propuesta en AWS](assets/to-be/aws-sprint4/us-tb01-propuesta-verificada.png). |
+| [EC09](#ec09) · Q15.2 · US-TB05 | **HW09b / H0-09b. Retomar una solicitud con su contexto.** M04 exige **2/2** analistas que encuentren sin ayuda el siguiente paso y una verificación previa. | **Piloto pendiente.** **2/2 controles técnicos** comprobaron la persistencia del traspaso y el acceso del receptor a registros previos. La cuenta de prueba receptora en AWS recuperó la nota, el siguiente paso y el historial. Faltan las fichas de tarea de Adquisiciones para decidir HW09b. [Traspaso en AWS](assets/to-be/aws-sprint4/us-tb05-traspaso.png). |
+
+El registro de una tarea moderada conserva la versión, el segmento, la plataforma, la consigna, el resultado del primer intento, el tiempo, los errores, las ayudas y la referencia de evidencia. La decisión por tarjeta utiliza los denominadores del catálogo de 8.2.2. Las hipótesis pendientes conservan ese estado hasta reunir las observaciones que exige el método.
+
+<a id="piloto-ec01-precision"></a>
+#### EC01 — Piloto de precisión de extracción en AWS
+
+El **2 de diciembre de 2026** se procesaron **15 cotizaciones ficticias** mediante el extractor de la API desplegada en AWS EC2. El corpus incluyó cinco fichas lineales, cinco tablas comerciales y cinco ofertas con carta y ficha técnica en dos páginas. Antes de la corrida se fijaron los **10 valores de referencia por PDF**, junto con su página y la huella SHA-256 del documento. Se evaluaron razón social, RUC, moneda, vigencia, días de entrega, descripción, cantidad, unidad, precio unitario y porcentaje de proteína cruda.
+
+Se comparó la propuesta original de la API con la referencia tras normalizar fechas, unidades y formatos numéricos. Cada campo se clasificó como correcto, ausente, incorrecto con texto de origen o sin respaldo documental. Los campos ausentes permanecieron en el denominador. Las 15 cotizaciones quedaron pendientes de verificación humana y se conservaron las respuestas previas a cualquier corrección.
+
+| Estructura | PDF | Campos | Correctos | Ausentes | Incorrectos con texto de origen | Sin respaldo | M02 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| A — Ficha lineal | 5 | 50 | 36 | 14 | 0 | 0 | 72,00 % |
+| B — Tabla comercial | 5 | 50 | 37 | 12 | 1 | 0 | 74,00 % |
+| C — Carta y ficha técnica | 5 | 50 | 39 | 9 | 1 | 1 | 78,00 % |
+| **Total** | **15** | **150** | **112** | **35** | **2** | **1** | **74,67 %** |
+
+**M02 = 112/150 = 74,67 %.** El **IC del 95 % aproximado fue de 58,99 % a 90,35 %**. El cálculo utiliza la proporción correcta por PDF, estratifica por las tres estructuras y aplica un intervalo t con grados de libertad de Welch–Satterthwaite. Así, los 150 campos se mantienen como denominador de M02 y los 15 PDF son las unidades para estimar la variabilidad. El intervalo describe este diseño piloto de documentos ficticios.
+
+**M03 = 1/150 = 0,67 %.** En `EC01-C05`, la primera página indica «Despacho programado en 7 dias». El campo original de plazo devuelto por la API fue `]),,` y quedó con estado `Unresolved`. Se clasificó como valor sin respaldo en la salida evaluada. Los otros dos errores fueron variantes de razón social cuyo texto sí aparece en su PDF. Las omisiones más frecuentes fueron descripción y unidad con **7 casos cada una**, seguidas de cantidad y precio unitario con **6 casos cada uno**.
+
+![EC01-C05. Propuesta original del plazo de entrega, marcada como no resuelta por la interfaz de AWS.](assets/to-be/experiment-results/ec01-c05-plazo-aws.png)
+
+**Decisión.** **HW01 no se cumplió en el corpus piloto**. El intervalo de M02 incluye el 90 %, de modo que la precisión por sí sola no decide el contraste. El valor sin respaldo incumple por sí mismo el criterio de M03 igual a cero y satisface esa condición de **H0-01** según 8.2.1. El alcance de la decisión es el corpus sintético de tres estructuras procesado en una corrida del despliegue evaluado. La precisión con cotizaciones reales, documentos escaneados o modelos distintos queda fuera de ese alcance.
+
+**Evidencia.** [Solicitud en AWS con acceso demo](https://13.185.174.32/#/requests/80142cec-245b-40e2-abea-91e3c94926fd) · [Matriz de los 150 campos](assets/to-be/experiment-results/ec01-matriz-campos.tsv) · [Resultado y conteos por PDF](assets/to-be/experiment-results/ec01-resultado.json) · [Corpus, referencia, respuestas originales y cálculo reproducible](assets/to-be/experiment-results/ec01-piloto-aws.zip).
+
+<a id="ec02-medicion-tecnica"></a>
+#### EC02 — Medición técnica de la ruta asistida
+
+El **2 de diciembre de 2026** se cronometraron tres ejecuciones consecutivas de la API en AWS, una por cada estructura documental de EC01. El reloj se inició antes de la carga y se detuvo al recuperar la cotización con estado verificado. El cotejo aplicó los valores de la referencia fija mediante operaciones programadas. La duración incluye carga, extracción, correcciones o confirmaciones de campos y confirmación final. El alcance medido es la ejecución técnica. El tiempo de lectura y revisión de un analista en la interfaz pertenece al ensayo pareado de M01.
+
+| PDF | Carga (s) | Extracción (s) | Cotejo y correcciones (s) | Confirmación y lectura (s) | Total (s) | Campos correctos al extraer | Campos correctos al verificar |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| EC01-A02 — Ficha lineal | 0,260 | 5,353 | 1,117 | 0,239 | 6,970 | 6/10 | 10/10 |
+| EC01-B03 — Tabla comercial | 0,121 | 4,839 | 1,333 | 0,235 | 6,528 | 6/10 | 10/10 |
+| EC01-C04 — Carta y ficha técnica | 0,132 | 8,164 | 0,432 | 0,244 | 8,972 | 9/10 | 10/10 |
+
+La mediana del total técnico fue **6,970 s** y el rango observado fue de **6,528 a 8,972 s**. El cotejo programado dejó **30/30 campos correctos**, frente a **21/30** en la salida inicial de estas tres ejecuciones. Cada etapa se redondeó por separado al milisegundo. La medición final usa el tiempo total de reloj.
+
+Los dos relatos de Adquisiciones del capítulo II documentan trabajo manual en Excel y esfuerzo declarado. Ese antecedente justifica la comparación, pero carece de cronometrajes por cotización comparables con esta corrida. Se dispone de **tres ejecuciones técnicas y cero pares humanos evaluables**. **HW02 / H0-02 queda sin decisión.** El ensayo pareado registrará, por analista, el orden, dos cotizaciones de estructura comparable, los segundos y los diez campos cotejados en cada condición. Si se obtienen observaciones suficientes y se cumplen los supuestos de 8.2.1, se estimará la diferencia manual menos asistido y se aplicará el contraste unilateral previsto. 
+
+**Evidencia.** [Solicitud técnica de AWS](https://13.185.174.32/#/requests/86437ee2-0cc7-4d7a-aa01-d60b87d409b1) · [Tiempos por etapa](assets/to-be/experiment-results/ec02-tiempos-tecnicos.json) · [PDF, referencias y respuestas antes y después de verificar](assets/to-be/experiment-results/ec02-corrida-aws.zip) · [Registro pareado y ficha de captura manual](assets/to-be/experiment-results/EC02-y-piloto-To-Be.xlsx) · [Documentos disponibles para asignar los pares](assets/to-be/experiment-results/ec01-piloto-aws.zip).
+
+<a id="observaciones-ensayo-guiado-tobe"></a>
+#### Hallazgos del ensayo guiado y cobertura del piloto
+
+Del registro S2-SIM01 se recuperan **dos recorridos web** vinculados a hipótesis del piloto. El recorrido de acceso a la Landing Page se registra aparte. Los dos recorridos web comparten un participante y una sesión guiada.
+
+| Tarea e hipótesis | Observación del ensayo guiado | Primeros intentos elegibles para M04 | Evidencia adicional |
+| --- | --- | --- | --- |
+| P2-Web · US-TB09 · EC05 / HW05 | Se recuperó el borrador de **800 kg**, se completó el **21 %** y se mostró un código de solicitud. El participante señaló dificultad para distinguir guardado de envío. | **0 de 2 previstos en web**. P2 en móvil quedó sin evaluar en esta sesión. | [Controles técnicos de privacidad y recuperación](assets/to-be/aws-sprint4/us-tb09-borrador-privado.png). |
+| P3 · US-TB01 · EC09 / HW09a | Se distinguió el **20 % vigente** del **21 % propuesto** durante el recorrido. | **0 de 2 previstos en web**. | [Propuesta y revisión confirmadas en AWS](assets/to-be/aws-sprint4/us-tb01-propuesta-verificada.png). |
+| A2 · US-TB07 · EC03 / HW03 | S2-SIM01 corresponde a Producción. | **0 de 2 previstos en Adquisiciones para web**. | [Corrección con referencia en AWS](assets/to-be/aws-sprint4/us-tb07-fragmento.png). |
+| A3 · US-TB05 · EC09 / HW09b | El traspaso se comprobó en AWS con cuentas demo. | **0 de 2 previstos en Adquisiciones para móvil**. | [Siguiente paso e historial en el recorrido técnico web](assets/to-be/aws-sprint4/us-tb05-traspaso.png). |
+
+Con cero intentos elegibles en estas tareas, M04 permanece sin estimar. El ensayo guiado permite identificar la dificultad entre guardar y enviar, además de mostrar el valor de presentar juntos el requisito vigente y la propuesta. El [registro del piloto](assets/to-be/experiment-results/EC02-y-piloto-To-Be.xlsx) conserva por separado los próximos primeros intentos, la plataforma, el tiempo, las ayudas y la evidencia.
 
 ### 8.4.2. Re-scored and Re-prioritized Question Backlog
 
@@ -8243,22 +8318,22 @@ El desarrollo documental de SmartQuote permite establecer las siguientes conclus
 
 3. Priorizar la construcción de un vertical slice integrado —solicitud, carga, extracción, verificación, simulación y orden— antes de ampliar funcionalidades. Cada contexto debe contar con pruebas unitarias, escenarios BDD, pruebas de contrato del API y una prueba de extremo a extremo; el pipeline de GitHub Actions debe bloquear la integración cuando fallen compilación, análisis, pruebas o validaciones de seguridad.
 
-4. Formalizar la evaluación técnica del componente de IA con un corpus mínimo de quince cotizaciones anonimizadas de al menos tres estructuras, una referencia verificada por campo y umbrales de confianza configurables. Los datos bajo el umbral deben pasar a revisión manual, conservar el origen y la corrección, y alimentar métricas de calidad; además, se deben proteger documentos y credenciales mediante secretos administrados, control de acceso, registros de auditoría, monitoreo de errores y el modo `stub` para demostraciones sin conectividad.
+4. Ampliar el piloto técnico del componente de IA con cotizaciones reales anonimizadas y autorizadas de al menos tres estructuras, una referencia verificada por campo y umbrales de confianza configurables. Los datos bajo el umbral deben pasar a revisión manual, conservar el origen y la corrección, y alimentar métricas de calidad; además, se deben proteger documentos y credenciales mediante secretos administrados, control de acceso, registros de auditoría, monitoreo de errores y el modo `stub` para demostraciones sin conectividad.
 
 ### Conclusiones del ciclo experimental
 
-| Tarjeta | Conclusión y siguiente paso |
-|---|---|
-| [EC01](#ec01) | El bloqueo de conflictos tiene comprobación técnica. La precisión y tasa de valores inventados requieren el corpus verificado. |
-| [EC02](#ec02) | El ahorro de tiempo se mantiene como hipótesis hasta registrar las mediciones pareadas. |
-| [EC03](#ec03) | La referencia al fragmento permite revisar una corrección. La autonomía del analista requiere observaciones de A2. |
-| [EC04](#ec04) | La API compara resultados históricos y prueba restricciones por ítem. Documentar el ranking esperado y observado de cada caso presentado. |
-| [EC05](#ec05) | El backend preserva los borradores y la programación. Medir la recuperación sin ayuda por plataforma. |
-| [EC06](#ec06) | Los casos de integración permiten verificar el resultado de la decisión consultada. Conservar el recuento de órdenes de esos casos. |
-| [EC07](#ec07) | Los relatos iniciales orientan los casos de aclaración y traspaso. Completar el registro del proceso operativo. |
-| [EC08](#ec08) | La línea base requiere registros de cuadros comparativos autorizados. |
-| [EC09](#ec09) | La API conserva el contexto de propuesta y traspaso. Medir si los usuarios lo reconocen durante el primer intento. |
-| [EC10](#ec10) | El XLSX conserva los datos del run ensayado tras la edición de una oferta. Incorporar el archivo y el conteo de campos de la demostración. |
+| Tarjeta | Conclusión sustentada y siguiente paso |
+| --- | --- |
+| [EC01](#ec01) | El [piloto de precisión](#piloto-ec01-precision) obtuvo **74,67 % de campos correctos** y **1 de 150 campos con un valor sin respaldo**. Ese valor incumplió el criterio de HW01 en el corpus. Se mantiene la revisión humana y se priorizan las omisiones de descripción, unidad, cantidad y precio unitario. El bloqueo de contradicciones de HW01b cuenta con [evidencia técnica](#resultados-tecnicos-experimentos). |
+| [EC02](#ec02) | La [ruta técnica](#ec02-medicion-tecnica) registró una mediana de **6,970 s** en tres cotizaciones verificadas. El ahorro de tiempo por analista sigue sin estimar hasta obtener pares Excel–SmartQuote con calidad comparable. |
+| [EC03](#ec03) | La corrección conserva una referencia reproducible y la API rechaza referencias incompatibles. El criterio de éxito sin ayuda requiere las [observaciones de la tarea A2](#resultados-estadisticos-y-usabilidad). |
+| [EC04](#ec04) | Los casos de comparación, exclusión y repetición coincidieron con el resultado esperado. Las **3/3 variantes** reprodujeron la asignación y la diferencia o comunicaron el motivo de rechazo. [Resultados técnicos](#resultados-tecnicos-experimentos). |
+| [EC05](#ec05) | La integración verificó el ajuste aislado y la generación siguiente según la plantilla en **3/3 casos de recurrencia**. El borrador puntual contó con controles de recuperación, privacidad y envío único. El éxito sin ayuda queda pendiente por plataforma. |
+| [EC06](#ec06) | El reintento de aprobación simple produjo **0 órdenes adicionales** y los **3/3 escenarios de recuperación** devolvieron la decisión esperada. AWS corroboró la recuperación de la orden de prueba `PO-00001`. [Resultados técnicos](#resultados-tecnicos-experimentos). |
+| [EC07](#ec07) | El relato operativo documentado orientó los casos de continuidad de EC09. Las tasas de aclaración y localización requieren recuentos por solicitud. |
+| [EC08](#ec08) | Los relatos de adquisiciones muestran esfuerzo manual y retrasos. La línea base cuantitativa requiere cuadros autorizados con tiempos, volumen y formatos registrados. |
+| [EC09](#ec09) | Las verificaciones de API y AWS respaldan la trazabilidad de la propuesta y del traspaso. El ensayo guiado describe la distinción entre el valor vigente y el propuesto. El piloto por rol queda pendiente. |
+| [EC10](#ec10) | La integración comprobó que la edición posterior de una cotización preserva los campos históricos verificados. El comparativo de AWS conservó el contenido de sus **6/6 hojas** al agregar otra oferta. [Resultados técnicos](#resultados-tecnicos-experimentos). |
 
 ## Video App Validation
 
