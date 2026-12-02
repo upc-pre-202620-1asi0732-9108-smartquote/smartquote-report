@@ -8275,7 +8275,22 @@ Se conserva el puntaje inicial de 8.1.4. La revisión por pregunta registra el p
 
 ### 8.6.1. About-the-Product Intro Video
 
+El video presenta SmartQuote a los visitantes de la Landing Page y a los equipos de producción, sanidad y adquisiciones del sector avícola. Explica el problema de revisar cotizaciones de distintos formatos y muestra el flujo desde la solicitud de insumos hasta la generación de la orden de compra, con extracción asistida, revisión humana y comparación de ofertas.
+
+![Video de presentación de SmartQuote](assets/videos/about-the-product-screenshot.png)
+
+**Duración:** 00:02:45. [Ver en YouTube](https://youtu.be/LdcyPcPV8VY) · [Ver en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20211d989_upc_edu_pe/IQC_UgK0aEsxQoJU6a_AlO-cATwIHkuO41EIbBiz3SsICLc) · [Landing Page de SmartQuote](https://upc-pre-202620-1asi0732-9108-smartquote.github.io/smartquote-landing-page/).
+
 ### 8.6.2. Resumen usando Gees Framework
+
+La matriz resume el estado de SmartQuote para el prelanzamiento desde las perspectivas global, económica, ambiental y social. Las normas se utilizan como referencias para evaluar el sistema.
+
+| Lente GEES | Indicador o criterio clave | Hallazgo o estado del sistema | Estándar internacional de referencia |
+| --- | --- | --- | --- |
+| **Global** | Interoperabilidad, monedas y protección de información comercial. | La aplicación web y móvil consumen servicios REST. Las simulaciones en USD conservan la moneda original y la tasa de venta de SUNAT utilizada para comparar importes en PEN. El control por roles delimita quién revisa cotizaciones y quién puede aprobar la compra. | [ISO/IEC 27001](https://www.iso.org/standard/27001), gestión de la seguridad de la información. |
+| **Económica** | Tiempo de estructuración, calidad de la extracción y control de compras. | La plataforma concentra las cotizaciones, los criterios y la decisión de compra. El piloto EC01 obtuvo 112 de 150 campos correctos antes de la corrección humana. EC02 midió la ruta técnica en AWS y la comparación de tiempos de analistas entre Excel y SmartQuote queda por completar. | [ISO/IEC 25010](https://www.iso.org/standard/78176.html), calidad del producto de software. |
+| **Ambiental** | Uso de papel y consumo de recursos del procesamiento digital. | Las cotizaciones y órdenes pueden gestionarse en formato digital. El balance ambiental requiere medir tanto las impresiones evitadas como el consumo de infraestructura y del procesamiento de los PDF. | [ISO 14001](https://www.iso.org/management-system-standards.html), gestión ambiental. |
+| **Social** | Accesibilidad, supervisión humana y responsabilidad sobre las decisiones. | Producción y Adquisiciones pueden consultar el estado y el historial según sus roles. El analista verifica la evidencia de los datos extraídos y el jefe de compras conserva la facultad de aprobar la orden. La accesibilidad web se puede evaluar mediante criterios de navegación por teclado, contraste y etiquetado de controles. | [WCAG 2.2](https://www.w3.org/TR/WCAG22/), accesibilidad de contenidos web. |
 
 # Matriz de Evaluación Ética y de Impacto
 
