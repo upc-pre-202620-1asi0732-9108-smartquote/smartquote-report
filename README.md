@@ -7762,6 +7762,47 @@ Para este ciclo To-Be, la Landing Page incorporó dos mejoras orientadas a refor
 
 #### 8.3.3.5. Implemented To-Be RESTful API and/or Serverless Backend Evidence
 
+El backend de `smartquote-web-services` ya exponía los endpoints de las 10 historias To-Be (US-TB01 a US-TB10) antes de iniciar este ciclo: el trabajo quedó integrado en `develop` mediante los cinco commits de la tabla siguiente. El ciclo To-Be no modificó el backend; se usó para verificar que sus contratos ya soportan a `smartquote-frontend-web`.
+
+**Despliegue.** Los créditos de estudiante de Azure se agotaron, por lo que el App Service compartido ya no está disponible. La verificación de este ciclo se realizó localmente con Docker Compose (`docker compose up --build`), que levanta la API, PostgreSQL y pgAdmin con las migraciones aplicadas automáticamente.
+
+**Estructura.** La API sigue la arquitectura hexagonal por bounded context (`SupplyRequests`, `QuotationIntake`, `EvaluationSimulation`, `PurchaseOrdering`, `IdentityAccess`), con capas Domain, Application, Infrastructure e Interfaces/REST, documentada en la sección 5.2 de este reporte.
+
+**Comprobación de endpoints observada**
+
+| Comprobación | Resultado observado |
+| --- | --- |
+| `GET http://localhost:8080/swagger/index.html` | `200 OK`; Swagger UI lista las rutas de las 10 historias To-Be. |
+| `GET http://localhost:8080/api/v1/simulations/{runId}/approval-outcome` | `401 Unauthorized`; ruta reconocida, protegida por rol (US-TB10). |
+| `GET http://localhost:8080/api/v1/purchase-request-drafts` | `401 Unauthorized`; ruta reconocida, protegida por rol (US-TB09, US-TB02). |
+| `GET http://localhost:8080/api/v1/simulations/{runId}/comparative-export` | `401 Unauthorized`; ruta reconocida, protegida por rol (US-TB08). |
+| `GET http://localhost:8080/api/v1/quotations/{quotationId}/document/pages/{pageNumber}` | `401 Unauthorized`; ruta reconocida, protegida por rol (US-TB07). |
+
+**Evidencias de Swagger**
+
+![Swagger UI local listando la especificación OpenAPI del backend](assets/to-be/8.3.3.5-01-swagger-overview.jpg)
+
+![Endpoints de conflict-resolution, document/pages y approval-outcome visibles en Swagger](assets/to-be/8.3.3.5-02-swagger-new-endpoints.jpg)
+
+**Evidencia de pruebas automatizadas**
+
+Con PostgreSQL local, se ejecutó la suite completa con una base de datos de prueba dedicada:
+
+| Suite | Resultado |
+| --- | --- |
+| `SmartQuote.Integration.Tests` (incluye dominio, IAM y persistencia PostgreSQL) | 125 / 125 aprobadas |
+| `SmartQuote.Bdd.Tests` (escenarios Gherkin contra una API real) | 14 / 14 aprobadas |
+
+**Tabla de commits de implementación**
+
+| Repository | Branch | Commit Id | Commit Message | Committed on (Date) |
+| --- | --- | --- | --- | --- |
+| `smartquote-web-services` | `develop` | `f5dd1f9` | `feat(supply-requests): support private drafts and recurring occurrence edits` | 2026-11-30 |
+| `smartquote-web-services` | `develop` | `6098175` | `feat(supply-requests): add requirement proposals and assignment handoffs` | 2026-11-30 |
+| `smartquote-web-services` | `develop` | `0763e9e` | `feat(quotation-intake): resolve conflicts with verified PDF evidence` | 2026-11-30 |
+| `smartquote-web-services` | `develop` | `2a2c0ac` | `feat(evaluation): compare and export saved simulation results` | 2026-11-30 |
+| `smartquote-web-services` | `develop` | `b97b26f` | `feat(purchasing): preview pinned awards and recover approval outcomes` | 2026-11-30 |
+
 #### 8.3.3.6. Team Collaboration Insights
 
 ### 8.3.4. To-Be Validation Interviews
