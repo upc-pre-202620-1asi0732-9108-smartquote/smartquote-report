@@ -8133,11 +8133,39 @@ En el registro de **8.3.4.2** se consigna la tarjeta, el escenario To-Be, el res
 
 #### 8.3.4.2. Registro de Entrevistas
 
+##### Segmento 2 · Producción y Sanidad
+
+| Campo | Registro |
+| --- | --- |
+| Sesión | S2-SIM01 |
+| Participante | Nicolas Ramirez |
+| Edad | 25 años |
+| Distrito de residencia | Por confirmar |
+| Rol representado | Especialista de Producción |
+| Entrevistador | Fabio Cesar Vallejo Trujillo |
+| Modalidad | Simulación guiada |
+| Entorno | Landing Page y aplicación web To-Be con cuenta de prueba de Producción |
+| Fecha de grabación | Por registrar |
+| Grabación y minutaje | [Video de la entrevista](https://youtu.be/1SOrA-Cb3VA). Inicio y duración por registrar. |
+
+![Simulación guiada To-Be de Producción y Sanidad con Nicolas Ramirez](assets/research/validation/to-be/entrevista-produccion-nicolas-ramirez.png)
+
+**Resumen descriptivo**
+
+La sesión guiada planteó una solicitud de 800 kg de alimento para un lote. Nicolas explicó que usaría SmartQuote para registrar los requisitos y hacer seguimiento a la solicitud. En el recorrido de la Landing Page ubicó el acceso a la aplicación web.
+
+En el caso del borrador, el participante indicó que pudo recuperar los 800 kg y el requisito técnico ingresados antes de recibir el porcentaje mínimo de proteína. Después completó el valor de 21 % y señaló el código de la solicitud enviada. Identificó como punto de dificultad distinguir el guardado del envío. Sugirió mostrar un aviso cuando queden cambios sin guardar.
+
+En el caso de aclaración técnica, propuso elevar la proteína mínima del 20 % al 21 % y justificó el ajuste para el siguiente lote. Señaló que el 20 % seguía vigente y que el 21 % permanecía como propuesta pendiente de revisión de Compras. Ver los dos valores juntos le ayudó a distinguirlos.
+
 | Sesión o código | Segmento y rol | Fecha y versión | Plataforma | Tarea, historia y tarjeta | Resultado y tiempo | Errores y ayudas | Registro de evidencia |
 |---|---|---|---|---|---|---|---|
-| Pendiente de registro | | | | | | | |
+| S2-SIM01 | Producción y Sanidad, especialista | Fecha por registrar, To-Be | Landing Page | P1, localizar el acceso | Identificó el uso y el acceso en el recorrido guiado. Tiempo por registrar. | Por revisar en la grabación. | Minutaje por registrar. |
+| S2-SIM01 | Producción y Sanidad, especialista | Fecha por registrar, To-Be | Aplicación móvil | P2, US-TB09, EC05 | No evaluada en esta sesión. | Se utilizó la variante web. | — |
+| S2-SIM01 | Producción y Sanidad, especialista | Fecha por registrar, To-Be | Aplicación web | P2-Web, US-TB09, EC05 | Recuperó el borrador de 800 kg, completó el 21 % y señaló el código de la solicitud. Tiempo por registrar. | Señaló una duda al distinguir el guardado del envío. | Minutaje por registrar. |
+| S2-SIM01 | Producción y Sanidad, especialista | Fecha por registrar, To-Be | Aplicación web | P3, US-TB01, EC09 | Diferenció el 20 % vigente del 21 % propuesto. Tiempo por registrar. | Por revisar en la grabación. | Minutaje por registrar. |
 
-Cada ficha incorpora el perfil autorizado, el resumen descriptivo, la captura y el enlace privado a la grabación con inicio y duración. Se registra un resultado por tarea. Los ensayos guiados se identifican en el registro de la demostración.
+El resumen se basa en el guion de la simulación. El registro corresponde a un ensayo guiado y queda fuera del cómputo de éxito sin ayuda del piloto.
 
 ## 8.4. Experiment Aftermath & Analysis
 
