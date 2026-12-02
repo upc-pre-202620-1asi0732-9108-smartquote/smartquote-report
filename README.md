@@ -8145,8 +8145,8 @@ En el registro de **8.3.4.2** se consigna la tarjeta, el escenario To-Be, el res
 | Entrevistador | Fabio Cesar Vallejo Trujillo |
 | Modalidad | Simulación guiada |
 | Entorno | Landing Page y aplicación web To-Be con cuenta de prueba de Producción |
-| Fecha de grabación | Por registrar |
-| Grabación y minutaje | [Video de la entrevista](https://youtu.be/1SOrA-Cb3VA). Inicio y duración por registrar. |
+| Fecha de grabación | 02/12/2026 |
+| Grabación y minutaje | [Video de la entrevista](https://youtu.be/1SOrA-Cb3VA). Inicio: 0:00. Duración: 5:00. |
 
 ![Simulación guiada To-Be de Producción y Sanidad con Nicolas Ramirez](assets/research/validation/to-be/entrevista-produccion-nicolas-ramirez.png)
 
@@ -8158,12 +8158,12 @@ En el caso del borrador, el participante indicó que pudo recuperar los 800 kg y
 
 En el caso de aclaración técnica, propuso elevar la proteína mínima del 20 % al 21 % y justificó el ajuste para el siguiente lote. Señaló que el 20 % seguía vigente y que el 21 % permanecía como propuesta pendiente de revisión de Compras. Ver los dos valores juntos le ayudó a distinguirlos.
 
-| Sesión o código | Segmento y rol | Fecha y versión | Plataforma | Tarea, historia y tarjeta | Resultado y tiempo | Errores y ayudas | Registro de evidencia |
-|---|---|---|---|---|---|---|---|
-| S2-SIM01 | Producción y Sanidad, especialista | Fecha por registrar, To-Be | Landing Page | P1, localizar el acceso | Identificó el uso y el acceso en el recorrido guiado. Tiempo por registrar. | Por revisar en la grabación. | Minutaje por registrar. |
-| S2-SIM01 | Producción y Sanidad, especialista | Fecha por registrar, To-Be | Aplicación móvil | P2, US-TB09, EC05 | No evaluada en esta sesión. | Se utilizó la variante web. | — |
-| S2-SIM01 | Producción y Sanidad, especialista | Fecha por registrar, To-Be | Aplicación web | P2-Web, US-TB09, EC05 | Recuperó el borrador de 800 kg, completó el 21 % y señaló el código de la solicitud. Tiempo por registrar. | Señaló una duda al distinguir el guardado del envío. | Minutaje por registrar. |
-| S2-SIM01 | Producción y Sanidad, especialista | Fecha por registrar, To-Be | Aplicación web | P3, US-TB01, EC09 | Diferenció el 20 % vigente del 21 % propuesto. Tiempo por registrar. | Por revisar en la grabación. | Minutaje por registrar. |
+| Sesión o código | Segmento y rol | Fecha y versión | Plataforma | Tarea, historia y tarjeta | Resultado y tiempo | Errores y ayudas |
+|---|---|---|---|---|---|--- |
+| S2-SIM01 | Producción y Sanidad, especialista | 02/12/2026, To-Be | Landing Page | P1, localizar el acceso | Identificó el uso y el acceso en el recorrido guiado. Tiempo por registrar. | Por revisar en la grabación. |
+| S2-SIM01 | Producción y Sanidad, especialista | 02/12/2026, To-Be | Aplicación móvil | P2, US-TB09, EC05 | No evaluada en esta sesión. | Se utilizó la variante web. |
+| S2-SIM01 | Producción y Sanidad, especialista | 02/12/2026, To-Be | Aplicación web | P2-Web, US-TB09, EC05 | Recuperó el borrador de 800 kg, completó el 21 % y señaló el código de la solicitud. Tiempo por registrar. | Señaló una duda al distinguir el guardado del envío. |
+| S2-SIM01 | Producción y Sanidad, especialista | 02/12/2026, To-Be | Aplicación web | P3, US-TB01, EC09 | Diferenció el 20 % vigente del 21 % propuesto. Tiempo por registrar. | Por revisar en la grabación. |
 
 El resumen se basa en el guion de la simulación. El registro corresponde a un ensayo guiado y queda fuera del cómputo de éxito sin ayuda del piloto.
 
