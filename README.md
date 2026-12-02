@@ -7758,6 +7758,56 @@ Para este ciclo To-Be, la Landing Page incorporó dos mejoras orientadas a refor
 
 #### 8.3.3.3. Implemented To-Be Frontend-Web Application Evidence
 
+`smartquote-frontend-web` implementa las 10 historias To-Be (US-TB01 a US-TB10) en la rama `feature/monitoring`, integrada a `develop` mediante el pull request #9. Backend y frontend se levantaron localmente con Docker Compose (Azure App Service y Static Web Apps ya no están disponibles: se agotaron los créditos de estudiante) y se probaron con tres cuentas creadas para este ciclo (jefe de compras, analista, especialista), ejercitando los flujos reales de cada historia.
+
+**Despliegue.** Verificación local: API en `http://localhost:8080` (Docker Compose) y frontend en `http://localhost:5173` (`npm run dev`), apuntando el uno al otro. No hay una URL pública con esta build porque el servidor de staging actual (`13.185.174.32`) sigue sirviendo el build anterior a este ciclo.
+
+**Evidencias por historia**
+
+*US-TB09 — Guardar y retomar una solicitud puntual incompleta.* El especialista guarda un borrador con datos parciales (sin completar el requisito técnico) y lo recupera desde "My drafts".
+
+![Borrador manual guardado con datos parciales, listado para retomarlo](assets/to-be/8.3.3.3-01-us-tb09-draft-saved.jpg)
+
+*US-TB01 — Formalizar una corrección técnica con una propuesta estructurada.* El especialista propone un cambio estructurado (operador, valor, unidad) sobre un requisito con una aclaración técnica pendiente; el jefe de compras lo acepta y el requisito queda actualizado.
+
+![Propuesta de cambio estructurado aceptada por el jefe de compras](assets/to-be/8.3.3.3-02-us-tb01-requirement-proposal.jpg)
+
+*US-TB05 — Conservar el siguiente paso al reasignar una solicitud.* El jefe de compras reasigna la solicitud a otro analista indicando el siguiente paso y una nota de contexto, visibles de inmediato para el nuevo responsable.
+
+![Traspaso de solicitud con siguiente paso y nota de contexto](assets/to-be/8.3.3.3-03-us-tb05-handoff.jpg)
+
+*US-TB02 — Ajustar una ocurrencia de abastecimiento sin alterar su programación.* Una programación recurrente generó un borrador; el especialista ajustó la cantidad (500 → 350 kg) y dejó el requisito incompleto a propósito, guardó el avance, y al reabrirlo recuperó exactamente ese mismo avance (no la plantilla original de la programación). Esta prueba en vivo encontró y permitió corregir un error real: el formulario no releía el borrador capturado al reabrirse y perdía los métodos de la entidad al refrescar su versión tras guardar — ambos corregidos en el commit `0ad28ef`.
+
+![Ajuste de cantidad y requisito incompleto, recuperado correctamente al reabrir el borrador](assets/to-be/8.3.3.3-04-us-tb02-occurrence-adjustment.jpg)
+
+![Borrador completado y enviado a adquisiciones con los valores ajustados](assets/to-be/8.3.3.3-05-us-tb02-submitted.jpg)
+
+**Historias evidenciadas por pruebas automatizadas.** US-TB06, US-TB07, US-TB03, US-TB04, US-TB08 y US-TB10 están implementadas y cubiertas por los 108 tests unitarios de `smartquote-frontend-web` (todos en verde; ver la tabla de tests más abajo), pero no se pudieron ejercitar de punta a punta en este entorno local: el extractor de IA en modo `Stub` (sin créditos para una clave de OpenAI real) siempre devuelve un único valor por campo, por lo que nunca genera los candidatos contradictorios que requiere US-TB06; y reproducir US-TB03/US-TB04/US-TB08/US-TB10 exige además dos o más cotizaciones verificadas, una simulación guardada y, para US-TB10, una aprobación con presupuesto autorizado — una cadena de datos que no se armó en esta pasada por el tiempo que tomaba frente al resto del alcance de este ciclo.
+
+**Evidencia de pruebas automatizadas**
+
+| Suite | Resultado |
+| --- | --- |
+| `npm test` (108 pruebas unitarias, dominio + aplicación + infraestructura) | 108 / 108 aprobadas |
+| `npx eslint src tests` | Sin errores |
+| `npx vite build` | Build exitoso |
+
+**Tabla de commits de implementación**
+
+| Repository | Branch | Commit Id | Commit Message | Committed on (Date) |
+| --- | --- | --- | --- | --- |
+| `smartquote-frontend-web` | `feature/monitoring` | `4b85d91` | `feat(supply-requests): save and resume a purchase request as a draft before submitting` | 2026-12-01 |
+| `smartquote-frontend-web` | `feature/monitoring` | `fc589ed` | `feat(supply-requests): let specialists propose structured requirement changes for manager approval` | 2026-12-01 |
+| `smartquote-frontend-web` | `feature/monitoring` | `e740cbe` | `feat(quotation-intake): resolve contradictory extracted values with documented evidence` | 2026-12-01 |
+| `smartquote-frontend-web` | `feature/monitoring` | `6920130` | `feat(quotation-intake): link an exact PDF fragment as evidence for a field correction` | 2026-12-01 |
+| `smartquote-frontend-web` | `feature/monitoring` | `7ff2434` | `feat(evaluation-simulation): compare two saved simulation runs and explain what changed` | 2026-12-01 |
+| `smartquote-frontend-web` | `feature/monitoring` | `828a445` | `feat(purchase-ordering): recover an interrupted approval's outcome before retrying it` | 2026-12-01 |
+| `smartquote-frontend-web` | `feature/monitoring` | `419ab64` | `feat(evaluation-simulation): preview a distributed simulation with one supplier fixed per item` | 2026-12-01 |
+| `smartquote-frontend-web` | `feature/monitoring` | `fe2a0d4` | `feat(evaluation-simulation): export a saved simulation's comparison to Excel` | 2026-12-01 |
+| `smartquote-frontend-web` | `feature/monitoring` | `3a2c3fc` | `feat(supply-requests): carry a next step and context note when reassigning a request` | 2026-12-01 |
+| `smartquote-frontend-web` | `feature/monitoring` | `4d9e706` | `feat(supply-requests): adjust a recurring occurrence's draft without touching its schedule` | 2026-12-01 |
+| `smartquote-frontend-web` | `feature/monitoring` | `0ad28ef` | `fix(supply-requests): resume a generated occurrence's last saved draft instead of its template` | 2026-12-02 |
+
 #### 8.3.3.4. Implemented To-Be Native-Mobile Application Evidence
 
 #### 8.3.3.5. Implemented To-Be RESTful API and/or Serverless Backend Evidence
