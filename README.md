@@ -491,6 +491,9 @@
   - [6.3. Validation Interviews](#63-validation-interviews)
     - [6.3.1. Diseño de Entrevistas](#631-diseño-de-entrevistas)
     - [6.3.2. Registro de Entrevistas](#632-registro-de-entrevistas)
+  - [Segmento 1: Adquisiciones](#segmento-1-adquisiciones)
+    - [Ficha de registro — Entrevista de validación S1-1](#ficha-de-registro--entrevista-de-validación-s1-1)
+    - [Ficha de registro — Entrevista de validación S1-2](#ficha-de-registro--entrevista-de-validación-s1-2)
   - [Segmento 2: Producción y Sanidad](#segmento-2-producción-y-sanidad)
     - [Ficha de registro — Entrevista de validación S2-1](#ficha-de-registro--entrevista-de-validación-s2-1)
     - [Ficha de registro — Entrevista de validación S2-2](#ficha-de-registro--entrevista-de-validación-s2-2)
@@ -6360,6 +6363,36 @@ La ficha también recoge nombre y apellidos, edad y distrito de residencia. Gén
 **Cierre común.** «¿Qué cambiaría primero de esta experiencia y por qué?». El entrevistador registra el resultado por tarea como **lograda sin ayuda**, **lograda con ayuda**, **no lograda** o **no evaluada**, junto con tiempo aproximado, errores, ayudas y expresiones relevantes. Las interpretaciones del equipo se separan de las respuestas y conductas del participante.
 
 ### 6.3.2. Registro de Entrevistas
+## Segmento 1: Adquisiciones
+### Ficha de registro — Entrevista de validación S1-1
+
+| Elemento del registro | Información de la entrevista |
+|---|---|
+| **Nombres y apellidos** | Diego |
+| **Edad** | 24 años |
+| **Distrito de residencia** | _Pendiente_ |
+| **Segmento objetivo** | Área de Adquisiciones (analista de compras) |
+| **Fecha de realización** | 02/12/2026 |
+| **Captura de pantalla (screenshot)** | ![Entrevista de validación S1-1](assets/research/validation/s1-1.jpg) |
+| **Enlace (URL)** | [Video de la sesión](https://youtu.be/mcNVtsPgTqk) |
+| **Minutaje (timing)** | **Inicio:** 0:00 · **Fin:** 5:06 · **Duración:** 5:06 |
+| **Resumen descriptivo y recolección de datos** | La sesión se centró en el ensayo pareado de EC02 (ver 8.4.1): Diego registró la misma cotización en Excel y en SmartQuote para comparar el tiempo de verificación entre ambos métodos. No se aplicó en esta sesión el protocolo completo de tareas A1–A4 de 6.3.1. |
+
+**Resultado por tarea (según 6.3.1):**
+
+| Tarea | Producto | Resultado (lograda sin ayuda / con ayuda / no lograda / no evaluada) | Tiempo aprox. | Errores y ayudas | Expresión relevante del participante |
+|---|---|---|---|---|---|
+| A1 | Landing Page | No evaluada | | | Sesión centrada en EC02; esta tarea no se aplicó. |
+| A2 | Web | No evaluada | | | Sesión centrada en EC02; esta tarea no se aplicó. |
+| A3 | Web | No evaluada | | | Sesión centrada en EC02; esta tarea no se aplicó. |
+| A4 | Móvil | No evaluada | | | Sesión centrada en EC02; esta tarea no se aplicó. |
+
+**Cierre común:** «¿Qué cambiaría primero de esta experiencia y por qué?» → _No se formuló en esta sesión; sesión dedicada a EC02._
+
+### Ficha de registro — Entrevista de validación S1-2
+
+_Repetir exactamente la estructura anterior (imagen `s1-2.png`)._
+
 ## Segmento 2: Producción y Sanidad
 ### Ficha de registro — Entrevista de validación S2-1
 
