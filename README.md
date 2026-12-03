@@ -492,7 +492,6 @@
     - [6.3.1. Diseño de Entrevistas](#631-diseño-de-entrevistas)
     - [6.3.2. Registro de Entrevistas](#632-registro-de-entrevistas)
   - [Segmento 1: Adquisiciones](#segmento-1-adquisiciones)
-    - [Ficha de registro — Entrevista de validación S1-1](#ficha-de-registro--entrevista-de-validación-s1-1)
     - [Ficha de registro — Entrevista de validación S1-2](#ficha-de-registro--entrevista-de-validación-s1-2)
   - [Segmento 2: Producción y Sanidad](#segmento-2-producción-y-sanidad)
     - [Ficha de registro — Entrevista de validación S2-1](#ficha-de-registro--entrevista-de-validación-s2-1)
@@ -568,6 +567,7 @@
     - [8.3.4. To-Be Validation Interviews](#834-to-be-validation-interviews)
       - [8.3.4.1. Diseño de Entrevistas](#8341-diseño-de-entrevistas)
       - [8.3.4.2. Registro de Entrevistas](#8342-registro-de-entrevistas)
+        - [Segmento 1 · Adquisiciones — Validación de EC02](#validacion-ec02-s1-1)
   - [8.4. Experiment Aftermath & Analysis](#84-experiment-aftermath--analysis)
     - [8.4.1. Analysis and Interpretation of Results](#841-analysis-and-interpretation-of-results)
     - [8.4.2. Re-scored and Re-prioritized Question Backlog](#842-re-scored-and-re-prioritized-question-backlog)
@@ -6364,31 +6364,6 @@ La ficha también recoge nombre y apellidos, edad y distrito de residencia. Gén
 
 ### 6.3.2. Registro de Entrevistas
 ## Segmento 1: Adquisiciones
-### Ficha de registro — Entrevista de validación S1-1
-
-| Elemento del registro | Información de la entrevista |
-|---|---|
-| **Nombres y apellidos** | Diego |
-| **Edad** | 24 años |
-| **Distrito de residencia** | _Pendiente_ |
-| **Segmento objetivo** | Área de Adquisiciones (analista de compras) |
-| **Fecha de realización** | 02/12/2026 |
-| **Captura de pantalla (screenshot)** | ![Entrevista de validación S1-1](assets/research/validation/s1-1.jpg) |
-| **Enlace (URL)** | [Video de la sesión](https://youtu.be/mcNVtsPgTqk) |
-| **Minutaje (timing)** | **Inicio:** 0:00 · **Fin:** 5:06 · **Duración:** 5:06 |
-| **Resumen descriptivo y recolección de datos** | La sesión se centró en el ensayo pareado de EC02 (ver 8.4.1): Diego registró la misma cotización en Excel y en SmartQuote para comparar el tiempo de verificación entre ambos métodos. No se aplicó en esta sesión el protocolo completo de tareas A1–A4 de 6.3.1. |
-
-**Resultado por tarea (según 6.3.1):**
-
-| Tarea | Producto | Resultado (lograda sin ayuda / con ayuda / no lograda / no evaluada) | Tiempo aprox. | Errores y ayudas | Expresión relevante del participante |
-|---|---|---|---|---|---|
-| A1 | Landing Page | No evaluada | | | Sesión centrada en EC02; esta tarea no se aplicó. |
-| A2 | Web | No evaluada | | | Sesión centrada en EC02; esta tarea no se aplicó. |
-| A3 | Web | No evaluada | | | Sesión centrada en EC02; esta tarea no se aplicó. |
-| A4 | Móvil | No evaluada | | | Sesión centrada en EC02; esta tarea no se aplicó. |
-
-**Cierre común:** «¿Qué cambiaría primero de esta experiencia y por qué?» → _No se formuló en esta sesión; sesión dedicada a EC02._
-
 ### Ficha de registro — Entrevista de validación S1-2
 
 _Repetir exactamente la estructura anterior (imagen `s1-2.png`)._
@@ -8168,7 +8143,30 @@ En el registro de **8.3.4.2** se consigna la tarjeta, el escenario To-Be, el res
 
 #### 8.3.4.2. Registro de Entrevistas
 
-**Cobertura del registro To-Be.** S2-SIM01 documenta un recorrido guiado de Producción y Sanidad en la Landing Page y la aplicación web. Las tareas moderadas de Adquisiciones y los primeros intentos en móvil quedan por registrar. Los flujos verificados en AWS se presentan como evidencia técnica del Sprint 4.
+**Cobertura del registro To-Be.** S1-1 documenta la comparación de tiempos de EC02 con un analista de Adquisiciones. S2-SIM01 documenta un recorrido guiado de Producción y Sanidad en la Landing Page y la aplicación web. Las tareas moderadas A2 y A3 y los primeros intentos en móvil quedan por registrar.
+
+<a id="validacion-ec02-s1-1"></a>
+##### Segmento 1 · Adquisiciones — Validación de EC02
+
+| Campo | Registro |
+| --- | --- |
+| Sesión | S1-1 · Par A01 de EC02 |
+| Participante | Diego, 24 años |
+| Segmento y rol | Adquisiciones, analista de compras |
+| Fecha | 02/12/2026 |
+| Modalidad | Comparación pareada de registro con Excel y SmartQuote web |
+| Grabación | [Video de la sesión](https://youtu.be/mcNVtsPgTqk). Inicio: 00:00. Duración consignada: 05:06. |
+
+![Entrevista de validación To-Be del analista de adquisiciones](assets/research/validation/s1-1.jpg)
+
+El analista registró los datos de cotización primero en Excel de forma manual y luego en SmartQuote con extracción asistida. La comparación consideró el tiempo de estructuración (M01) y la calidad del registro (M02).
+
+| Condición | Tiempo de la tarea | Campos correctos según el registro de EC02 |
+| --- | ---: | ---: |
+| Manual en Excel | 1 min 02 s (62 s) | 10/10 |
+| Asistida en SmartQuote | 16 s | 10/10 |
+
+El registro asistido tomó **46 s menos**, una reducción de **74,19 %** respecto al tiempo manual de este participante. La interpretación de la hipótesis se presenta en [EC02 — Comparación pareada con un analista](#ec02-par-a01).
 
 ##### Segmento 2 · Producción y Sanidad
 
@@ -8235,7 +8233,7 @@ Para M04 se divide el número de tareas logradas sin ayuda entre el número de t
 | Tarjeta, pregunta e historia | Hipótesis o propósito | Evidencia disponible y decisión |
 | --- | --- | --- |
 | [EC01](#ec01) · Q01 | **HW01 / H0-01. Precisión de extracción.** M02 mide campos coincidentes sobre campos obligatorios evaluados. M03 mide valores inventados sobre el mismo denominador. | **Corrida inicial:** 112/150 campos correctos (74,67 %) y un valor sin respaldo, lo que incumple el criterio de cero. **Repetición con GPT-5.4 mini:** 122/150 (81,33 %) y cero valores sin respaldo. Su IC del 95 % de M02 va de 67,19 % a 95,48 %, por lo que la evidencia sigue inconcluyente frente al umbral de 90 %. [Corrida inicial](#piloto-ec01-precision) · [Repetición y evidencia](#ec01-repeticion-gpt54mini). |
-| [EC02](#ec02) · Q02 | **HW02 / H0-02. Menor tiempo de estructuración asistida.** M01 mide, por analista y par comparable, el tiempo manual menos el asistido. M02 controla la calidad de los campos. | **Un par humano registrado.** El par A01 registró **62 s** en Excel y **16 s** en SmartQuote, una diferencia descriptiva de **46 s** a favor de SmartQuote, con **10/10 campos correctos (M02)** en ambas condiciones. Con un solo par, la muestra es insuficiente para el contraste unilateral de 8.2.1 y **HW02 / H0-02 sigue sin decisión**. Tres cotizaciones completaron además el flujo asistido por API con mediana de **6,970 s** y **30/30 campos correctos** tras el cotejo programado. [Tiempos, protocolo y evidencia](#ec02-medicion-tecnica). |
+| [EC02](#ec02) · Q02 | **HW02 / H0-02. Menor tiempo de estructuración asistida.** M01 mide, por analista y par comparable, el tiempo manual menos el asistido. M02 controla la calidad de los campos. | **Un par humano registrado.** El par A01 registró **62 s** en Excel y **16 s** en SmartQuote, una diferencia descriptiva de **46 s (74,19 %)** a favor de SmartQuote, con **10/10 campos correctos (M02)** en ambas condiciones. Con un solo par, la muestra es insuficiente para el contraste unilateral de 8.2.1 y **HW02 / H0-02 sigue sin decisión**. Tres cotizaciones completaron además el flujo asistido por API con mediana de **6,970 s** y **30/30 campos correctos** tras el cotejo programado. [Par A01 y evidencia](#ec02-par-a01) · [Medición técnica](#ec02-medicion-tecnica). |
 | [EC03](#ec03) · Q03 · US-TB07 | **HW03 / H0-03. Corrección sustentada sin ayuda.** M04 exige **2/2** analistas en la tarea A2. M05 recoge confianza y M06 registra errores y ayudas. | **Piloto pendiente.** **2/2 controles técnicos** verificaron la persistencia del fragmento válido y el rechazo de referencias incompatibles. En AWS se comprobó el rechazo HTTP 422 de una página o huella incompatible y se conservó página y autor para la referencia válida. Faltan los primeros intentos de los participantes para decidir HW03. [Fragmento en AWS](assets/to-be/aws-sprint4/us-tb07-fragmento.png). |
 | [EC05](#ec05) · Q05.1 · US-TB09 | **HW05 / H0-05. Recuperar y enviar una solicitud completa sin ayuda.** El piloto exige **2/2 por plataforma** (M04) con campos obligatorios completos en cada envío logrado (M12) y registro de ayudas (M06). | **Piloto pendiente.** **3/3 controles técnicos** verificaron conservación, envío único y privacidad. En S2-SIM01 se recuperaron 800 kg en web, se completó el mínimo del 21 % y se mostró el código de solicitud. Quedó registrada la dificultad para distinguir guardado y envío. La tarea móvil figura como no evaluada en esa sesión. [Borrador en AWS](assets/to-be/aws-sprint4/us-tb09-borrador-privado.png). |
 | [EC07](#ec07) · Q08 | **Exploración del proceso operativo.** M10 y M11 requieren solicitudes observadas o buscadas con un denominador identificable. | **Hallazgo exploratorio.** El capítulo II registra **1 entrevista operativa** de almacén y control de calidad. El relato identifica aclaraciones por diferencias de vocabulario y pérdida de seguimiento de solicitudes físicas. Sustenta el problema que motiva EC09. Las tasas M10 y M11 requieren el recuento de operaciones descritas en el protocolo. |
@@ -8303,15 +8301,22 @@ El **2 de diciembre de 2026** se cronometraron tres ejecuciones consecutivas de 
 
 La mediana del total técnico fue **6,970 s** y el rango observado fue de **6,528 a 8,972 s**. El cotejo programado dejó **30/30 campos correctos**, frente a **21/30** en la salida inicial de estas tres ejecuciones. Cada etapa se redondeó por separado al milisegundo. La medición final usa el tiempo total de reloj.
 
-Los dos relatos de Adquisiciones del capítulo II documentan trabajo manual en Excel y esfuerzo declarado. Ese antecedente justifica la comparación. El 2 de diciembre de 2026 se registró el primer par humano evaluable: un analista registró la cotización `EC01-A01` en Excel y la cotización `EC01-A04` (misma estructura documental y mismos diez campos) en SmartQuote, empezando por Excel. El tiempo manual fue **62 s** y el tiempo asistido **16 s**, una diferencia descriptiva de **46 s** a favor de SmartQuote. Los diez campos quedaron correctos en ambas condiciones (**M02 = 10/10** en Excel y en SmartQuote).
+**Evidencia técnica.** [Solicitud en AWS](https://13.185.174.32/#/requests/86437ee2-0cc7-4d7a-aa01-d60b87d409b1) · [Tiempos por etapa](assets/to-be/experiment-results/ec02-tiempos-tecnicos.json) · [PDF y respuestas de la API](assets/to-be/experiment-results/ec02-corrida-aws.zip).
 
-| Par | Empieza con | PDF Excel | PDF SmartQuote | Tiempo Excel (s) | Tiempo SmartQuote (s) | Diferencia (s) | Aciertos Excel | Aciertos SmartQuote |
-| --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| A01 | Excel | EC01-A01 | EC01-A04 | 62 | 16 | 46 | 10/10 | 10/10 |
+<a id="ec02-par-a01"></a>
+#### EC02 — Comparación pareada con un analista
 
-Con **un par evaluable**, la muestra es insuficiente para el contraste unilateral de 8.2.1; conforme a esa misma regla, se informa la diferencia descriptiva. **HW02 / H0-02 permanece sin decisión** hasta reunir más pares. El ensayo pareado seguirá registrando, por analista, el orden, dos cotizaciones de estructura comparable, los segundos y los diez campos cotejados en cada condición, hasta cumplir los supuestos de 8.2.1 y aplicar el contraste unilateral previsto.
+El 2 de diciembre de 2026 un analista de Adquisiciones completó el registro de datos de cotización en Excel y en SmartQuote, en ese orden. Se registró el tiempo de cada recorrido y se cotejaron diez campos en ambas condiciones.
 
-**Evidencia.** [Solicitud técnica de AWS](https://13.185.174.32/#/requests/86437ee2-0cc7-4d7a-aa01-d60b87d409b1) · [Tiempos por etapa](assets/to-be/experiment-results/ec02-tiempos-tecnicos.json) · [PDF, referencias y respuestas antes y después de verificar](assets/to-be/experiment-results/ec02-corrida-aws.zip) · [Video del par A01](https://youtu.be/mcNVtsPgTqk) · [Registro pareado y ficha de captura manual](assets/to-be/experiment-results/EC02-y-piloto-To-Be.xlsx) · [Documentos disponibles para asignar los pares](assets/to-be/experiment-results/ec01-piloto-aws.zip).
+| Par | Excel manual (s) | SmartQuote (s) | Diferencia manual − asistido (s) | Reducción respecto a Excel | Aciertos Excel | Aciertos SmartQuote |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| A01 | 62 | 16 | 46 | 74,19 % | 10/10 | 10/10 |
+
+**Conclusión de EC02.** En este par, SmartQuote redujo el tiempo en **46 s**, equivalentes al **74,19 %** del tiempo manual `(62 − 16) / 62 × 100`. Ambas condiciones alcanzaron 10/10 campos correctos según el registro del experimento. El resultado aporta **evidencia descriptiva a favor de HW02 para el caso observado**. Con **un solo par** se carece de una estimación de variabilidad entre analistas para aplicar el contraste unilateral previsto en 8.2.1. La decisión inferencial sobre H0-02 queda pendiente.
+
+La secuencia Excel → SmartQuote se mantuvo fija para este participante. El resultado observado puede incluir un efecto de familiarización con la tarea. Para evaluar la reproducibilidad de la diferencia se requiere registrar más pares y alternar el método inicial según el diseño.
+
+**Evidencia del par.** [Ficha de la entrevista y captura](#validacion-ec02-s1-1) · [Grabación de la sesión](https://youtu.be/mcNVtsPgTqk) · [Formato de registro pareado](assets/to-be/experiment-results/EC02-y-piloto-To-Be.xlsx).
 
 <a id="observaciones-ensayo-guiado-tobe"></a>
 #### Hallazgos del ensayo guiado y cobertura del piloto
@@ -8341,7 +8346,7 @@ La revisión aplica la escala y el desempate de 8.1.4 a la evidencia de 8.4.1. S
 | 3 | 4 | Q15 | 2 → 3 | 18 → **17** | Conservar propuesta y traspaso. Evaluar su comprensión sin ayuda por rol con las tareas P3 y A3. [EC09](#observaciones-ensayo-guiado-tobe). |
 | 5 | 5 | Q14 | 1 → 1 | 17 → **17** | Registrar el uso real de los formatos y su frecuencia. El corpus ficticio cubre tres diseños predefinidos. [EC08](#ec08). |
 | 8 | 6 | Q10 | 2 → 2 | 16 → **16** | Mantener abierta la pregunta sobre confidencialidad e integración con ERP para una evaluación sectorial. [As-Is](#223-análisis-de-entrevistas). |
-| 6 | 7 | Q02 | 2 → 3 | 17 → **16** | Medir pares Excel–SmartQuote con analistas. El tiempo técnico registrado solo cubre la ruta asistida por API. [EC02](#ec02-medicion-tecnica). |
+| 6 | 7 | Q02 | 2 → 3 | 17 → **16** | Replicar el par A01, donde SmartQuote tomó 46 s menos, y alternar el método inicial entre los siguientes participantes. [EC02](#ec02-par-a01). |
 | 9 | 8 | Q11 | 2 → 2 | 16 → **16** | Medir confianza y ayudas en A2. La persistencia del fragmento aporta evidencia técnica. [EC03](#resultados-estadisticos-y-usabilidad). |
 | 10 | 9 | Q13 | 1 → 1 | 16 → **16** | Mantener la disposición a contratar como pregunta para otro ciclo de evaluación. [Question Backlog](#814-question-backlog). |
 | 7 | 10 | Q16 | 2 → 4 | 17 → **15** | Conservar la exportación histórica y repetir el control tras cambios a la simulación o al formato del XLSX. [EC10](#resultados-tecnicos-experimentos). |
@@ -8382,7 +8387,7 @@ El aprendizaje del ciclo To-Be se recoge en un flujo que conecta la evidencia de
 | Tarjeta y evidencia | Aprendizaje | Decisión de continuidad | Criterio de seguimiento |
 | --- | --- | --- | --- |
 | [EC01 · Piloto y repetición en AWS](#ec01-repeticion-gpt54mini) | GPT-5.4 mini incrementó los aciertos de 112 a 122 y redujo las omisiones de 35 a 20. El PDF 04 conservó un solo precio del campo contradictorio. | Mantener la verificación humana. Priorizar las evidencias por campo y la asociación de candidatos al mismo ítem entre páginas. | Repetir el corpus con el modelo y la configuración registrados. Comparar M02 y M03 antes de las correcciones. Evaluar M17 con documentos contradictorios etiquetados y comprobar el bloqueo hasta resolverlos. |
-| [EC02 · Medición técnica](#ec02-medicion-tecnica) | La ruta asistida por API tuvo una mediana de 6,970 s en tres cotizaciones. El cotejo programado dejó los 30 campos correctos. | Conservar la medición técnica como referencia operativa y completar la comparación con analistas. | Registrar duración y exactitud de los dos recorridos por participante. Calcular la diferencia manual menos asistido en cada par evaluable. |
+| [EC02 · Par A01](#ec02-par-a01) | La API tuvo una mediana técnica de 6,970 s. En el primer par humano, SmartQuote tomó 16 s frente a 62 s en Excel, con 10/10 campos correctos en ambos métodos. | Conservar la medición técnica como referencia operativa y completar la comparación con analistas. | Registrar duración y exactitud de los dos recorridos por participante. Calcular la diferencia manual menos asistido en cada par evaluable. |
 | [EC05 y EC09 · Ensayo guiado](#observaciones-ensayo-guiado-tobe) | El recorrido mostró la recuperación del borrador y la distinción entre el requisito vigente y la propuesta. La diferencia entre guardar y enviar generó una duda. | Evaluar el primer intento del piloto y revisar la visibilidad de los estados de guardado y envío. | Registrar M04 y M06 por tarea, rol y plataforma. Para P2, verificar la completitud de la solicitud con M12. |
 | [EC03 · Sustento de correcciones](#resultados-estadisticos-y-usabilidad) | La API verificó las referencias válidas y rechazó las incompatibles. | Conservar el control de referencias y pasar la tarea A2 a observación moderada. | Registrar localización del fragmento, intervención del moderador y confianza declarada. |
 | [EC04, EC06 y EC10 · Pruebas técnicas](#resultados-tecnicos-experimentos) | La batería reprodujo los cambios de ranking, el rechazo de variantes, la recuperación de órdenes y la estabilidad de la exportación histórica. | Mantener los casos positivos y negativos como pruebas de regresión. | Repetir las pruebas ante cambios en simulación, compra o exportación y asociar el resultado a la versión desplegada. |
@@ -8413,7 +8418,7 @@ La matriz resume el estado de SmartQuote para el prelanzamiento desde las perspe
 | Lente GEES | Indicador o criterio clave | Hallazgo o estado del sistema | Estándar internacional de referencia |
 | --- | --- | --- | --- |
 | **Global** | Interoperabilidad, monedas y protección de información comercial. | La aplicación web y móvil consumen servicios REST. Las simulaciones en USD conservan la moneda original y la tasa de venta de SUNAT utilizada para comparar importes en PEN. El control por roles delimita quién revisa cotizaciones y quién puede aprobar la compra. | [ISO/IEC 27001](https://www.iso.org/standard/27001), gestión de la seguridad de la información. |
-| **Económica** | Tiempo de estructuración, calidad de la extracción y control de compras. | La plataforma concentra las cotizaciones, los criterios y la decisión de compra. El piloto EC01 obtuvo 112 de 150 campos correctos antes de la corrección humana. EC02 midió la ruta técnica en AWS y la comparación de tiempos de analistas entre Excel y SmartQuote queda por completar. | [ISO/IEC 25010](https://www.iso.org/standard/78176.html), calidad del producto de software. |
+| **Económica** | Tiempo de estructuración, calidad de la extracción y control de compras. | La plataforma concentra las cotizaciones, los criterios y la decisión de compra. El piloto EC01 obtuvo 112 de 150 campos correctos antes de la corrección humana. En el primer par de EC02, SmartQuote tomó 16 s frente a 62 s en Excel. El resultado se limita al analista y a la tarea observada. | [ISO/IEC 25010](https://www.iso.org/standard/78176.html), calidad del producto de software. |
 | **Ambiental** | Uso de papel y consumo de recursos del procesamiento digital. | Las cotizaciones y órdenes pueden gestionarse en formato digital. El balance ambiental requiere medir tanto las impresiones evitadas como el consumo de infraestructura y del procesamiento de los PDF. | [ISO 14001](https://www.iso.org/management-system-standards.html), gestión ambiental. |
 | **Social** | Accesibilidad, supervisión humana y responsabilidad sobre las decisiones. | Producción y Adquisiciones pueden consultar el estado y el historial según sus roles. El analista verifica la evidencia de los datos extraídos y el jefe de compras conserva la facultad de aprobar la orden. La accesibilidad web se puede evaluar mediante criterios de navegación por teclado, contraste y etiquetado de controles. | [WCAG 2.2](https://www.w3.org/TR/WCAG22/), accesibilidad de contenidos web. |
 
@@ -8465,7 +8470,7 @@ El desarrollo documental de SmartQuote permite establecer las siguientes conclus
 | Tarjeta | Conclusión sustentada y siguiente paso |
 | --- | --- |
 | [EC01](#ec01) | El [piloto inicial](#piloto-ec01-precision) obtuvo 74,67 % de aciertos y un valor sin respaldo. La [repetición con GPT-5.4 mini](#ec01-repeticion-gpt54mini) subió a 81,33 % y registró cero valores sin respaldo. La nueva estimación sigue inconcluyente frente al 90 %. El modelo nuevo no detectó el conflicto del PDF 04 en el control adicional. Se mantiene la verificación humana y la prueba técnica del bloqueo de contradicciones de HW01b. |
-| [EC02](#ec02) | La [ruta técnica](#ec02-medicion-tecnica) registró una mediana de **6,970 s** en tres cotizaciones verificadas. El primer par humano (A01) registró una diferencia descriptiva de **46 s** a favor de SmartQuote (62 s frente a 16 s, 10/10 campos correctos en ambas condiciones). Con un solo par, el ahorro de tiempo por analista sigue sin decidirse de forma estadística hasta obtener más pares Excel–SmartQuote con calidad comparable. |
+| [EC02](#ec02) | La [ruta técnica](#ec02-medicion-tecnica) registró una mediana de **6,970 s** en tres cotizaciones verificadas. El [primer par con un analista](#ec02-par-a01) registró **46 s menos con SmartQuote (74,19 %)**, con 10/10 campos correctos en Excel y SmartQuote. El resultado respalda la dirección de HW02 en el caso observado. La evidencia disponible corresponde a un par y deja pendiente el contraste inferencial. |
 | [EC03](#ec03) | La corrección conserva una referencia reproducible y la API rechaza referencias incompatibles. El criterio de éxito sin ayuda requiere las [observaciones de la tarea A2](#resultados-estadisticos-y-usabilidad). |
 | [EC04](#ec04) | Los casos de comparación, exclusión y repetición coincidieron con el resultado esperado. Las **3/3 variantes** reprodujeron la asignación y la diferencia o comunicaron el motivo de rechazo. [Resultados técnicos](#resultados-tecnicos-experimentos). |
 | [EC05](#ec05) | La integración verificó el ajuste aislado y la generación siguiente según la plantilla en **3/3 casos de recurrencia**. El borrador puntual contó con controles de recuperación, privacidad y envío único. El éxito sin ayuda queda pendiente por plataforma. |
