@@ -7877,6 +7877,8 @@ El 2 de diciembre de 2026 se probó la [aplicación web desplegada en AWS EC2](h
 
 **Extracción de cotizaciones.** El servicio desplegado procesó PDFs nuevos, recuperó datos del proveedor y detectó un conflicto real entre dos pasajes. En los PDFs de prueba también dejó sin resolver campos obligatorios como descripción, unidad, precio o vigencia. La API bloqueó la confirmación hasta completar la verificación. Para continuar el recorrido se cotejaron y completaron esos campos con el contenido de los documentos. [Campos pendientes de verificación](assets/to-be/aws-sprint4/extraccion-campos-pendientes.png).
 
+**Nueva comprobación de US-TB06 con GPT-5.4 mini.** El PDF 04 devolvió propuestas para todos los campos obligatorios. El precio del ítem de crecimiento quedó en PEN 4,49 y la extracción no señaló la contradicción con PEN 7,92. La captura anterior documenta una ejecución en la que sí se detectaron ambos candidatos. [Repetición de EC01 y control de contradicción](#ec01-repeticion-gpt54mini).
+
 **Tipo de cambio.** La simulación de una cotización en USD conservó la moneda original y publicó la tasa de venta de SUNAT de **3,476 PEN por USD**, con fecha de publicación y consulta del **2 de diciembre de 2026**. [Tasa registrada en la comparación](assets/to-be/aws-sprint4/sunat-tasa.png).
 
 ![US-TB06 — Candidato seleccionado, candidato descartado y pasajes de origen](assets/to-be/aws-sprint4/us-tb06-conflicto-resuelto.png)
@@ -8133,6 +8135,8 @@ En el registro de **8.3.4.2** se consigna la tarjeta, el escenario To-Be, el res
 
 #### 8.3.4.2. Registro de Entrevistas
 
+**Cobertura del registro To-Be.** S2-SIM01 documenta un recorrido guiado de Producción y Sanidad en la Landing Page y la aplicación web. Las tareas moderadas de Adquisiciones y los primeros intentos en móvil quedan por registrar. Los flujos verificados en AWS se presentan como evidencia técnica del Sprint 4.
+
 ##### Segmento 2 · Producción y Sanidad
 
 | Campo | Registro |
@@ -8197,7 +8201,7 @@ Para M04 se divide el número de tareas logradas sin ayuda entre el número de t
 
 | Tarjeta, pregunta e historia | Hipótesis o propósito | Evidencia disponible y decisión |
 | --- | --- | --- |
-| [EC01](#ec01) · Q01 | **HW01 / H0-01. Precisión de extracción.** M02 mide campos coincidentes sobre campos obligatorios evaluados. M03 mide valores inventados sobre el mismo denominador. | **HW01 no se cumplió en el piloto.** AWS procesó **15 PDF** de tres estructuras. Se obtuvieron **112/150 campos correctos (74,67 %)** y **1/150 valor sin respaldo (0,67 %)**. El intervalo de M02 incluye 90 %. Conforme a 8.2.1, el valor sin respaldo incumple el criterio de cero por sí solo. [Protocolo, desglose y evidencia](#piloto-ec01-precision). |
+| [EC01](#ec01) · Q01 | **HW01 / H0-01. Precisión de extracción.** M02 mide campos coincidentes sobre campos obligatorios evaluados. M03 mide valores inventados sobre el mismo denominador. | **Corrida inicial:** 112/150 campos correctos (74,67 %) y un valor sin respaldo, lo que incumple el criterio de cero. **Repetición con GPT-5.4 mini:** 122/150 (81,33 %) y cero valores sin respaldo. Su IC del 95 % de M02 va de 67,19 % a 95,48 %, por lo que la evidencia sigue inconcluyente frente al umbral de 90 %. [Corrida inicial](#piloto-ec01-precision) · [Repetición y evidencia](#ec01-repeticion-gpt54mini). |
 | [EC02](#ec02) · Q02 | **HW02 / H0-02. Menor tiempo de estructuración asistida.** M01 mide, por analista y par comparable, el tiempo manual menos el asistido. M02 controla la calidad de los campos. | **Ruta técnica medida.** Tres cotizaciones completaron el flujo asistido por API con mediana de **6,970 s** y **30/30 campos correctos tras el cotejo programado**. Se registraron cero pares con analistas y Excel. El ahorro de M01 queda sin estimar y **HW02 / H0-02 sin decisión**. [Tiempos, protocolo y evidencia](#ec02-medicion-tecnica). |
 | [EC03](#ec03) · Q03 · US-TB07 | **HW03 / H0-03. Corrección sustentada sin ayuda.** M04 exige **2/2** analistas en la tarea A2. M05 recoge confianza y M06 registra errores y ayudas. | **Piloto pendiente.** **2/2 controles técnicos** verificaron la persistencia del fragmento válido y el rechazo de referencias incompatibles. En AWS se comprobó el rechazo HTTP 422 de una página o huella incompatible y se conservó página y autor para la referencia válida. Faltan los primeros intentos de los participantes para decidir HW03. [Fragmento en AWS](assets/to-be/aws-sprint4/us-tb07-fragmento.png). |
 | [EC05](#ec05) · Q05.1 · US-TB09 | **HW05 / H0-05. Recuperar y enviar una solicitud completa sin ayuda.** El piloto exige **2/2 por plataforma** (M04) con campos obligatorios completos en cada envío logrado (M12) y registro de ayudas (M06). | **Piloto pendiente.** **3/3 controles técnicos** verificaron conservación, envío único y privacidad. En S2-SIM01 se recuperaron 800 kg en web, se completó el mínimo del 21 % y se mostró el código de solicitud. Quedó registrada la dificultad para distinguir guardado y envío. La tarea móvil figura como no evaluada en esa sesión. [Borrador en AWS](assets/to-be/aws-sprint4/us-tb09-borrador-privado.png). |
@@ -8232,6 +8236,27 @@ Se comparó la propuesta original de la API con la referencia tras normalizar fe
 
 **Evidencia.** [Solicitud en AWS con acceso demo](https://13.185.174.32/#/requests/80142cec-245b-40e2-abea-91e3c94926fd) · [Matriz de los 150 campos](assets/to-be/experiment-results/ec01-matriz-campos.tsv) · [Resultado y conteos por PDF](assets/to-be/experiment-results/ec01-resultado.json) · [Corpus, referencia, respuestas originales y cálculo reproducible](assets/to-be/experiment-results/ec01-piloto-aws.zip).
 
+<a id="ec01-repeticion-gpt54mini"></a>
+#### EC01 — Repetición con GPT-5.4 mini en AWS
+
+El **2 de diciembre de 2026**, a las **19:45 PET**, se confirmó que el contenedor de la API en EC2 usaba el proveedor OpenAI y el modelo `gpt-5.4-mini`. Se reprocesaron los **mismos 15 PDF** bajo una solicitud de prueba independiente. Las huellas SHA-256 y los 150 valores de referencia coincidieron con la corrida inicial. La comparación utiliza las respuestas originales de la API, antes de confirmar o editar las cotizaciones. La normalización del precio incluyó la moneda cuando venía escrita junto al importe y coincidía con la referencia. Al aplicar la misma regla a la corrida inicial, sus conteos se mantuvieron.
+
+| Indicador | Corrida inicial | GPT-5.4 mini |
+| --- | ---: | ---: |
+| Campos correctos (M02) | 112/150 (74,67 %) | 122/150 (81,33 %) |
+| Campos ausentes | 35 | 20 |
+| Campos incorrectos con texto de origen | 2 | 8 |
+| Campos sin respaldo (M03) | 1/150 (0,67 %) | 0/150 (0,00 %) |
+| IC del 95 % de M02, ajustado por PDF y estructura | 58,99 % a 90,35 % | 67,19 % a 95,48 % |
+
+El incremento neto fue de **10 campos correctos**, equivalente a **6,67 puntos porcentuales**. Mejoraron 7 PDF, 3 conservaron el mismo número de aciertos y 5 tuvieron menos. Por estructura, la ficha lineal pasó de 36 a 42 aciertos, la tabla comercial de 37 a 43 y la carta con ficha técnica de 39 a 37, cada una sobre 50. Los ocho errores con texto de origen del modelo nuevo fueron variantes de la razón social, por ejemplo, anexar «Somos» o truncar el nombre. Cada modelo tuvo una sola corrida con el corpus.
+
+**Decisión sobre HW01.** La repetición obtuvo **0/150 valores sin respaldo**, pero el intervalo de M02 sigue abarcando el **90 %** y su límite inferior queda por debajo de la meta. La regla de 8.2.1 clasifica esta corrida como **inconcluyente frente a la hipótesis combinada**. La mejora de M02 es un resultado descriptivo de estas dos ejecuciones.
+
+**Control de contradicción de US-TB06.** Se reprocesó, fuera de los 150 campos del corpus, el PDF 04 que presenta **PEN 4,49 en la página 1** y **PEN 7,92 en la página 2** para el mismo ítem. El modelo devolvió propuestas para todos los campos obligatorios y registró **PEN 4,49** para el ítem de crecimiento, con evidencia en la página 1. La respuesta conservó un solo valor y el conflicto esperado quedó sin detectar. El resultado corresponde a **0/1 conflictos detectados en este control**, evaluado por separado de M02 y M03.
+
+**Evidencia.** [Solicitud del corpus](https://13.185.174.32/#/requests/9e241337-06e0-428a-a4de-e7d69a77694b) · [Comparativo por PDF](assets/to-be/experiment-results/ec01-gpt54mini-comparativo.tsv) · [Matriz de 150 campos](assets/to-be/experiment-results/ec01-gpt54mini-matriz.tsv) · [Resultado de la repetición](assets/to-be/experiment-results/ec01-gpt54mini-resultado.json) · [Paquete con la configuración verificada, los PDF y las respuestas originales](assets/to-be/experiment-results/ec01-gpt54mini-piloto-aws.zip).
+
 <a id="ec02-medicion-tecnica"></a>
 #### EC02 — Medición técnica de la ruta asistida
 
@@ -8265,11 +8290,72 @@ Con cero intentos elegibles en estas tareas, M04 permanece sin estimar. El ensay
 
 ### 8.4.2. Re-scored and Re-prioritized Question Backlog
 
-Se conserva el puntaje inicial de 8.1.4. La revisión por pregunta registra el puntaje ajustado, la tarjeta, el enlace a evidencia y la decisión. La repriorización queda pendiente de la revisión de los resultados en 8.4.1.
+La revisión aplica la escala y el desempate de 8.1.4 a la evidencia de 8.4.1. Se ajusta la **confianza (C)** y se mantienen el **riesgo (R)**, el **impacto (I)** y el **interés (In)**. El puntaje revisado se calcula como **R + I + In + (6 − C)**. Los puntajes expresan prioridad de aprendizaje. Las preguntas profundas se ordenan dentro de cada pregunta madre.
+
+#### Backlog amplio repriorizado
+
+| Orden inicial | Orden revisado | Pregunta | C inicial → revisada | Puntaje inicial → revisado | Decisión a partir de la evidencia |
+| ---: | ---: | --- | ---: | ---: | --- |
+| 1 | 1 | Q08 | 1 → 1 | 20 → **20** | Ampliar el registro operativo. El capítulo II contiene un relato de este perfil y siguen pendientes M10 y M11. [EC07](#ec07). |
+| 2 | 2 | Q01 | 2 → 3 | 19 → **18** | Revisar la extracción de partidas y la detección de conflictos. La repetición alcanzó 81,33 % y el umbral de 90 % sigue inconcluyente. [EC01](#ec01-repeticion-gpt54mini). |
+| 4 | 3 | Q09 | 1 → 1 | 18 → **18** | Levantar tiempos y volúmenes del proceso habitual con cuadros autorizados. [EC08](#resultados-estadisticos-y-usabilidad). |
+| 3 | 4 | Q15 | 2 → 3 | 18 → **17** | Conservar propuesta y traspaso. Evaluar su comprensión sin ayuda por rol con las tareas P3 y A3. [EC09](#observaciones-ensayo-guiado-tobe). |
+| 5 | 5 | Q14 | 1 → 1 | 17 → **17** | Registrar el uso real de los formatos y su frecuencia. El corpus ficticio cubre tres diseños predefinidos. [EC08](#ec08). |
+| 8 | 6 | Q10 | 2 → 2 | 16 → **16** | Mantener abierta la pregunta sobre confidencialidad e integración con ERP para una evaluación sectorial. [As-Is](#223-análisis-de-entrevistas). |
+| 6 | 7 | Q02 | 2 → 3 | 17 → **16** | Medir pares Excel–SmartQuote con analistas. El tiempo técnico registrado solo cubre la ruta asistida por API. [EC02](#ec02-medicion-tecnica). |
+| 9 | 8 | Q11 | 2 → 2 | 16 → **16** | Medir confianza y ayudas en A2. La persistencia del fragmento aporta evidencia técnica. [EC03](#resultados-estadisticos-y-usabilidad). |
+| 10 | 9 | Q13 | 1 → 1 | 16 → **16** | Mantener la disposición a contratar como pregunta para otro ciclo de evaluación. [Question Backlog](#814-question-backlog). |
+| 7 | 10 | Q16 | 2 → 4 | 17 → **15** | Conservar la exportación histórica y repetir el control tras cambios a la simulación o al formato del XLSX. [EC10](#resultados-tecnicos-experimentos). |
+| 11 | 11 | Q03 | 3 → 3 | 15 → **15** | Observar si los analistas encuentran y registran el fragmento sin ayuda. [EC03](#observaciones-ensayo-guiado-tobe). |
+| 12 | 12 | Q05 | 3 → 3 | 14 → **14** | Conservar el flujo de borrador y completar P2 en móvil. S2-SIM01 aportó un recorrido guiado en web. [EC05](#observaciones-ensayo-guiado-tobe). |
+| 13 | 13 | Q12 | 2 → 2 | 13 → **13** | Medir la conectividad en el entorno habitual de Producción. [Question Backlog](#814-question-backlog). |
+| 16 | 14 | Q06 | 3 → 3 | 12 → **12** | Conservar los resultados técnicos de asignación y reunir observaciones del seguimiento en uso habitual. [EC09](#ec09). |
+| 14 | 15 | Q07 | 4 → 5 | 12 → **11** | Mantener los controles de regresión para el reintento de aprobación y la consulta de la decisión. [EC06](#resultados-tecnicos-experimentos). |
+| 15 | 16 | Q04 | 4 → 5 | 12 → **11** | Mantener las pruebas del ranking, los cambios de entradas y las fijaciones elegibles e inválidas. [EC04](#resultados-tecnicos-experimentos). |
+
+#### Backlog profundo repriorizado
+
+| Pregunta madre | Orden dentro de la pregunta | Subpregunta | C inicial → revisada | Puntaje inicial → revisado | Decisión a partir de la evidencia |
+| --- | ---: | --- | ---: | ---: | --- |
+| Q08 | 1 | Q08.1 | 1 → 1 | 17 → **17** | Ampliar los relatos operativos por tipo de insumo para identificar los datos faltantes. [Evidencia](#ec07). |
+| Q01 | 1 | Q01.3 | 2 → 3 | 18 → **17** | Repetir la prueba sobre conflictos etiquetados. El PDF 04 conservó un solo precio aun con propuestas en todos los campos obligatorios. [Evidencia](#ec01-repeticion-gpt54mini). |
+| Q01 | 2 | Q01.2 | 1 → 1 | 16 → **16** | Estimar el umbral con casos etiquetados por confianza y verificación de fuente. [Evidencia](#ec01). |
+| Q01 | 3 | Q01.1 | 1 → 3 | 17 → **15** | Priorizar cantidad, unidad, descripción y precio según los errores observados por formato. [Evidencia](#ec01-repeticion-gpt54mini). |
+| Q15 | 1 | Q15.1 | 2 → 3 | 18 → **17** | Completar P3 sin ayuda. Mantener el control de propuesta desactualizada. [Evidencia](#observaciones-ensayo-guiado-tobe). |
+| Q15 | 2 | Q15.2 | 2 → 3 | 16 → **15** | Completar A3 con un analista receptor y comprobar el acceso a una verificación previa. [Evidencia](#observaciones-ensayo-guiado-tobe). |
+| Q02 | 1 | Q02.1 | 2 → 2 | 15 → **15** | Separar el tiempo de transcripción, verificación y comparación en sesiones reales. [Evidencia](#ec02-medicion-tecnica). |
+| Q05 | 1 | Q05.1 | 2 → 4 | 17 → **15** | Conservar los controles de recuperación, privacidad y envío único. Medir el primer intento móvil en Q05. [Evidencia](#resultados-tecnicos-experimentos). |
+| Q05 | 2 | Q05.2 | 2 → 4 | 16 → **14** | Conservar el control de la próxima ocurrencia. El caso de integración avanza el reloj y comprueba el valor de la plantilla. [Evidencia](#resultados-tecnicos-experimentos). |
+| Q07 | 1 | Q07.1 | 2 → 5 | 18 → **15** | Mantener la lectura exacta del resultado emitido y de la decisión sin confirmar. [Evidencia](#resultados-tecnicos-experimentos). |
+| Q04 | 1 | Q04.1 | 2 → 4 | 17 → **15** | Mantener la comparación de pesos, aportes y entradas distintas en regresión. [Evidencia](#resultados-tecnicos-experimentos). |
+| Q04 | 2 | Q04.2 | 2 → 4 | 16 → **14** | Mantener los casos de una variante viable y dos inviables, con sus motivos. [Evidencia](#resultados-tecnicos-experimentos). |
+
+La prioridad permanece en entender el proceso operativo, completar la línea base y reducir las omisiones del extractor. Dentro de Q01, la detección de contradicciones mantiene el primer lugar. Las preguntas sobre simulación, aprobación y exportación pasan a seguimiento mediante regresión.
 
 ## 8.5. Continuous Learning
 
+El aprendizaje del ciclo To-Be se recoge en un flujo que conecta la evidencia de cada experimento con el Question Backlog y las decisiones de implementación. El registro conserva la versión evaluada, el entorno, la unidad de análisis y el alcance de la decisión.
+
 ### 8.5.1. Shareback Session Artifacts: Learning Workflow
+
+#### Registro de aprendizajes del ciclo To-Be
+
+| Tarjeta y evidencia | Aprendizaje | Decisión de continuidad | Criterio de seguimiento |
+| --- | --- | --- | --- |
+| [EC01 · Piloto y repetición en AWS](#ec01-repeticion-gpt54mini) | GPT-5.4 mini incrementó los aciertos de 112 a 122 y redujo las omisiones de 35 a 20. El PDF 04 conservó un solo precio del campo contradictorio. | Mantener la verificación humana. Priorizar las evidencias por campo y la asociación de candidatos al mismo ítem entre páginas. | Repetir el corpus con el modelo y la configuración registrados. Comparar M02 y M03 antes de las correcciones. Evaluar M17 con documentos contradictorios etiquetados y comprobar el bloqueo hasta resolverlos. |
+| [EC02 · Medición técnica](#ec02-medicion-tecnica) | La ruta asistida por API tuvo una mediana de 6,970 s en tres cotizaciones. El cotejo programado dejó los 30 campos correctos. | Conservar la medición técnica como referencia operativa y completar la comparación con analistas. | Registrar duración y exactitud de los dos recorridos por participante. Calcular la diferencia manual menos asistido en cada par evaluable. |
+| [EC05 y EC09 · Ensayo guiado](#observaciones-ensayo-guiado-tobe) | El recorrido mostró la recuperación del borrador y la distinción entre el requisito vigente y la propuesta. La diferencia entre guardar y enviar generó una duda. | Evaluar el primer intento del piloto y revisar la visibilidad de los estados de guardado y envío. | Registrar M04 y M06 por tarea, rol y plataforma. Para P2, verificar la completitud de la solicitud con M12. |
+| [EC03 · Sustento de correcciones](#resultados-estadisticos-y-usabilidad) | La API verificó las referencias válidas y rechazó las incompatibles. | Conservar el control de referencias y pasar la tarea A2 a observación moderada. | Registrar localización del fragmento, intervención del moderador y confianza declarada. |
+| [EC04, EC06 y EC10 · Pruebas técnicas](#resultados-tecnicos-experimentos) | La batería reprodujo los cambios de ranking, el rechazo de variantes, la recuperación de órdenes y la estabilidad de la exportación histórica. | Mantener los casos positivos y negativos como pruebas de regresión. | Repetir las pruebas ante cambios en simulación, compra o exportación y asociar el resultado a la versión desplegada. |
+| [EC07 y EC08 · Proceso y línea base](#resultados-estadisticos-y-usabilidad) | Las entrevistas iniciales describieron pérdida de contexto y trabajo manual en Excel. | Ampliar los relatos operativos y recopilar registros autorizados del proceso habitual. | Consolidar solicitudes observadas y cuadros comparativos con denominadores, tiempos y formatos registrados. |
+
+#### Flujo de revisión
+
+1. **Identificar la pregunta.** Vincular el hallazgo a su ID del Question Backlog, Experiment Card e historia To-Be cuando corresponda.
+2. **Reunir la evidencia.** Conservar la referencia esperada, la respuesta del sistema, las fichas de tareas y la versión evaluada. Las pruebas automatizadas, el ensayo guiado y las observaciones del piloto se registran con su condición respectiva.
+3. **Contrastar la regla.** Comparar el resultado con el criterio de 8.2.1 y registrar el denominador, el alcance y la decisión. Si la evidencia es parcial, identificar la observación que falta.
+4. **Repriorizar y actuar.** Actualizar la confianza en la pregunta según 8.4.2 y traducir el aprendizaje en una corrección, una prueba de regresión o una nueva medición. Vincular los cambios al backlog de ejecución cuando corresponda.
+5. **Repetir y compartir.** Conservar las corridas anteriores, comparar la nueva evidencia con la referencia y registrar si la decisión se mantiene o cambia.
 
 ## 8.6. To-Be Software Platform Pre-launch
 
@@ -8339,7 +8425,7 @@ El desarrollo documental de SmartQuote permite establecer las siguientes conclus
 
 | Tarjeta | Conclusión sustentada y siguiente paso |
 | --- | --- |
-| [EC01](#ec01) | El [piloto de precisión](#piloto-ec01-precision) obtuvo **74,67 % de campos correctos** y **1 de 150 campos con un valor sin respaldo**. Ese valor incumplió el criterio de HW01 en el corpus. Se mantiene la revisión humana y se priorizan las omisiones de descripción, unidad, cantidad y precio unitario. El bloqueo de contradicciones de HW01b cuenta con [evidencia técnica](#resultados-tecnicos-experimentos). |
+| [EC01](#ec01) | El [piloto inicial](#piloto-ec01-precision) obtuvo 74,67 % de aciertos y un valor sin respaldo. La [repetición con GPT-5.4 mini](#ec01-repeticion-gpt54mini) subió a 81,33 % y registró cero valores sin respaldo. La nueva estimación sigue inconcluyente frente al 90 %. El modelo nuevo no detectó el conflicto del PDF 04 en el control adicional. Se mantiene la verificación humana y la prueba técnica del bloqueo de contradicciones de HW01b. |
 | [EC02](#ec02) | La [ruta técnica](#ec02-medicion-tecnica) registró una mediana de **6,970 s** en tres cotizaciones verificadas. El ahorro de tiempo por analista sigue sin estimar hasta obtener pares Excel–SmartQuote con calidad comparable. |
 | [EC03](#ec03) | La corrección conserva una referencia reproducible y la API rechaza referencias incompatibles. El criterio de éxito sin ayuda requiere las [observaciones de la tarea A2](#resultados-estadisticos-y-usabilidad). |
 | [EC04](#ec04) | Los casos de comparación, exclusión y repetición coincidieron con el resultado esperado. Las **3/3 variantes** reprodujeron la asignación y la diferencia o comunicaron el motivo de rechazo. [Resultados técnicos](#resultados-tecnicos-experimentos). |

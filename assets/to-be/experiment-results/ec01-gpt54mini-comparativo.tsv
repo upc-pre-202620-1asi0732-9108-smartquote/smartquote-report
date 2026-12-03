@@ -1,0 +1,16 @@
+﻿pdf	formato	campos	correctos_inicial	correctos_gpt54mini	diferencia	ausentes_inicial	ausentes_gpt54mini
+EC01-A01	A	10	10	3	-7	0	7
+EC01-A02	A	10	10	10	0	0	0
+EC01-A03	A	10	3	10	7	7	0
+EC01-A04	A	10	10	10	0	0	0
+EC01-A05	A	10	3	9	6	7	1
+EC01-B01	B	10	7	5	-2	3	4
+EC01-B02	B	10	6	10	4	4	0
+EC01-B03	B	10	6	9	3	4	0
+EC01-B04	B	10	9	10	1	1	0
+EC01-B05	B	10	9	9	0	0	0
+EC01-C01	C	10	6	9	3	4	0
+EC01-C02	C	10	8	5	-3	2	4
+EC01-C03	C	10	7	9	2	3	0
+EC01-C04	C	10	10	9	-1	0	0
+EC01-C05	C	10	8	5	-3	0	4

@@ -1,0 +1,214 @@
+{
+  "requestId": "9e241337-06e0-428a-a4de-e7d69a77694b",
+  "startedAt": "2026-12-03T00:45:07.453Z",
+  "finishedAt": "2026-12-03T00:45:30.492Z",
+  "pdf": 15,
+  "fields": 150,
+  "counts": {
+    "Correcto": 122,
+    "Ausente": 20,
+    "Incorrecto respaldado": 8
+  },
+  "m02": 0.8133333333333334,
+  "m03": 0.0,
+  "correctResolved": 116,
+  "confidenceInterval95": [
+    0.6719051314951703,
+    0.9547615351714964
+  ],
+  "degreesOfFreedom": 10.578347133260428,
+  "standardError": 0.06394442031083626,
+  "formatSummary": {
+    "A": {
+      "pdf": 5,
+      "total": 50,
+      "correct": 42,
+      "missing": 8,
+      "incorrectSupported": 0,
+      "unsupported": 0
+    },
+    "B": {
+      "pdf": 5,
+      "total": 50,
+      "correct": 43,
+      "missing": 4,
+      "incorrectSupported": 3,
+      "unsupported": 0
+    },
+    "C": {
+      "pdf": 5,
+      "total": 50,
+      "correct": 37,
+      "missing": 8,
+      "incorrectSupported": 5,
+      "unsupported": 0
+    }
+  },
+  "documents": [
+    {
+      "id": "EC01-A01",
+      "format": "A",
+      "caseId": "0091dad2-c2a7-47c1-bbe8-54b52b108da4",
+      "total": 10,
+      "correct": 3,
+      "missing": 7,
+      "incorrectSupported": 0,
+      "unsupported": 0,
+      "correctResolved": 3
+    },
+    {
+      "id": "EC01-A02",
+      "format": "A",
+      "caseId": "4e0eee14-add9-43c0-a4bc-f141279f0efc",
+      "total": 10,
+      "correct": 10,
+      "missing": 0,
+      "incorrectSupported": 0,
+      "unsupported": 0,
+      "correctResolved": 9
+    },
+    {
+      "id": "EC01-A03",
+      "format": "A",
+      "caseId": "865c0013-f46b-4c38-9b65-22a49c71be44",
+      "total": 10,
+      "correct": 10,
+      "missing": 0,
+      "incorrectSupported": 0,
+      "unsupported": 0,
+      "correctResolved": 9
+    },
+    {
+      "id": "EC01-A04",
+      "format": "A",
+      "caseId": "777adf77-1447-4aec-aa30-d2631ecc58d9",
+      "total": 10,
+      "correct": 10,
+      "missing": 0,
+      "incorrectSupported": 0,
+      "unsupported": 0,
+      "correctResolved": 9
+    },
+    {
+      "id": "EC01-A05",
+      "format": "A",
+      "caseId": "90efdd4e-ccfb-4eb9-a47f-da255502c27a",
+      "total": 10,
+      "correct": 9,
+      "missing": 1,
+      "incorrectSupported": 0,
+      "unsupported": 0,
+      "correctResolved": 6
+    },
+    {
+      "id": "EC01-B01",
+      "format": "B",
+      "caseId": "8441e21d-4e0f-4b58-bbdc-7cb48a6935f3",
+      "total": 10,
+      "correct": 5,
+      "missing": 4,
+      "incorrectSupported": 1,
+      "unsupported": 0,
+      "correctResolved": 5
+    },
+    {
+      "id": "EC01-B02",
+      "format": "B",
+      "caseId": "75dbfc63-422a-45e5-bbfa-d52915ada6af",
+      "total": 10,
+      "correct": 10,
+      "missing": 0,
+      "incorrectSupported": 0,
+      "unsupported": 0,
+      "correctResolved": 10
+    },
+    {
+      "id": "EC01-B03",
+      "format": "B",
+      "caseId": "ebbd1dd0-0b43-49e2-8214-4953c2b3e3da",
+      "total": 10,
+      "correct": 9,
+      "missing": 0,
+      "incorrectSupported": 1,
+      "unsupported": 0,
+      "correctResolved": 9
+    },
+    {
+      "id": "EC01-B04",
+      "format": "B",
+      "caseId": "28616ea7-9492-4c41-a96e-2baad040d1e9",
+      "total": 10,
+      "correct": 10,
+      "missing": 0,
+      "incorrectSupported": 0,
+      "unsupported": 0,
+      "correctResolved": 10
+    },
+    {
+      "id": "EC01-B05",
+      "format": "B",
+      "caseId": "a74f29c4-2ca7-4942-b4b6-b656ccbaf30f",
+      "total": 10,
+      "correct": 9,
+      "missing": 0,
+      "incorrectSupported": 1,
+      "unsupported": 0,
+      "correctResolved": 9
+    },
+    {
+      "id": "EC01-C01",
+      "format": "C",
+      "caseId": "a9388cc6-4e97-4bbf-8455-e461a0494aae",
+      "total": 10,
+      "correct": 9,
+      "missing": 0,
+      "incorrectSupported": 1,
+      "unsupported": 0,
+      "correctResolved": 9
+    },
+    {
+      "id": "EC01-C02",
+      "format": "C",
+      "caseId": "14453fb1-f589-470f-8876-bad5fa126831",
+      "total": 10,
+      "correct": 5,
+      "missing": 4,
+      "incorrectSupported": 1,
+      "unsupported": 0,
+      "correctResolved": 5
+    },
+    {
+      "id": "EC01-C03",
+      "format": "C",
+      "caseId": "55f67903-5975-4a7e-b4e9-0f734ea4e63b",
+      "total": 10,
+      "correct": 9,
+      "missing": 0,
+      "incorrectSupported": 1,
+      "unsupported": 0,
+      "correctResolved": 9
+    },
+    {
+      "id": "EC01-C04",
+      "format": "C",
+      "caseId": "b2adff22-8f14-41b2-8821-369e48548f8e",
+      "total": 10,
+      "correct": 9,
+      "missing": 0,
+      "incorrectSupported": 1,
+      "unsupported": 0,
+      "correctResolved": 9
+    },
+    {
+      "id": "EC01-C05",
+      "format": "C",
+      "caseId": "67d68155-b08f-46d8-8f01-e16a090558b5",
+      "total": 10,
+      "correct": 5,
+      "missing": 4,
+      "incorrectSupported": 1,
+      "unsupported": 0,
+      "correctResolved": 5
+    }
+  ]
+}
